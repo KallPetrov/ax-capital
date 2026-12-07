@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 25% 5%;
+  --foreground: 210 20% 96%;
+  --card: 220 22% 8%;
+  --card-foreground: 210 20% 96%;
+  --popover: 220 22% 8%;
+  --popover-foreground: 210 20% 96%;
+  --primary: 160 84% 39%;
+  --primary-foreground: 220 25% 5%;
+  --secondary: 218 20% 14%;
+  --secondary-foreground: 210 20% 96%;
+  --muted: 218 18% 14%;
+  --muted-foreground: 215 15% 62%;
+  --accent: 190 95% 45%;
+  --accent-foreground: 220 25% 5%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 98%;
+  --success: 160 84% 39%;
+  --warning: 38 92% 50%;
+  --border: 218 18% 16%;
+  --input: 218 18% 16%;
+  --ring: 160 84% 39%;
+  --radius: 0.75rem;
+}
+
+.light {
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 160 84% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 40% 94%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 210 40% 94%;
+  --muted-foreground: 215 16% 42%;
+  --accent: 190 95% 38%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 45%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 214 32% 88%;
+  --input: 214 32% 88%;
+  --ring: 160 84% 28%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, hsl(160 84% 39% / 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 80% 10%, hsl(190 95% 45% / 0.05), transparent);
+    background-attachment: fixed;
+  }
+  h1, h2, h3, h4 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: hsl(220 22% 8% / 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .light .glass {
+    background: hsl(0 0% 100% / 0.75);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, hsl(160 84% 45%), hsl(190 95% 55%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .glow-border {
+    box-shadow: 0 0 0 1px hsl(160 84% 39% / 0.2), 0 8px 32px hsl(160 84% 39% / 0.08);
+  }
+  .up-color { color: hsl(160 84% 45%); }
+  .down-color { color: hsl(0 72% 56%); }
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: hsl(var(--background)); }
+::-webkit-scrollbar-thumb { background: hsl(var(--border)); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(var(--muted-foreground) / 0.5); }
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-ticker {
+  animation: ticker-scroll 45s linear infinite;
+}
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes price-flash-up {
+  0% { color: #34d399; }
+  100% { color: inherit; }
+}
+@keyframes price-flash-down {
+  0% { color: #f87171; }
+  100% { color: inherit; }
+}
+.price-flash-up {
+  animation: price-flash-up 1.2s ease-out;
+}
+.price-flash-down {
+  animation: price-flash-down 1.2s ease-out;
+}
