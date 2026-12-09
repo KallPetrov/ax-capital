@@ -1,0 +1,77 @@
+NEXO-USD  (2026-12-03 15:48)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.56
+Връх: 3.92 (2021-05-08)
+Дъно: 0.05 (2019-02-07)
+Макс. спад: -86.7%   Сега от върха: -85.8%
+Промяна за 1 г.: -44.1%
+Най-дълбоки спадове:
+  -87%  дъно 2023-10-15  (2021-05-09 -> не е възстановен)
+  -64%  дъно 2020-03-16  (2020-02-14 -> 2020-07-01)
+  -54%  дъно 2019-02-07  (2018-12-05 -> 2019-06-24)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 57%
+Диапазон 10/50/90%: -7.9% / +2.8% / +10.4%
+Точност (walk-forward): 50.5%  (50% = налучкване)
+Модел обучен: 2026-12-03 15:48
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -54%  Sharpe 0.09  макс.спад -84%
+Buy&Hold:  191%  Sharpe 0.61  макс.спад -87%
+Сделки: 353   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2645, hit 50.8%, Sharpe 0.21, MDD -87.5%
+* sentiment_onchain: ПРИЕТ, Brier 0.2614, Sharpe 0.35, MDD -79.5%; Δ Brier +0.0030, Δ Sharpe +0.15, Δ MDD +8.0%; сравнителен baseline Brier 0.2645, Sharpe 0.21, MDD -87.5% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2631, Sharpe 0.47, MDD -81.0%; Δ Brier +0.0013, Δ Sharpe +0.26, Δ MDD +6.5%; сравнителен baseline Brier 0.2645, Sharpe 0.21, MDD -87.5% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2634, Sharpe 0.39, MDD -83.7%; Δ Brier +0.0011, Δ Sharpe +0.18, Δ MDD +3.8%; сравнителен baseline Brier 0.2645, Sharpe 0.21, MDD -87.5% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (57% за ръст)
+* Очакван диапазон за 7 дни: -7.9% до +10.4% (медиана +2.8%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 20: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.01)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* How Nexo's crypto-backed credit lines work - CoinDesk
+* 'BTC Still Has Room To Catch Up': Bitcoin's $80K Breakout Draws Institutional Demand - CoinMarketCap
+* Nexo Price (NEXO/USD) Today | Live Price, Market Cap & Chart - Binance
+* Nexo launches Credit Line for borrowing euros against crypto portfolios - Traders Union
+* Nexo addresses crypto-backed credit lines and investor trends in CoinDesk interview - Traders Union
+
+Не е финансов съвет.

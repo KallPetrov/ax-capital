@@ -1,0 +1,71 @@
+IOTA-USD  (2026-12-03 16:00)
+
+СИГНАЛ: ВНИМАНИЕ - слаб сигнал, изчакай   (оценка -2)
+
+-- ИСТОРИЯ --
+Цена сега: 0.03
+Връх: 0.49 (2024-12-06)
+Дъно: 0.03 (2026-11-21)
+Макс. спад: -93.9%   Сега от върха: -93.8%
+Промяна за 1 г.: -71.0%
+Най-дълбоки спадове:
+  -94%  дъно 2026-11-21  (2024-12-07 -> не е възстановен)
+  -75%  дъно 2024-11-04  (2024-03-14 -> 2024-12-03)
+  -37%  дъно 2024-01-23  (2023-12-05 -> 2024-03-02)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 29%
+Диапазон 10/50/90%: -12.3% / -4.3% / +5.2%
+Точност (walk-forward): 56.9%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:00
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 39%  Sharpe 0.55  макс.спад -32%
+Buy&Hold:  -75%  Sharpe -0.22  макс.спад -94%
+Сделки: 108   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2633, hit 60.1%, Sharpe 1.35, MDD -18.0%
+* sentiment_onchain: ПРИЕТ, Brier 0.2603, Sharpe 1.16, MDD -19.3%; Δ Brier +0.0030, Δ Sharpe -0.19, Δ MDD -1.3%; сравнителен baseline Brier 0.2633, Sharpe 1.35, MDD -18.0% — Подобрява OOS Brier
+* derivatives: ПРИЕТ, Brier 0.2617, Sharpe 1.01, MDD -17.9%; Δ Brier +0.0016, Δ Sharpe -0.34, Δ MDD +0.1%; сравнителен baseline Brier 0.2633, Sharpe 1.35, MDD -18.0% — Подобрява OOS Brier
+* stable_defi: ОТХВЪРЛЕН, Brier 0.2632, Sharpe 1.26, MDD -21.0%; Δ Brier +0.0001, Δ Sharpe -0.09, Δ MDD -3.0%; сравнителен baseline Brier 0.2633, Sharpe 1.35, MDD -18.0% — Не достига прага за Brier или Sharpe
+* macro: ОТХВЪРЛЕН, Brier 0.2551, Sharpe 1.20, MDD -23.4%; Δ Brier +0.0082, Δ Sharpe -0.15, Δ MDD -5.4%; сравнителен baseline Brier 0.2633, Sharpe 1.35, MDD -18.0% — Drawdown се влошава над допустимите 5 процентни пункта
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 29% шанс за ръст
+* Очакван диапазон за 7 дни: -12.3% до +5.2% (медиана -4.3%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.03)
+
+-- НОВИНИ --
+* Crypto market shakes off oversold conditions - FXStreet
+* AI News: Market Volatility, Bittensor Drama, and Malicious Router Discoveries - CoinMarketCap
+* Chainlink Price Prediction December 2026: LINK Targets - CryptoTicker.io
+* Crypto Market Climbs to $2.08T as Bitcoin Holds $60.5K - Wisevoter
+* Bitcoin Price Prediction 2026 to 2030 and BTC Price Today - CryptoTicker.io
+
+Не е финансов съвет.

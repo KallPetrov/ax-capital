@@ -1,0 +1,86 @@
+GT-USD  (2026-12-04 15:53)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 6.55
+Връх: 25.38 (2025-01-25)
+Дъно: 0.32 (2019-12-17)
+Макс. спад: -77.1%   Сега от върха: -74.2%
+Промяна за 1 г.: -36.6%
+Най-дълбоки спадове:
+  -77%  дъно 2021-07-20  (2021-05-13 -> 2024-11-24)
+  -76%  дъно 2026-06-06  (2025-01-26 -> не е възстановен)
+  -65%  дъно 2019-12-17  (2019-08-27 -> 2021-02-09)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 53%
+Диапазон 10/50/90%: -4.9% / -0.6% / +5.3%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 50.7%  (50% = налучкване)
+Модел обучен: 2026-12-04 15:53
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: b9e49859a8941f3152d5abd4f6bccfae95415807bb5195fc7f2f5ce5d936bdfa
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 eaee3699c499490e2bb647d4f94b90e536b80170b0520a9d4e997947ce9ce437 (2452 реда; 2020-03-12 00:00:00 – 2026-11-27 00:00:00)
+Входни данни: SHA-256 5c3178453ed94fd8b7f9b573fd1e420c7ae519a28c716dd25801d82f5906405f
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -34%  Sharpe 0.15  макс.спад -90%
+Buy&Hold:  378%  Sharpe 0.74  макс.спад -77%
+Сделки: 366   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2639, hit 51.8%, Sharpe -0.08, MDD -75.1%
+* sentiment_onchain: ПРИЕТ, Brier 0.2609, Sharpe 0.03, MDD -73.0%; Δ Brier +0.0029, Δ Sharpe +0.12, Δ MDD +2.1%; сравнителен baseline Brier 0.2639, Sharpe -0.08, MDD -75.1% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2613, Sharpe -0.32, MDD -79.1%; Δ Brier +0.0026, Δ Sharpe -0.23, Δ MDD -3.9%; сравнителен baseline Brier 0.2639, Sharpe -0.08, MDD -75.1% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2623, Sharpe 0.21, MDD -64.2%; Δ Brier +0.0016, Δ Sharpe +0.30, Δ MDD +10.9%; сравнителен baseline Brier 0.2639, Sharpe -0.08, MDD -75.1% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (53% за ръст)
+* Очакван диапазон за 7 дни: -4.9% до +5.3% (медиана -0.6%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 13: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.12)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Will GateToken avoid a deeper decline amid intense seller control? - Traders Union
+* U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%
+* Quantum security scare aside, don’t forget the dollar and U.S. payrolls data
+* Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally
+* Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift
+
+Не е финансов съвет.

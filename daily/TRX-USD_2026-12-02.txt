@@ -1,0 +1,44 @@
+TRX-USD  (2026-12-02 21:09)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.29
+Връх: 0.43 (2024-12-03)
+Дъно: 0.01 (2020-03-12)
+Макс. спад: -77.2%   Сега от върха: -31.6%
+Промяна за 1 г.: 3.6%
+Най-дълбоки спадове:
+  -77%  дъно 2020-03-12  (2019-06-26 -> 2020-09-03)
+  -70%  дъно 2022-11-20  (2021-04-16 -> 2024-08-25)
+  -50%  дъно 2025-03-16  (2024-12-04 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 78%
+Диапазон 10/50/90%: -1.6% / +3.2% / +10.6%
+Точност (walk-forward): 54.9%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:09
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 265%  Sharpe 0.69  макс.спад -54%
+Buy&Hold:  1573%  Sharpe 0.92  макс.спад -70%
+Сделки: 289   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава 78% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -1.6% до +10.6% (медиана +3.2%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 28: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.00)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* TRON TRX (TRX-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada
+* TRON’s USDT supply climbs to about $92 billion as network leans into stablecoins - Crypto Briefing
+* TRON to Hold Live Stream on X on December 9 - TradingView
+* Tron's Excessive Premium To NAV Can Become The Target Of Its Share Issuance Authorization - Seeking Alpha
+* Warren Buffett Dies at 96 After Calling Bitcoin ‘Rat Poison Squared’ and Vowing ‘I Never Will’ Own Crypto - Benzinga
+
+Не е финансов съвет.

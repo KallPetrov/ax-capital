@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Avalanche исторически спад и пазарен контекст</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#321c22"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#bd8f96" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M120 210 340 430 470 320 610 455 790 300 940 455 1080 365" fill="none" stroke="#f27879" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M120 195H1080M120 475H1080" stroke="#9e8d92" stroke-opacity=".35" stroke-width="2" stroke-dasharray="10 12"/>
+  <circle cx="340" cy="430" r="15" fill="#f2b35d"/><circle cx="790" cy="300" r="15" fill="#f2b35d"/>
+  <text x="170" y="155" fill="#ffd0d0" font-family="Inter,sans-serif" font-size="32" font-weight="700">AVAX</text><text x="1090" y="575" fill="#b09a9c" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">DRAWDOWN / RISK</text>
+</svg>

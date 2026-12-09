@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Cardano краткосрочни и дългосрочни показатели</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172a3d"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8ca7bb" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <g fill="#142534" stroke="#38cfbd" stroke-width="5"><circle cx="340" cy="300" r="140"/><circle cx="340" cy="300" r="95"/><circle cx="340" cy="300" r="50"/></g>
+  <g fill="#f2b35d"><circle cx="340" cy="105" r="10"/><circle cx="340" cy="495" r="10"/><circle cx="145" cy="300" r="10"/><circle cx="535" cy="300" r="10"/><circle cx="202" cy="162" r="9"/><circle cx="478" cy="438" r="9"/></g>
+  <path d="M650 195H1050M650 285H990M650 375H1030M650 465H880" stroke="#8293a6" stroke-width="15" stroke-linecap="round"/><path d="M650 465 780 390 890 420 1025 300" fill="none" stroke="#38cfbd" stroke-width="7"/>
+  <text x="1090" y="575" fill="#9dabb8" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">ADA / PERIOD / CONTEXT</text>
+</svg>

@@ -1,0 +1,87 @@
+NEXO-USD  (2026-12-04 15:57)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.56
+Връх: 3.92 (2021-05-08)
+Дъно: 0.05 (2019-02-07)
+Макс. спад: -86.7%   Сега от върха: -85.8%
+Промяна за 1 г.: -42.9%
+Най-дълбоки спадове:
+  -87%  дъно 2023-10-15  (2021-05-09 -> не е възстановен)
+  -64%  дъно 2020-03-16  (2020-02-14 -> 2020-07-01)
+  -54%  дъно 2019-02-07  (2018-12-05 -> 2019-06-24)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 45%
+Диапазон 10/50/90%: -7.8% / -0.9% / +9.8%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 50.6%  (50% = налучкване)
+Модел обучен: 2026-12-04 15:57
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: 4727d6b3b20655b1b17b4660cb94e5d538f202ab7474f1d1fa686bfef14a2ec2
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 803d5236adf7ee39320153ee02cebf640a8bd675d0bb20ca90374773caae7aff (2717 реда; 2019-06-21 00:00:00 – 2026-11-27 00:00:00)
+Входни данни: SHA-256 29be3728fd445103a8c96e3a71117aadc9e81f5d8977c61cc5c6f14bf3a58c8b
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -51%  Sharpe 0.11  макс.спад -84%
+Buy&Hold:  209%  Sharpe 0.62  макс.спад -87%
+Сделки: 324   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2656, hit 51.6%, Sharpe 0.17, MDD -86.9%
+* sentiment_onchain: ПРИЕТ, Brier 0.2617, Sharpe 0.30, MDD -81.6%; Δ Brier +0.0039, Δ Sharpe +0.14, Δ MDD +5.2%; сравнителен baseline Brier 0.2656, Sharpe 0.17, MDD -86.9% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2640, Sharpe 0.39, MDD -83.0%; Δ Brier +0.0016, Δ Sharpe +0.23, Δ MDD +3.8%; сравнителен baseline Brier 0.2656, Sharpe 0.17, MDD -86.9% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2609, Sharpe 0.05, MDD -89.0%; Δ Brier +0.0046, Δ Sharpe -0.11, Δ MDD -2.1%; сравнителен baseline Brier 0.2656, Sharpe 0.17, MDD -86.9% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (45% за ръст)
+* Очакван диапазон за 7 дни: -7.8% до +9.8% (медиана -0.9%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 25: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 13: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* How Nexo's crypto-backed credit lines work - CoinDesk
+* Nexo falls amid strong seller presence and weak technical support - Traders Union
+* Nexo says post-quantum upgrades are underway, w... - Pluang
+* Nexo unveils Flexible and Fixed-term Savings to let users earn interest on crypto - Traders Union
+* Why is Nexo price down 10.7% today? - Traders Union
+
+Не е финансов съвет.

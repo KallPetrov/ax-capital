@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Hedera краткосрочен ръст и дългосрочен спад</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b2840"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8fa3bf" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M130 250 280 300 420 380 560 345 700 420 850 360 1010 235" fill="none" stroke="#f2b35d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#38cfbd"><rect x="220" y="460" width="65" height="58" rx="8"/><rect x="345" y="420" width="65" height="98" rx="8"/><rect x="470" y="390" width="65" height="128" rx="8"/><rect x="595" y="430" width="65" height="88" rx="8"/><rect x="720" y="375" width="65" height="143" rx="8"/><rect x="845" y="330" width="65" height="188" rx="8"/></g>
+  <text x="1090" y="575" fill="#9eacbd" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">HBAR / SHORT MOVE / LONG VIEW</text>
+</svg>

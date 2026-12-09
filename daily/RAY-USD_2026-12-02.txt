@@ -1,0 +1,43 @@
+RAY-USD  (2026-12-02 21:25)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.33
+Връх: 16.52 (2021-09-12)
+Дъно: 0.14 (2023-01-01)
+Макс. спад: -99.2%   Сега от върха: -91.9%
+Промяна за 1 г.: 18.8%
+Най-дълбоки спадове:
+  -99%  дъно 2023-01-01  (2021-09-13 -> не е възстановен)
+  -83%  дъно 2021-07-20  (2021-05-03 -> 2021-09-12)
+  -53%  дъно 2021-02-28  (2021-02-23 -> 2021-04-27)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 48%
+Диапазон 10/50/90%: -12.7% / +0.1% / +10.8%
+Точност (walk-forward): 47.6%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:25
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -4%  Sharpe 0.37  макс.спад -81%
+Buy&Hold:  557%  Sharpe 1.02  макс.спад -93%
+Сделки: 262   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (48% за ръст)
+* Очакван диапазон за 7 дни: -12.7% до +10.8% (медиана +0.1%)
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.06)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Raydium Price Rises 64% as Tokenized Stock Trading Shifts to Solana - CoinMarketCap
+* Raydium’s market share drops to 26% as Meteora AG surges in tokenized equity trading - Crypto Briefing
+* Raydium approaches $1.37 resistance amid strong trend and bullish momentum - Traders Union
+* Solana Wash-Trading Bot Drove 23% of Raydium CLMM Volume: Bitquery - CoinMarketCap
+* Steady Price | STEADY Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank
+
+Не е финансов съвет.

@@ -1,0 +1,43 @@
+CRO-USD  (2026-12-02 21:17)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.04
+Връх: 0.90 (2021-11-23)
+Дъно: 0.01 (2019-02-07)
+Макс. спад: -95.8%   Сега от върха: -95.8%
+Промяна за 1 г.: -65.5%
+Най-дълбоки спадове:
+  -96%  дъно 2026-12-02  (2021-11-24 -> не е възстановен)
+  -75%  дъно 2019-12-02  (2019-07-12 -> 2020-06-06)
+  -69%  дъно 2020-12-23  (2020-09-02 -> 2021-02-22)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 35%
+Диапазон 10/50/90%: -8.2% / -4.1% / +11.5%
+Точност (walk-forward): 56.9%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:17
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 216%  Sharpe 0.58  макс.спад -86%
+Buy&Hold:  -73%  Sharpe 0.24  макс.спад -96%
+Сделки: 352   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Ансамбълът дава само 35% шанс за ръст
+* Очакван диапазон за 7 дни: -8.2% до +11.5% (медиана -4.1%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 24: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.03)
+
+-- НОВИНИ --
+* CRO Price Prediction: $0.039 Price Puts Cronos and Ult in Focus - Bitcoin Foundation
+* Cronos Price Today | Live CRO Price, Chart & Market Data - Binance
+* Cronos (CRO) Price Prediction 2026, 2027-2030: Is CRO Set for a Major Breakout? - Coinpedia
+* Sellers maintain control as Cronos stalls below resistance: weekly forecast - Traders Union
+* Cronos Completes November Buyback and Burn of About 565,000 CRO Using Ult Fees - Cryptonews.net
+
+Не е финансов съвет.

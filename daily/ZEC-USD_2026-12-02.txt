@@ -1,0 +1,44 @@
+ZEC-USD  (2026-12-02 21:16)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 790.97
+Връх: 1650.46 (2026-09-26)
+Дъно: 18.29 (2024-07-05)
+Макс. спад: -94.3%   Сега от върха: -52.1%
+Промяна за 1 г.: 152.2%
+Най-дълбоки спадове:
+  -94%  дъно 2024-07-05  (2021-05-08 -> 2025-10-26)
+  -79%  дъно 2020-03-16  (2019-06-30 -> 2021-01-13)
+  -72%  дъно 2026-03-07  (2025-11-17 -> 2026-08-21)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 27%
+Диапазон 10/50/90%: -17.0% / -6.4% / +16.5%
+Точност (walk-forward): 48.5%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:16
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -16%  Sharpe 0.27  макс.спад -80%
+Buy&Hold:  1216%  Sharpe 0.91  макс.спад -94%
+Сделки: 333   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 27% шанс за ръст
+* Очакван диапазон за 7 дни: -17.0% до +16.5% (медиана -6.4%)
+* Риск: в лошия сценарий (10%) загубата надхвърля 15%
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.02)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Ethereum Researcher Flags AI as Bigger Threat Than Quantum to Crypto: Zcash Theft Could Go Unnoticed - BigGo Finance
+* Ethereum’s Justin Drake warns AI could expose Zcash to hidden theft - Crypto News
+* Zcash Fixes Critical Orchard Bug as ZEC Rally Continues - CoinMarketCap
+* Zcash remains rangebound amid lack of fresh catalysts as macro headwinds continue to dominate - investingLive
+* Gemini Neon Predicts Which Could Gain More in 2027: XRP or Zcash - 24/7 Wall St.
+
+Не е финансов съвет.

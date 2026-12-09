@@ -1,0 +1,72 @@
+USDC-USD  (2026-12-03 15:53)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.00
+Връх: 1.04 (2020-01-30)
+Дъно: 0.97 (2020-03-18)
+Макс. спад: -7.1%   Сега от върха: -4.3%
+Промяна за 1 г.: -0.0%
+Най-дълбоки спадове:
+  -7%  дъно 2020-03-18  (2020-01-31 -> не е възстановен)
+  -4%  дъно 2019-06-08  (2019-01-18 -> 2020-01-30)
+  -3%  дъно 2018-12-15  (2018-12-11 -> 2019-01-17)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 92%
+Диапазон 10/50/90%: -0.0% / +0.0% / +0.0%
+Точност (walk-forward): 69.3%  (50% = налучкване)
+Модел обучен: 2026-12-03 15:53
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -54%  Sharpe -6.80  макс.спад -54%
+Buy&Hold:  -0%  Sharpe -0.01  макс.спад -4%
+Сделки: 900   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.1977, hit 69.5%, Sharpe -6.99, MDD -51.6%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.1968, Sharpe -7.01, MDD -51.7%; Δ Brier +0.0009, Δ Sharpe -0.01, Δ MDD -0.1%; сравнителен baseline Brier 0.1977, Sharpe -6.99, MDD -51.6% — Не достига прага за Brier или Sharpe
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.1966, Sharpe -6.94, MDD -51.3%; Δ Brier +0.0010, Δ Sharpe +0.05, Δ MDD +0.3%; сравнителен baseline Brier 0.1977, Sharpe -6.99, MDD -51.6% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.1968, Sharpe -6.81, MDD -50.6%; Δ Brier +0.0009, Δ Sharpe +0.18, Δ MDD +1.0%; сравнителен baseline Brier 0.1977, Sharpe -6.99, MDD -51.6% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава 92% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -0.0% до +0.0% (медиана +0.0%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс низходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.01)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Re price today, RE to USD live price, marketcap and chart - CoinMarketCap
+* Elon Musk just perfectly explained why bitcoin prices have plunged - Yahoo Finance
+* Bitcoin selloff deepens amid cryptography concerns, rising rate hike bets (BTC-USD:Cryptocurrency) - Seeking Alpha
+* Best Crypto Casinos: Top Bitcoin Casino Sites for U.S. Players - Los Gatan
+* Why Ripple’s RLUSD Keeps Growing While XRP Falls - 24/7 Wall St.
+
+Не е финансов съвет.

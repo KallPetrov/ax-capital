@@ -1,0 +1,75 @@
+FLOKI-USD  (2026-12-03 15:56)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.00 (2024-06-06)
+Дъно: 0.00 (2021-07-13)
+Макс. спад: -98.4%   Сега от върха: -95.2%
+Промяна за 1 г.: -69.5%
+Най-дълбоки спадове:
+  -98%  дъно 2022-06-13  (2021-11-05 -> 2024-06-06)
+  -95%  дъно 2026-12-03  (2024-06-07 -> не е възстановен)
+  -53%  дъно 2021-09-21  (2021-09-17 -> 2021-10-03)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 40%
+Диапазон 10/50/90%: -14.9% / +5.1% / +32.7%
+Точност (walk-forward): 59.3%  (50% = налучкване)
+Модел обучен: 2026-12-03 15:56
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 1189%  Sharpe 1.24  макс.спад -35%
+Buy&Hold:  143%  Sharpe 0.80  макс.спад -95%
+Сделки: 150   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2516, hit 57.2%, Sharpe -0.18, MDD -70.5%
+* sentiment_onchain: ПРИЕТ, Brier 0.2532, Sharpe -0.12, MDD -63.8%; Δ Brier -0.0016, Δ Sharpe +0.07, Δ MDD +6.7%; сравнителен baseline Brier 0.2516, Sharpe -0.18, MDD -70.5% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2462, Sharpe 0.24, MDD -68.0%; Δ Brier +0.0055, Δ Sharpe +0.42, Δ MDD +2.5%; сравнителен baseline Brier 0.2516, Sharpe -0.18, MDD -70.5% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2469, Sharpe 0.29, MDD -50.1%; Δ Brier +0.0047, Δ Sharpe +0.47, Δ MDD +20.5%; сравнителен baseline Brier 0.2516, Sharpe -0.18, MDD -70.5% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 40% шанс за ръст
+* Очакван диапазон за 7 дни: -14.9% до +32.7% (медиана +5.1%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.04)
+
+-- НОВИНИ --
+* Floki (FLOKI) Price Today | Quotes & News - Moomoo
+* FLOKI Coin Reverses Four-Year-Old Decision Following Community Vote - Kriptofoni
+* Floki Cash USD (FLOKICASH-USD) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada
+* Floki DAO Approves Late Returns of Excess FLOKI From 2022 Inflation Bug - Cryptonews.net
+* Arthur Hayes AI Bailout Prediction: Pain Before a Crypto Boost - CoinGabbar
+
+Не е финансов съвет.

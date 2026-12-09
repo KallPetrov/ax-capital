@@ -1,0 +1,43 @@
+DOGE-USD  (2026-12-02 21:09)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.06
+Връх: 0.68 (2021-05-07)
+Дъно: 0.00 (2020-03-12)
+Макс. спад: -92.3%   Сега от върха: -91.4%
+Промяна за 1 г.: -59.7%
+Най-дълбоки спадове:
+  -92%  дъно 2022-06-18  (2021-05-08 -> не е възстановен)
+  -60%  дъно 2020-03-12  (2019-07-06 -> 2020-07-08)
+  -47%  дъно 2020-11-02  (2020-07-09 -> 2020-12-21)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 59%
+Диапазон 10/50/90%: -8.5% / +1.1% / +10.9%
+Точност (walk-forward): 52.5%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:09
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 78%  Sharpe 0.42  макс.спад -69%
+Buy&Hold:  1442%  Sharpe 0.76  макс.спад -92%
+Сделки: 343   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава 59% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -8.5% до +10.9% (медиана +1.1%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.06)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Dogecoin price on Dec 2, 2026 at 4am EST Crypto Prediction Market - Robinhood
+* Dogecoin Price Prediction: What Could DOGE Be Worth by 2030? - Benzinga
+* Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - www.tmgm.com
+* Dogecoin Price Tests Key EMA Resistance as Open Interest Soars - Can DOGE Reclaim $0.082? - CoinGape
+* Dogecoin price on Dec 2, 2026 at 12am EST Crypto Prediction Market - Robinhood
+
+Не е финансов съвет.

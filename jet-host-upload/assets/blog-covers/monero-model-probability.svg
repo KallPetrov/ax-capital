@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Monero моделна вероятност и несигурност</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#34271c"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#b6a48d" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M160 390H1040" stroke="#8e8b83" stroke-width="5"/><path d="M255 375V405M380 340V405M505 260V405M630 180V405M755 250V405M880 330V405M1005 370V405" stroke="#f2b35d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M160 315H1040" stroke="#38cfbd" stroke-width="4" stroke-dasharray="12 12"/><circle cx="630" cy="180" r="22" fill="#38cfbd"/>
+  <text x="155" y="150" fill="#f0d7b8" font-family="Inter,sans-serif" font-size="30" font-weight="700">XMR</text><text x="1090" y="575" fill="#b0a18d" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">MODEL PROBABILITY / UNCERTAINTY</text>
+</svg>

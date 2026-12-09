@@ -1,0 +1,41 @@
+M-USD  (2026-12-02 21:18)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.05 (2022-06-23)
+Дъно: 0.00 (2026-11-20)
+Макс. спад: -99.6%   Сега от върха: -99.5%
+Промяна за 1 г.: -59.2%
+Най-дълбоки спадове:
+  -100%  дъно 2026-11-20  (2022-06-24 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 51%
+Диапазон 10/50/90%: -8.7% / +0.2% / +14.5%
+Точност (walk-forward): 49.8%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:18
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -30%  Sharpe 0.24  макс.спад -76%
+Buy&Hold:  -95%  Sharpe 0.33  макс.спад -98%
+Сделки: 212   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (51% за ръст)
+* Очакван диапазон за 7 дни: -8.7% до +14.5% (медиана +0.2%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.05)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* MemeCore Price Today | Live M Price, Chart & Market Data - Binance
+* MemeCore approaches $0.7556 resistance amid volatility and mixed technical indicators - Traders Union
+* M Posts a -5.23% Move With Turnover at 1.53x Median in CMC Data - CoinMarketCap
+* M Posts a +8.72% Move With Turnover at 1.01x Median in CMC Data - CoinMarketCap
+* Rain token jumps nearly 40% as most top cryptoc... - Pluang
+
+Не е финансов съвет.

@@ -1,0 +1,44 @@
+ENA-USD  (2026-12-02 21:18)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.11
+Връх: 1.47 (2024-04-10)
+Дъно: 0.07 (2026-07-01)
+Макс. спад: -95.1%   Сега от върха: -92.7%
+Промяна за 1 г.: -60.4%
+Най-дълбоки спадове:
+  -95%  дъно 2026-07-01  (2024-04-11 -> не е възстановен)
+  -13%  дъно 2024-04-04  (2024-04-04 -> 2024-04-07)
+  -5%  дъно 2024-04-09  (2024-04-09 -> 2024-04-10)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 23%
+Диапазон 10/50/90%: -17.5% / -9.7% / +11.4%
+Точност (walk-forward): 50.5%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:18
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -57%  Sharpe -0.35  макс.спад -68%
+Buy&Hold:  -79%  Sharpe -0.11  макс.спад -91%
+Сделки: 96   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 23% шанс за ръст
+* Очакван диапазон за 7 дни: -17.5% до +11.4% (медиана -9.7%)
+* Риск: в лошия сценарий (10%) загубата надхвърля 15%
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.02)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Ethena's Synthetic Dollar To Land on BlackRock's Risk Platform - CoinMarketCap
+* Leveraged funds slash CME Bitcoin and Ether shorts as the basis trade unwinds - Crypto Briefing
+* Bybit Proof-of-Reserves Report Omits Ethena USDe as User Bitcoin Holdings Rise 13.56% - Cryptonews.net
+* EthenaPay card spending on Avalanche climbs 43% to a record $4.46 million in November - Crypto Briefing
+* Ethena (ENA) Drops 3.7-3.8% Amid Token Unlock, Risk Off - CoinMarketCap
+
+Не е финансов съвет.

@@ -1,0 +1,43 @@
+BCH-USD  (2026-12-02 21:11)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 214.98
+Връх: 1542.43 (2021-05-11)
+Дъно: 77.37 (2018-12-15)
+Макс. спад: -94.2%   Сега от върха: -86.1%
+Промяна за 1 г.: -60.6%
+Най-дълбоки спадове:
+  -94%  дъно 2022-11-09  (2021-05-12 -> не е възстановен)
+  -69%  дъно 2020-03-12  (2020-02-15 -> 2021-01-09)
+  -63%  дъно 2019-12-17  (2019-06-27 -> 2020-02-14)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 42%
+Диапазон 10/50/90%: -8.7% / -1.4% / +9.7%
+Точност (walk-forward): 46.8%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:11
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -87%  Sharpe -0.26  макс.спад -95%
+Buy&Hold:  -13%  Sharpe 0.43  макс.спад -94%
+Сделки: 343   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (42% за ръст)
+* Очакван диапазон за 7 дни: -8.7% до +9.7% (медиана -1.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.03)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* What Could $500 Each in Litecoin, Bitcoin Cash and Chainlink Be Worth by 2028? - 24/7 Wall St.
+* Mt. Gox still holds $2.01 billion in Bitcoin, Arkham says - Crypto News
+* CME Logs First Trade in Bitcoin Cash and Uniswap Futures - CoinMarketCap
+* Bitcoin Cash ETH (BCH-ETH) Seasonal returns chart - Yahoo Finance UK
+* Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings - Benzinga
+
+Не е финансов съвет.

@@ -1,0 +1,43 @@
+SEI-USD  (2026-12-02 21:27)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.04
+Връх: 1.05 (2024-03-15)
+Дъно: 0.03 (2026-11-24)
+Макс. спад: -96.9%   Сега от върха: -96.6%
+Промяна за 1 г.: -73.9%
+Най-дълбоки спадове:
+  -97%  дъно 2026-11-24  (2024-03-16 -> не е възстановен)
+  -55%  дъно 2023-10-19  (2023-08-17 -> 2023-11-24)
+  -28%  дъно 2024-01-22  (2024-01-18 -> 2024-02-14)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 35%
+Диапазон 10/50/90%: -12.9% / -9.7% / +10.2%
+Точност (walk-forward): 54.6%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:27
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -77%  Sharpe -1.00  макс.спад -79%
+Buy&Hold:  -91%  Sharpe -0.56  макс.спад -95%
+Сделки: 123   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 35% шанс за ръст
+* Очакван диапазон за 7 дни: -12.9% до +10.2% (медиана -9.7%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.03)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Crypto News: USDY Fund Launches on Sei Network as Ondo Finance Expands Tokenized Treasury Products - CoinMarketCap
+* Solaris Energy Infrastructure, Inc. (SEI) is an Incredible Growth Stock: 3 Reasons Why - Yahoo Finance
+* SEI Feb 2027 52.500 call (SEI270219C00052500) stock price, news, quote and history - Yahoo Finance UK
+* Sei Network Outlines Giga Upgrade Targeting 200,000 TPS and Sub-250 Millisecond Finality - Cryptonews.net
+* SEI EM MK USD-INV- (2321927.IR) Seasonal returns chart - Yahoo Finance UK
+
+Не е финансов съвет.

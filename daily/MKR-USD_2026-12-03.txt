@@ -1,0 +1,72 @@
+MKR-USD  (2026-12-03 15:54)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1078.25
+Връх: 6012.46 (2021-05-03)
+Дъно: 206.91 (2020-03-18)
+Макс. спад: -91.6%   Сега от върха: -82.1%
+Промяна за 1 г.: -39.0%
+Най-дълбоки спадове:
+  -92%  дъно 2023-01-03  (2021-05-04 -> не е възстановен)
+  -74%  дъно 2020-03-18  (2019-04-03 -> 2020-08-13)
+  -46%  дъно 2020-09-23  (2020-08-14 -> 2021-01-06)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 47%
+Диапазон 10/50/90%: -9.5% / -0.6% / +13.1%
+Точност (walk-forward): 48.7%  (50% = налучкване)
+Модел обучен: 2026-12-03 15:54
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 46%  Sharpe 0.36  макс.спад -68%
+Buy&Hold:  136%  Sharpe 0.64  макс.спад -92%
+Сделки: 311   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: unavailable
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 1/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2662, hit 50.8%, Sharpe 0.62, MDD -57.0%
+* sentiment_onchain: ПРИЕТ, Brier 0.2634, Sharpe 0.55, MDD -56.8%; Δ Brier +0.0029, Δ Sharpe -0.07, Δ MDD +0.2%; сравнителен baseline Brier 0.2662, Sharpe 0.62, MDD -57.0% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2648, Sharpe 0.62, MDD -58.8%; Δ Brier +0.0014, Δ Sharpe -0.00, Δ MDD -1.8%; сравнителен baseline Brier 0.2662, Sharpe 0.62, MDD -57.0% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2617, Sharpe 0.73, MDD -57.8%; Δ Brier +0.0046, Δ Sharpe +0.11, Δ MDD -0.8%; сравнителен baseline Brier 0.2662, Sharpe 0.62, MDD -57.0% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (47% за ръст)
+* Очакван диапазон за 7 дни: -9.5% до +13.1% (медиана -0.6%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.03)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Sky price today, SKY to USD live price, marketcap and chart - CoinMarketCap
+* What Is Sky (SKY) Coin? - Kriptofoni
+* SKY Trades 69% Above Galaxy's Deal Price as Stablecoins Shrink - CoinMarketCap
+* Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch - TradingView
+* Trump Media (NASDAQ: DJT) May Sell Bitcoin To Cover Operating Bills After Debt Restructuring Loops Back On Itself - Foreign Policy Journal
+
+Не е финансов съвет.

@@ -1,0 +1,43 @@
+LINK-USD  (2026-12-02 21:10)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 8.94
+Връх: 52.20 (2021-05-09)
+Дъно: 0.20 (2018-12-14)
+Макс. спад: -90.2%   Сега от върха: -82.9%
+Промяна за 1 г.: -33.9%
+Най-дълбоки спадове:
+  -90%  дъно 2023-06-19  (2021-05-10 -> не е възстановен)
+  -62%  дъно 2020-03-16  (2020-03-06 -> 2020-06-23)
+  -60%  дъно 2020-09-23  (2020-08-16 -> 2021-01-15)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 51%
+Диапазон 10/50/90%: -8.4% / +0.9% / +10.9%
+Точност (walk-forward): 50.3%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:10
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -81%  Sharpe -0.02  макс.спад -94%
+Buy&Hold:  24%  Sharpe 0.53  макс.спад -90%
+Сделки: 444   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (51% за ръст)
+* Очакван диапазон за 7 дни: -8.4% до +10.9% (медиана +0.9%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.05)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK - Crypto Briefing
+* What Could $500 Each in Litecoin, Bitcoin Cash and Chainlink Be Worth by 2028? - 24/7 Wall St.
+* Chainlink and Pyth Land Major U.S. Government Contract - CoinMarketCap
+* Grayscale’s Zach Pandl says tokenization runs on Chainlink - Crypto Briefing
+* Fidelity registers Hyperliquid fund trust in Delaware - grafa.com
+
+Не е финансов съвет.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Контекст и регулаторни рамки за крипто анализи</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#242338"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#a29ab1" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M600 155V440M350 220H850M430 220 335 405H525ZM770 220 675 405H865Z" fill="none" stroke="#9a91a9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600 155 565 205H635Z" fill="#38cfbd"/><path d="M335 405Q430 465 525 405M675 405Q770 465 865 405" fill="none" stroke="#38cfbd" stroke-width="8"/>
+  <rect x="490" y="440" width="220" height="36" rx="18" fill="#f2b35d"/><circle cx="300" cy="220" r="20" fill="#38cfbd"/><circle cx="900" cy="220" r="20" fill="#9a91ef"/>
+  <text x="1090" y="575" fill="#a7a3b2" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">CONTEXT / SCOPE / REVIEW</text>
+</svg>

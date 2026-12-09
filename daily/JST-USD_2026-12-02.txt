@@ -1,0 +1,42 @@
+JST-USD  (2026-12-02 21:19)
+
+СИГНАЛ: ПОКУПКА (силен сигнал)   (оценка +6)
+
+-- ИСТОРИЯ --
+Цена сега: 0.16
+Връх: 0.18 (2021-04-15)
+Дъно: 0.01 (2020-06-19)
+Макс. спад: -89.0%   Сега от върха: -11.5%
+Промяна за 1 г.: 279.5%
+Най-дълбоки спадове:
+  -89%  дъно 2022-12-19  (2021-04-16 -> не е възстановен)
+  -77%  дъно 2020-11-04  (2020-08-13 -> 2021-03-17)
+  -45%  дъно 2020-06-19  (2020-05-13 -> 2020-07-24)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 67%
+Диапазон 10/50/90%: -8.8% / +7.3% / +13.5%
+Точност (walk-forward): 50.6%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:19
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 234%  Sharpe 0.70  макс.спад -48%
+Buy&Hold:  97%  Sharpe 0.54  макс.спад -79%
+Сделки: 296   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Ансамбълът дава 67% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -8.8% до +13.5% (медиана +7.3%)
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.02)
+
+-- НОВИНИ --
+* The Trump Family’s Crypto Empire Just Took a $650 Million Hit - Bloomberg.com
+* Trump’s Businesses Are Tanking Just As Hard as His Presidency - The Nation
+* President Trump made more than a billion dollars from crypto in just one year. In this special report, our reporters spent more than a year following the money. They spoke to Nicholas Pinto, a $TRUMP memecoin buyer, who explained what it was like to attend - Facebook
+* JUST price today, JST to USD live price, marketcap and chart - CoinMarketCap
+* Current price of Ethereum for December 2, 2026 - Fortune
+
+Не е финансов съвет.

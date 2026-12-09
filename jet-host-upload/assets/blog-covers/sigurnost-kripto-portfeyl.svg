@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Сигурност на криптопортфейл и лични ключове</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172637"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8da7bd" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <rect x="170" y="190" width="420" height="270" rx="28" fill="#111b27" stroke="#38d0bd" stroke-width="6"/><path d="M220 265H535M220 325H450" stroke="#697f92" stroke-width="14" stroke-linecap="round"/>
+  <path d="M780 145 950 205V335C950 420 885 485 780 530 675 485 610 420 610 335V205Z" fill="#132521" stroke="#39d0bd" stroke-width="8"/><path d="m708 340 48 48 102-115" fill="none" stroke="#39d0bd" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="365" cy="420" r="48" fill="#172b35" stroke="#f2b35d" stroke-width="5"/><path d="M365 397v46m-20-23h40" stroke="#f2b35d" stroke-width="8" stroke-linecap="round"/>
+  <text x="1090" y="575" fill="#9fadb8" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">KEYS / BACKUP / VERIFY</text>
+</svg>

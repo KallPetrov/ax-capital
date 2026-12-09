@@ -1,0 +1,44 @@
+NIGHT-USD  (2026-12-02 21:20)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.05
+Връх: 0.10 (2025-12-30)
+Дъно: 0.00 (2025-12-01)
+Макс. спад: -100.0%   Сега от върха: -52.9%
+Промяна за 1 г.: 1547929.9%
+Най-дълбоки спадове:
+  -100%  дъно 2025-12-12  (2025-12-11 -> 2025-12-30)
+  -99%  дъно 2025-12-01  (2024-05-24 -> 2025-12-10)
+  -83%  дъно 2026-08-18  (2025-12-31 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 31%
+Диапазон 10/50/90%: -15.4% / -3.7% / +15.1%
+Точност (walk-forward): 65.5%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:20
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -12%  Sharpe -0.04  макс.спад -34%
+Buy&Hold:  542367%  Sharpe 1.07  макс.спад -100%
+Сделки: 6   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 31% шанс за ръст
+* Очакван диапазон за 7 дни: -15.4% до +15.1% (медиана -3.7%)
+* Риск: в лошия сценарий (10%) загубата надхвърля 15%
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* MACD импулс низходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Cardano’s Founder Launches New Privacy-focused Midnight Blockchain - Bitcoin Foundation
+* Midnight Crypto's Quantum Shield LOADING, $0.067 in Sight! - Howl.Link
+* Morpho launches multicollateral lending on Midnight - Crypto Briefing
+* Who could freeze funds in Midnight apps? Fahmi Syed says builders set the rules - CryptoSlate
+* Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure - Crypto News
+
+Не е финансов съвет.

@@ -1,0 +1,87 @@
+BGB-USD  (2026-12-04 15:50)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.42
+Връх: 8.10 (2024-12-27)
+Дъно: 0.06 (2021-08-12)
+Макс. спад: -82.5%   Сега от върха: -82.5%
+Промяна за 1 г.: -59.8%
+Най-дълбоки спадове:
+  -83%  дъно 2026-12-04  (2024-12-28 -> не е възстановен)
+  -51%  дъно 2022-06-18  (2022-04-04 -> 2022-10-20)
+  -38%  дъно 2024-08-07  (2024-06-02 -> 2024-11-13)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 40%
+Диапазон 10/50/90%: -4.6% / +0.5% / +5.9%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 48.0%  (50% = налучкване)
+Модел обучен: 2026-12-04 15:50
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: 1d7c3006c6e5e05e28fdc39467d8274ddb7648bd1f2522e4fc043e5e7610f380
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 11606fdababfd3930da9f65b58ebff8fd1985fa4f803cb07d3367ab13a436325 (1749 реда; 2022-02-13 00:00:00 – 2026-11-27 00:00:00)
+Входни данни: SHA-256 9c1c444ba7446e9274d6cec06d822094e565d1fbaf59591ef8f43ee19ad4706a
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: 10%  Sharpe 0.25  макс.спад -72%
+Buy&Hold:  654%  Sharpe 1.09  макс.спад -81%
+Сделки: 230   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2855, hit 48.4%, Sharpe 0.03, MDD -69.7%
+* sentiment_onchain: ПРИЕТ, Brier 0.2842, Sharpe 0.26, MDD -64.2%; Δ Brier +0.0013, Δ Sharpe +0.22, Δ MDD +5.5%; сравнителен baseline Brier 0.2855, Sharpe 0.03, MDD -69.7% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2829, Sharpe -0.10, MDD -71.6%; Δ Brier +0.0026, Δ Sharpe -0.13, Δ MDD -1.8%; сравнителен baseline Brier 0.2855, Sharpe 0.03, MDD -69.7% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2801, Sharpe 0.11, MDD -69.5%; Δ Brier +0.0055, Δ Sharpe +0.08, Δ MDD +0.2%; сравнителен baseline Brier 0.2855, Sharpe 0.03, MDD -69.7% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 40% шанс за ръст
+* Очакван диапазон за 7 дни: -4.6% до +5.9% (медиана +0.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 15: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 13: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.08)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* How to sell OFFICIAL TOGI (TOGI) via a crypto wallet - Bitget
+* How to sell Arc Astra Network (ARCASTRA) via a crypto wallet - Bitget
+* Coinbase, Bitget React to Anthropic Quantum Research - CoinMarketCap
+* Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses - The Block
+* Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off - Yellow.com
+
+Не е финансов съвет.

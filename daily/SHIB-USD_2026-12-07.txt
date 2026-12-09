@@ -1,0 +1,92 @@
+SHIB-USD  (2026-12-07 14:44)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.00 (2021-10-27)
+Дъно: 0.00 (2021-04-21)
+Макс. спад: -96.2%   Сега от върха: -95.9%
+Промяна за 1 г.: -59.0%
+Най-дълбоки спадове:
+  -96%  дъно 2026-12-04  (2021-10-28 -> не е възстановен)
+  -83%  дъно 2021-06-11  (2021-05-11 -> 2021-10-24)
+  -75%  дъно 2021-04-21  (2021-04-20 -> 2021-05-08)
+
+-- КРАТКОСРОЧЕН ИМПУЛС --
+Промяна за 24 ч.: +9.3%
+Промяна за 3 дни: +9.3%
+Няма рязко покачване над зададените прагове.
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 13%
+Диапазон 10/50/90%: -9.1% / -4.9% / +10.0%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 74.6%  (50% = налучкване)
+Модел обучен: 2026-12-07 14:44
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: ae423f6cac2514f52852b2a8a32a6a2d29078b009bea2059d4c2074b41c8184a
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 3ac4bcc9ddbd1b0ccefed5e074d3bb1aa950aa6d28421e7d024e2faae2218c6b (1687 реда; 2021-11-02 00:00:00 – 2026-11-20 00:00:00)
+Входни данни: SHA-256 74cb0747490727bc525de78af6c04319218fb25901a5015902a5cb06881dd94e
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -1%  Sharpe 0.01  макс.спад -10%
+Buy&Hold:  -60%  Sharpe 0.32  макс.спад -89%
+Сделки: 38   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.1925, hit 75.3%, Sharpe 0.20, MDD -13.9%
+* sentiment_onchain: ПРИЕТ, Brier 0.1931, Sharpe 0.54, MDD -10.6%; Δ Brier -0.0006, Δ Sharpe +0.33, Δ MDD +3.3%; сравнителен baseline Brier 0.1925, Sharpe 0.20, MDD -13.9% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.1891, Sharpe 0.66, MDD -7.8%; Δ Brier +0.0034, Δ Sharpe +0.46, Δ MDD +6.1%; сравнителен baseline Brier 0.1925, Sharpe 0.20, MDD -13.9% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.1945, Sharpe 0.57, MDD -6.3%; Δ Brier -0.0020, Δ Sharpe +0.36, Δ MDD +7.6%; сравнителен baseline Brier 0.1925, Sharpe 0.20, MDD -13.9% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 13% шанс за ръст
+* Очакван диапазон за 7 дни: -9.1% до +10.0% (медиана -4.9%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 22: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 8: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* What Could 1 Billion Shiba Inu Be Worth by 2035? - 24/7 Wall St.
+* Shiba Inu Jumps 9% as Bitcoin Rebound Meets a Cluster of SHIB-Specific News - BigGo Finance
+* Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery - Yahoo Finance
+* Shiba Inu Death Cross Completes After 14-Month Wait, What’s Next? - Cryptonews.net
+* Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows - TradingView
+
+Не е финансов съвет.

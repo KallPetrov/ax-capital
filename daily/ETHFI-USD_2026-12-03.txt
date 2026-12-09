@@ -1,0 +1,72 @@
+ETHFI-USD  (2026-12-03 16:43)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.44
+Връх: 7.90 (2024-03-27)
+Дъно: 0.29 (2026-06-05)
+Макс. спад: -96.4%   Сега от върха: -94.4%
+Промяна за 1 г.: -47.8%
+Най-дълбоки спадове:
+  -96%  дъно 2026-06-05  (2024-03-28 -> не е възстановен)
+  -12%  дъно 2024-03-22  (2024-03-21 -> 2024-03-23)
+  -9%  дъно 2024-03-19  (2024-03-19 -> 2024-03-20)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 44%
+Диапазон 10/50/90%: -10.4% / -1.2% / +19.2%
+Точност (walk-forward): 47.3%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:43
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -58%  Sharpe -0.53  макс.спад -62%
+Buy&Hold:  -74%  Sharpe -0.03  макс.спад -84%
+Сделки: 76   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 83/90, покритие 92.2%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2913, hit 46.5%, Sharpe -1.00, MDD -73.6%
+* sentiment_onchain: ПРИЕТ, Brier 0.2870, Sharpe -0.11, MDD -43.2%; Δ Brier +0.0043, Δ Sharpe +0.89, Δ MDD +30.4%; сравнителен baseline Brier 0.2913, Sharpe -1.00, MDD -73.6% — Подобрява OOS Brier
+* derivatives: ПРИЕТ, Brier 0.2857, Sharpe -0.66, MDD -66.9%; Δ Brier +0.0056, Δ Sharpe +0.33, Δ MDD +6.7%; сравнителен baseline Brier 0.2913, Sharpe -1.00, MDD -73.6% — Подобрява OOS Brier
+* stable_defi: ПРИЕТ, Brier 0.2893, Sharpe -0.69, MDD -65.2%; Δ Brier +0.0020, Δ Sharpe +0.31, Δ MDD +8.4%; сравнителен baseline Brier 0.2913, Sharpe -1.00, MDD -73.6% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2798, Sharpe -0.87, MDD -69.6%; Δ Brier +0.0115, Δ Sharpe +0.13, Δ MDD +4.0%; сравнителен baseline Brier 0.2913, Sharpe -1.00, MDD -73.6% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (44% за ръст)
+* Очакван диапазон за 7 дни: -10.4% до +19.2% (медиана -1.2%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.05)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Ether.fi Turns Self-Custody App Into Full Neobank With Stock Trading - CoinMarketCap
+* ether.fi (ETHFI) Surges 4.86% on OP Mainnet Migration - CoinMarketCap
+* ETHBEAT Launches a Liquid Staking Risk Dashboard - Yahoo Finance
+* Aave Raises EtherFi’s WETH Cap, but Liquidity Lags - The Defiant
+* Aave Raises EtherFi’s WETH Borrowing Limit by 64%, but Shared Pool Covers About 30% - PrimeXBT
+
+Не е финансов съвет.

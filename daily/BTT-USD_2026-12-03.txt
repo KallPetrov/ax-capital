@@ -1,0 +1,72 @@
+BTT-USD  (2026-12-03 15:51)
+
+СИГНАЛ: ПОКУПКА на части (DCA)   (оценка +2)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.01 (2021-04-04)
+Дъно: 0.00 (2026-12-03)
+Макс. спад: -100.0%   Сега от върха: -100.0%
+Промяна за 1 г.: -70.8%
+Най-дълбоки спадове:
+  -100%  дъно 2026-12-03  (2021-04-05 -> не е възстановен)
+  -90%  дъно 2020-03-12  (2019-05-29 -> 2021-03-19)
+  -40%  дъно 2019-05-07  (2019-02-13 -> 2019-05-19)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 67%
+Диапазон 10/50/90%: -1.9% / +10.2% / +54.1%
+Точност (walk-forward): 52.4%  (50% = налучкване)
+Модел обучен: 2026-12-03 15:51
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 1255%  Sharpe 1.16  макс.спад -50%
+Buy&Hold:  -100%  Sharpe 0.77  макс.спад -100%
+Сделки: 169   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: unavailable
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 1/1, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 1/1, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 0/1, редове 0/1, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/1, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/1, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/1, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 1/1, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 1/1, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 1/1, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/1, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2862, hit 45.8%, Sharpe 1.11, MDD -64.6%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.2831, Sharpe 0.95, MDD -73.1%; Δ Brier +0.0031, Δ Sharpe -0.16, Δ MDD -8.4%; сравнителен baseline Brier 0.2862, Sharpe 1.11, MDD -64.6% — Drawdown се влошава над допустимите 5 процентни пункта
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2773, Sharpe 1.18, MDD -50.3%; Δ Brier +0.0088, Δ Sharpe +0.07, Δ MDD +14.3%; сравнителен baseline Brier 0.2862, Sharpe 1.11, MDD -64.6% — Подобрява OOS Brier
+* macro: ОТХВЪРЛЕН, Brier 0.2738, Sharpe 0.79, MDD -100.0%; Δ Brier +0.0124, Δ Sharpe -0.31, Δ MDD -35.3%; сравнителен baseline Brier 0.2862, Sharpe 1.11, MDD -64.6% — Drawdown се влошава над допустимите 5 процентни пункта
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава 67% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -1.9% до +54.1% (медиана +10.2%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 0: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 51: неутрален
+* Новини: неутрален тон (-0.04)
+
+-- НОВИНИ --
+* BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data - Binance
+* PicoTorrent: A Compact, Lightweight, and Open Source BitTorrent Client - NeoTeo
+* Polygon brings payments to rival Base, even though its POL token gets no fees
+* As bitcoin wilts, there’s one crypto-market sector that’s forging ahead
+* Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks
+
+Не е финансов съвет.

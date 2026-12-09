@@ -1,0 +1,43 @@
+ETC-USD  (2026-12-02 21:12)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 5.53
+Връх: 134.10 (2021-05-06)
+Дъно: 3.47 (2019-12-17)
+Макс. спад: -95.9%   Сега от върха: -95.9%
+Промяна за 1 г.: -59.3%
+Най-дълбоки спадове:
+  -96%  дъно 2026-11-20  (2021-05-07 -> не е възстановен)
+  -68%  дъно 2020-03-12  (2020-02-06 -> 2021-02-13)
+  -64%  дъно 2019-12-17  (2019-06-03 -> 2020-01-17)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 56%
+Диапазон 10/50/90%: -8.8% / +1.0% / +11.6%
+Точност (walk-forward): 50.6%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:12
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 61%  Sharpe 0.41  макс.спад -73%
+Buy&Hold:  -9%  Sharpe 0.46  макс.спад -96%
+Сделки: 362   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (56% за ръст)
+* Очакван диапазон за 7 дни: -8.8% до +11.6% (медиана +1.0%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.01)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Gato The Cat Price, GATO Price, Live Charts, and Marketcap - Coinbase Australia - Coinbase
+* Ethereum Classic weekly forecast: Resistance near the 20-day average caps recovery attempts - Traders Union
+* Ethereum Classic (ETC) Price Prediction 2026, 2027-2030: Forecast, Targets & Future Outlook - Coinpedia
+* Virtune AB (Publ) ("Virtune”) has completed the rebalancing for December 2026 of its Virtune Coinbase 50 Index ETP - The Manila Times
+* 您的以太坊比特币指南 - Decrypt
+
+Не е финансов съвет.

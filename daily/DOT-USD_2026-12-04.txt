@@ -1,0 +1,81 @@
+DOT-USD  (2026-12-04 16:32)
+
+СИГНАЛ: ПОКУПКА на части (DCA)   (оценка +2)
+
+-- ИСТОРИЯ --
+Цена сега: 0.60
+Връх: 53.88 (2021-11-04)
+Дъно: 0.60 (2026-12-04)
+Макс. спад: -98.9%   Сега от върха: -98.9%
+Промяна за 1 г.: -73.8%
+Най-дълбоки спадове:
+  -99%  дъно 2026-12-04  (2021-11-05 -> не е възстановен)
+  -77%  дъно 2021-07-20  (2021-05-15 -> 2021-11-01)
+  -40%  дъно 2020-10-06  (2020-09-01 -> 2020-12-28)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 57%
+Диапазон 10/50/90%: -6.0% / +1.4% / +12.6%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 52.2%  (50% = налучкване)
+Модел обучен: 2026-12-04 16:32
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: f628cff340e6d355bed83a6b8cb6745f5897d99e0f27505dc0f397a8a95035e0
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 7572218a25f5e85d0bd3e151655ebcd4aa71bf8bf122512cfdbcb90d30e81c6c (1456 реда; 2022-12-03 00:00:00 – 2026-11-27 00:00:00)
+Входни данни: SHA-256 6fdcbe05ba4522f877bffcd72c3c3dd92db5e6ca1b9347535ff00ff402ff389d
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -3%  Sharpe 0.21  макс.спад -57%
+Buy&Hold:  -87%  Sharpe -0.34  макс.спад -94%
+Сделки: 174   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2557, hit 56.5%, Sharpe -0.00, MDD -50.3%
+* sentiment_onchain: ПРИЕТ, Brier 0.2559, Sharpe 0.21, MDD -50.3%; Δ Brier -0.0002, Δ Sharpe +0.22, Δ MDD +0.0%; сравнителен baseline Brier 0.2557, Sharpe -0.00, MDD -50.3% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* derivatives: ПРИЕТ, Brier 0.2695, Sharpe -0.03, MDD -49.5%; Δ Brier +0.0079, Δ Sharpe +0.32, Δ MDD +16.3%; сравнителен baseline Brier 0.2774, Sharpe -0.35, MDD -65.8% — Подобрява OOS Brier
+* stable_defi: ПРИЕТ, Brier 0.2544, Sharpe 0.19, MDD -52.4%; Δ Brier +0.0013, Δ Sharpe +0.19, Δ MDD -2.1%; сравнителен baseline Brier 0.2557, Sharpe -0.00, MDD -50.3% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2533, Sharpe -0.06, MDD -50.8%; Δ Brier +0.0024, Δ Sharpe -0.06, Δ MDD -0.6%; сравнителен baseline Brier 0.2557, Sharpe -0.00, MDD -50.3% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (57% за ръст)
+* Очакван диапазон за 7 дни: -6.0% до +12.6% (медиана +1.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 13: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.09)
+
+-- НОВИНИ --
+* Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com
+* 21Shares Polkadot ETP (ADOT.AS) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada
+* Hydration halts Polkadot DEX after $2.23M ETH exploit - Cryptopolitan
+* Hydration Exploit: $2.23 Million In ETH Drained From Polkadot DeFi Protocol - Coinpedia
+* POLKADOT DEFI PLATFORM HYDRATION hydradx:native PAUSES OPERATIONS AFTER AN EXPLOIT DRAINS ABOUT 1,421 $Ethereum (ETH.CC)$ ($2.23M) - Moomoo
+
+Не е финансов съвет.

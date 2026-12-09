@@ -101,7 +101,6 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .data-credit { margin: 11px 0 0; color: var(--muted); font-size: 10px; }
 .market-widget { position: relative; z-index: 1; min-height: 270px; overflow: visible; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
 .market-widget gecko-coin-list-widget, .market-widget gecko-coin-price-chart-widget { display: block; width: 100%; }
-.coin-widget { min-height: 420px; }
 .market-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .market-stat, .insight-card { min-width: 0; padding: 17px; border: 1px solid var(--border); border-radius: 14px; background: rgb(16 22 33 / 68%); }
 .market-stat span { display: block; min-height: 34px; color: var(--muted); font-size: 11px; line-height: 1.5; }
@@ -136,6 +135,8 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .coin-detail-links a:hover { border-color: rgb(16 185 129 / 45%); color: var(--green); }
 .feature-band { padding-block: 40px; border-block: 1px solid var(--border); background: rgb(16 22 33 / 40%); }
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 28px; }
+.services-page .cta-panel + .cta-panel { margin-top: 24px; }
 .feature-card { padding: 23px; border: 1px solid var(--border); border-radius: 15px; background: color-mix(in srgb, var(--card) 82%, transparent); }
 .feature-icon { display: grid; width: 39px; height: 39px; place-items: center; border: 1px solid rgb(16 185 129 / 30%); border-radius: 11px; background: rgb(16 185 129 / 10%); color: var(--green); font-size: 19px; }
 .feature-icon svg, .search-box > svg { width: 19px; height: 19px; flex: 0 0 auto; }
@@ -192,6 +193,11 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .blog-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .blog-filters button { padding: 7px 13px; border: 1px solid var(--border); border-radius: 99px; background: var(--card); color: var(--muted); font-size: 11px; cursor: pointer; }
 .blog-filters button[aria-pressed="true"], .blog-filters button:hover { border-color: rgb(16 185 129 / 45%); background: rgb(16 185 129 / 12%); color: var(--green); }
+.blog-pagination { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+.blog-pagination[hidden] { display: none; }
+.blog-pagination button { min-width: 38px; height: 38px; padding: 0 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--muted); font: 600 12px "Inter", sans-serif; cursor: pointer; }
+.blog-pagination button[aria-current="page"], .blog-pagination button:hover { border-color: rgb(16 185 129 / 45%); background: rgb(16 185 129 / 12%); color: var(--green); }
+.blog-pagination button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .glossary-search { margin: 25px 0 18px; }
 .glossary-list { display: grid; gap: 10px; margin: 0; }
 .glossary-item { padding: 16px 18px; border: 1px solid var(--border); border-radius: 13px; background: var(--card); }
@@ -201,7 +207,6 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .compare-controls label { display: grid; gap: 7px; color: var(--muted); font-size: 11px; font-weight: 600; }
 .compare-controls select { height: 42px; padding: 0 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--card); color: var(--fg); }
 .compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.compare-grid .market-widget { min-height: 360px; }
 .contact-form { display: grid; max-width: 680px; gap: 16px; }
 .contact-form label { display: grid; gap: 7px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 9px; outline: 0; background: var(--card); color: var(--fg); font: inherit; }

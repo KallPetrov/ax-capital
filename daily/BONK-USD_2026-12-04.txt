@@ -1,0 +1,87 @@
+BONK-USD  (2026-12-04 16:04)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.00 (2024-11-21)
+Дъно: 0.00 (2023-01-03)
+Макс. спад: -96.3%   Сега от върха: -96.3%
+Промяна за 1 г.: -79.9%
+Най-дълбоки спадове:
+  -96%  дъно 2026-08-07  (2024-11-22 -> не е възстановен)
+  -67%  дъно 2023-01-11  (2023-01-06 -> 2023-11-10)
+  -63%  дъно 2024-04-17  (2024-03-05 -> 2024-05-27)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 24%
+Диапазон 10/50/90%: -12.2% / +0.5% / +32.7%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 62.3%  (50% = налучкване)
+Модел обучен: 2026-12-04 16:04
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: 8080a473316cb94baceb5e85b6fe2af2ffd34ad44c52df07a5f3c1b3acaa80a5
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 d52b95f3980915ed8dc15009850daf09f88dbe9ea221f7ff700b7eb685f8d8c1 (952 реда; 2024-01-14 00:00:00 – 2026-11-27 00:00:00)
+Входни данни: SHA-256 049c1a1882c7a9ad9957f1a74eb9fa3f0025e2b711155bbe50671c0f425b7824
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -56%  Sharpe -0.26  макс.спад -61%
+Buy&Hold:  -94%  Sharpe -0.15  макс.спад -96%
+Сделки: 104   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2322, hit 63.5%, Sharpe 0.01, MDD -77.0%
+* sentiment_onchain: ПРИЕТ, Brier 0.2285, Sharpe 0.13, MDD -70.7%; Δ Brier +0.0036, Δ Sharpe +0.12, Δ MDD +6.3%; сравнителен baseline Brier 0.2322, Sharpe 0.01, MDD -77.0% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2362, Sharpe 0.82, MDD -40.1%; Δ Brier -0.0041, Δ Sharpe +0.81, Δ MDD +36.9%; сравнителен baseline Brier 0.2322, Sharpe 0.01, MDD -77.0% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* macro: ПРИЕТ, Brier 0.2301, Sharpe 0.94, MDD -46.3%; Δ Brier +0.0021, Δ Sharpe +0.93, Δ MDD +30.7%; сравнителен baseline Brier 0.2322, Sharpe 0.01, MDD -77.0% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 24% шанс за ръст
+* Очакван диапазон за 7 дни: -12.2% до +32.7% (медиана +0.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 100: прекупена
+* MACD импулс възходящ
+* Fear&Greed 13: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.08)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Bonk (BONK) Price Today | Quotes & News - Moomoo
+* BONK declines as sellers keep pressure on the cryptocurrency - Traders Union
+* Bonk price prediction: Consolidation likely as buyers absorb selling pressure - Traders Union
+* Bonk Guy Says SI Doubled in a Week as Market Cap Reaches $13 Million - TOKENPOST
+* Crypto Market Quantum Fears: Is the $80B Loss Claim Real? - CoinGabbar
+
+Не е финансов съвет.

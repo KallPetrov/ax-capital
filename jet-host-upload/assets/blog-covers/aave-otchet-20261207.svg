@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">AAVE краткосрочно движение и годишен контекст</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142d32"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8ab6b0" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M110 445 240 410 370 455 500 340 630 370 760 285 890 315 1020 190 1090 160" fill="none" stroke="#39d0bd" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 210H1090M110 500H1090" stroke="#83979a" stroke-opacity=".3" stroke-width="2" stroke-dasharray="10 12"/>
+  <circle cx="240" cy="410" r="13" fill="#f2b35d"/><circle cx="760" cy="285" r="13" fill="#f2b35d"/><circle cx="1090" cy="160" r="18" fill="#39d0bd"/>
+  <text x="1090" y="575" fill="#9db0ac" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">AAVE / TIME HORIZONS</text>
+</svg>

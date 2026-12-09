@@ -1,0 +1,43 @@
+SKY-USD  (2026-12-02 21:19)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.01
+Връх: 5.60 (2021-04-04)
+Дъно: 0.01 (2026-11-13)
+Макс. спад: -99.8%   Сега от върха: -99.8%
+Промяна за 1 г.: -51.6%
+Най-дълбоки спадове:
+  -100%  дъно 2026-11-13  (2021-04-05 -> не е възстановен)
+  -90%  дъно 2020-03-12  (2019-06-01 -> 2021-02-13)
+  -47%  дъно 2021-02-28  (2021-02-15 -> 2021-04-02)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 25%
+Диапазон 10/50/90%: -5.7% / -0.6% / +22.6%
+Точност (walk-forward): 52.7%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:19
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 47461%  Sharpe 1.17  макс.спад -95%
+Buy&Hold:  -98%  Sharpe 1.09  макс.спад -100%
+Сделки: 364   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Ансамбълът дава само 25% шанс за ръст
+* Очакван диапазон за 7 дни: -5.7% до +22.6% (медиана -0.6%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 0: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.01)
+
+-- НОВИНИ --
+* Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool - CoinDesk
+* Galaxy Leads $103 Million SKY Purchase to Unfreeze Sky's stUSDS Lending Pool - Yahoo Finance
+* Galaxy Digital leads $103 million SKY token deal to ease stUSDS liquidity crisis - Crypto Briefing
+* Sky completes $103 million token sale to Galaxy - grafa.com
+* Galaxy Digital Steps In to Buy $103 Million in SKY Tokens to Pay Down Rune Christensen's Debt - unchainedcrypto.com
+
+Не е финансов съвет.

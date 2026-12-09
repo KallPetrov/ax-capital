@@ -1,0 +1,41 @@
+CRV-USD  (2026-12-02 21:28)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.17
+Връх: 11.61 (2020-08-14)
+Дъно: 0.17 (2026-11-29)
+Макс. спад: -98.5%   Сега от върха: -98.5%
+Промяна за 1 г.: -55.5%
+Най-дълбоки спадове:
+  -99%  дъно 2026-11-29  (2020-08-15 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 35%
+Диапазон 10/50/90%: -10.3% / -2.5% / +6.5%
+Точност (walk-forward): 52.6%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:28
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 44%  Sharpe 0.48  макс.спад -60%
+Buy&Hold:  -75%  Sharpe 0.10  макс.спад -86%
+Сделки: 228   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Ансамбълът дава само 35% шанс за ръст
+* Очакван диапазон за 7 дни: -10.3% до +6.5% (медиана -2.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 24: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.03)
+
+-- НОВИНИ --
+* Curve DAO Token (CRV) Price Prediction 2026, 2027-2030: Can CRV Break Its Long-Term Range? - Coinpedia
+* Bitcoin Bottom Still Not Confirmed as Loss Supply Hits 56%: $47.5K Key Level - Coinpedia
+* Kuwait seizes 362 bitcoin miners in crackdown o... - Pluang
+* Convex Finance (CVX) Price Prediction 2026, 2027-2030: Will CVX Price Go Up? - Coinpedia
+* World Liberty Financial (WLFI) Price Prediction 2026, 2027 – 2030: Is WLFI Entering Discovery Phase? - Coinpedia
+
+Не е финансов съвет.

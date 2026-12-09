@@ -1,0 +1,43 @@
+BNB-USD  (2026-12-02 21:08)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 563.79
+Връх: 1310.21 (2025-10-07)
+Дъно: 4.53 (2018-12-07)
+Макс. спад: -75.8%   Сега от върха: -57.0%
+Промяна за 1 г.: -35.7%
+Най-дълбоки спадове:
+  -76%  дъно 2020-03-16  (2019-06-22 -> 2020-12-29)
+  -71%  дъно 2022-06-18  (2021-05-04 -> 2024-06-04)
+  -59%  дъно 2026-11-20  (2025-10-08 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 52%
+Диапазон 10/50/90%: -6.3% / +1.5% / +3.9%
+Точност (walk-forward): 49.5%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:08
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 132%  Sharpe 0.52  макс.спад -62%
+Buy&Hold:  2935%  Sharpe 1.05  макс.спад -71%
+Сделки: 345   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (52% за ръст)
+* Очакван диапазон за 7 дни: -6.3% до +3.9% (медиана +1.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.00)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet - CoinDesk
+* You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust - Decrypt
+* Binance Hack Update: Abu Dhabi Court Gives Holders 14 Days to Return $6.3B Stolen Crypto - Coinpedia
+* Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk
+* Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack - The Block
+
+Не е финансов съвет.

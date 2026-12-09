@@ -1,0 +1,77 @@
+BGB-USD  (2026-12-03 16:40)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.44
+Връх: 8.10 (2024-12-27)
+Дъно: 0.06 (2021-08-12)
+Макс. спад: -82.3%   Сега от върха: -82.3%
+Промяна за 1 г.: -60.0%
+Най-дълбоки спадове:
+  -82%  дъно 2026-12-03  (2024-12-28 -> не е възстановен)
+  -51%  дъно 2022-06-18  (2022-04-04 -> 2022-10-20)
+  -38%  дъно 2024-08-07  (2024-06-02 -> 2024-11-13)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 52%
+Диапазон 10/50/90%: -5.5% / +2.0% / +7.8%
+Точност (walk-forward): 49.1%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:40
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 42%  Sharpe 0.41  макс.спад -75%
+Buy&Hold:  656%  Sharpe 1.09  макс.спад -81%
+Сделки: 260   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2839, hit 48.5%, Sharpe 0.19, MDD -65.6%
+* sentiment_onchain: ПРИЕТ, Brier 0.2813, Sharpe 0.41, MDD -64.4%; Δ Brier +0.0027, Δ Sharpe +0.22, Δ MDD +1.2%; сравнителен baseline Brier 0.2839, Sharpe 0.19, MDD -65.6% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ОТХВЪРЛЕН, Brier 0.2819, Sharpe 0.12, MDD -70.8%; Δ Brier +0.0020, Δ Sharpe -0.07, Δ MDD -5.2%; сравнителен baseline Brier 0.2839, Sharpe 0.19, MDD -65.6% — Drawdown се влошава над допустимите 5 процентни пункта
+* macro: ПРИЕТ, Brier 0.2800, Sharpe 0.39, MDD -68.3%; Δ Brier +0.0039, Δ Sharpe +0.20, Δ MDD -2.7%; сравнителен baseline Brier 0.2839, Sharpe 0.19, MDD -65.6% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (52% за ръст)
+* Очакван диапазон за 7 дни: -5.5% до +7.8% (медиана +2.0%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 15: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.01)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* How to sell Arc Astra Network (ARCASTRA) via a crypto wallet - Bitget
+* Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off - Yellow.com
+* Bitget Private Wealth Management Lowers Entry to 50,000 USDT - FinanceX Magazine
+* How to sell Xeffy (XEF) via a crypto wallet - Bitget
+* Coinbase, Bitget React to Anthropic Quantum Research - CoinMarketCap
+
+Не е финансов съвет.

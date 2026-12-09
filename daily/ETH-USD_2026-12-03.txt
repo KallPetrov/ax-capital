@@ -1,0 +1,73 @@
+ETH-USD  (2026-12-03 16:31)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1572.48
+Връх: 4831.35 (2025-08-22)
+Дъно: 84.31 (2018-12-14)
+Макс. спад: -79.4%   Сега от върха: -67.5%
+Промяна за 1 г.: -50.7%
+Най-дълбоки спадове:
+  -79%  дъно 2022-06-18  (2021-11-09 -> 2025-08-22)
+  -68%  дъно 2026-06-25  (2025-08-23 -> не е възстановен)
+  -67%  дъно 2020-03-16  (2019-06-27 -> 2020-07-31)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 50%
+Диапазон 10/50/90%: -11.1% / +0.2% / +11.4%
+Точност (walk-forward): 49.2%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:31
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 51%  Sharpe 0.37  макс.спад -73%
+Buy&Hold:  604%  Sharpe 0.78  макс.спад -79%
+Сделки: 382   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2696, hit 48.4%, Sharpe -0.01, MDD -85.7%
+* sentiment_onchain: ПРИЕТ, Brier 0.2715, Sharpe 0.09, MDD -77.8%; Δ Brier -0.0019, Δ Sharpe +0.10, Δ MDD +7.9%; сравнителен baseline Brier 0.2696, Sharpe -0.01, MDD -85.7% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2717, Sharpe 0.30, MDD -74.6%; Δ Brier -0.0022, Δ Sharpe +0.31, Δ MDD +11.1%; сравнителен baseline Brier 0.2696, Sharpe -0.01, MDD -85.7% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* macro: ПРИЕТ, Brier 0.2621, Sharpe 0.16, MDD -69.4%; Δ Brier +0.0075, Δ Sharpe +0.17, Δ MDD +16.3%; сравнителен baseline Brier 0.2696, Sharpe -0.01, MDD -85.7% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (50% за ръст)
+* Очакван диапазон за 7 дни: -11.1% до +11.4% (медиана +0.2%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 30: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.10)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Current price of Ethereum for Dec. 3, 2026 - Fortune
+* Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's
+* ETH AI Cryptography Threat: Buterin Seeks Disclosure - Bitcoin Foundation
+* Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning? - Benzinga
+* Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B - Anadolu Ajansı
+
+Не е финансов съвет.

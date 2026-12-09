@@ -1,0 +1,43 @@
+BSV-USD  (2026-12-02 21:28)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 13.81
+Връх: 441.39 (2021-04-16)
+Дъно: 10.85 (2026-06-25)
+Макс. спад: -97.5%   Сега от върха: -96.9%
+Промяна за 1 г.: -33.9%
+Най-дълбоки спадове:
+  -98%  дъно 2026-06-25  (2021-04-17 -> не е възстановен)
+  -74%  дъно 2020-03-12  (2020-01-15 -> 2021-04-16)
+  -66%  дъно 2019-12-17  (2019-06-23 -> 2020-01-14)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 41%
+Диапазон 10/50/90%: -12.9% / -1.4% / +9.8%
+Точност (walk-forward): 52.1%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:28
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -75%  Sharpe -0.19  макс.спад -91%
+Buy&Hold:  -92%  Sharpe 0.05  макс.спад -98%
+Сделки: 250   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 41% шанс за ръст
+* Очакван диапазон за 7 дни: -12.9% до +9.8% (медиана -1.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Fast Payout Casinos – 5 Best Payout Online Casinos Offering Same-Day Withdrawals - Houston Press
+* Things Are Getting Worse for Another Trump-Linked Crypto Company - Gizmodo
+* Trump’s Main Crypto Scheme May Be Headed The Way Of Trump Casinos - HuffPost
+* XTO⚡️ Price, XTO Price, Live Charts, and Marketcap - Coinbase Canada - Coinbase
+* Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals - Houston Press
+
+Не е финансов съвет.

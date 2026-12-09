@@ -1,0 +1,72 @@
+ALGO-USD  (2026-12-03 16:35)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.10
+Връх: 3.20 (2019-06-21)
+Дъно: 0.07 (2026-11-20)
+Макс. спад: -97.7%   Сега от върха: -96.7%
+Промяна за 1 г.: -27.5%
+Най-дълбоки спадове:
+  -98%  дъно 2026-11-20  (2019-06-22 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 34%
+Диапазон 10/50/90%: -15.5% / -1.8% / +22.8%
+Точност (walk-forward): 50.5%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:35
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -50%  Sharpe 0.17  макс.спад -94%
+Buy&Hold:  -81%  Sharpe 0.22  макс.спад -97%
+Сделки: 350   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2724, hit 49.9%, Sharpe 0.09, MDD -87.5%
+* sentiment_onchain: ПРИЕТ, Brier 0.2741, Sharpe 0.30, MDD -79.4%; Δ Brier -0.0017, Δ Sharpe +0.21, Δ MDD +8.1%; сравнителен baseline Brier 0.2724, Sharpe 0.09, MDD -87.5% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2688, Sharpe -0.00, MDD -90.6%; Δ Brier +0.0036, Δ Sharpe -0.09, Δ MDD -3.1%; сравнителен baseline Brier 0.2724, Sharpe 0.09, MDD -87.5% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2656, Sharpe 0.10, MDD -89.9%; Δ Brier +0.0068, Δ Sharpe +0.01, Δ MDD -2.4%; сравнителен baseline Brier 0.2724, Sharpe 0.09, MDD -87.5% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 34% шанс за ръст
+* Очакван диапазон за 7 дни: -15.5% до +22.8% (медиана -1.8%)
+* Риск: в лошия сценарий (10%) загубата надхвърля 15%
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* RSI 78: прекупена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto - Yahoo Finance
+* Algorand’s ALGO Jumps 21% in Four Hours as Bitcoin Slides - The Defiant
+* Algorand Price Turns Bullish After Key Ecosystem Changes - BeInCrypto
+* Algorand Price Forecast: ALGO rallies as post-quantum panic triggers broader crypto sell-off - FXStreet
+* Algorand Price Forecast: ALGO defies broader crypto sell-off as post-quantum panic sparks selling - www.tmgm.com
+
+Не е финансов съвет.

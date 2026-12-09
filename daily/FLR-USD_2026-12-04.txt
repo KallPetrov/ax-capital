@@ -1,0 +1,85 @@
+FLR-USD  (2026-12-04 15:56)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.05 (2024-02-26)
+Дъно: 0.00 (2026-12-04)
+Макс. спад: -91.5%   Сега от върха: -91.5%
+Промяна за 1 г.: -66.7%
+Най-дълбоки спадове:
+  -92%  дъно 2026-12-04  (2024-02-27 -> не е възстановен)
+  -82%  дъно 2023-10-19  (2023-01-30 -> 2024-02-25)
+  -21%  дъно 2023-01-24  (2023-01-12 -> 2023-01-29)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 53%
+Диапазон 10/50/90%: -9.2% / +1.2% / +8.8%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 54.4%  (50% = налучкване)
+Модел обучен: 2026-12-04 15:56
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: 98e80d443859496b1c403ba3ba7cc205c2a95894a0a5b6fa050fee32c42ae0eb
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 be1c4ef004bc3eb588f477c467efcffde2bf35b6294613607239cfaf613dd1f5 (1219 реда; 2023-07-28 00:00:00 – 2026-11-27 00:00:00)
+Входни данни: SHA-256 56798f4a30b6f559026409f8b79b9e9c87f42223af6fc46cddced18842d7a583
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -39%  Sharpe -0.21  макс.спад -69%
+Buy&Hold:  -77%  Sharpe -0.26  макс.спад -91%
+Сделки: 130   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2778, hit 55.0%, Sharpe -0.25, MDD -68.4%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.2781, Sharpe -0.41, MDD -68.6%; Δ Brier -0.0003, Δ Sharpe -0.16, Δ MDD -0.2%; сравнителен baseline Brier 0.2778, Sharpe -0.25, MDD -68.4% — Не достига прага за Brier или Sharpe
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2765, Sharpe -0.37, MDD -64.4%; Δ Brier +0.0013, Δ Sharpe -0.12, Δ MDD +4.0%; сравнителен baseline Brier 0.2778, Sharpe -0.25, MDD -68.4% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2690, Sharpe -0.06, MDD -68.0%; Δ Brier +0.0088, Δ Sharpe +0.20, Δ MDD +0.4%; сравнителен baseline Brier 0.2778, Sharpe -0.25, MDD -68.4% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (53% за ръст)
+* Очакван диапазон за 7 дни: -9.2% до +8.8% (медиана +1.2%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс низходящ
+* Fear&Greed 13: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.10)
+
+-- НОВИНИ --
+* Cloudflare Shares Hit Record as Cryptography Fears Reemerge - The Daily Upside
+* Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 - Cloudflare Blog
+* Cloudflare Post-Quantum Deadline Moves to 2027 - Bitcoin Foundation
+* Cloudflare CEO warns AI, not quantum computers, may break internet encryption first - Crypto Briefing
+* Flare Breathes Life into Dormant XRP - Tiger Research Reports
+
+Не е финансов съвет.

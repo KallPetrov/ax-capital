@@ -1,0 +1,91 @@
+USDT-USD  (2026-12-07 15:00)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.00
+Връх: 1.05 (2020-03-12)
+Дъно: 0.97 (2020-03-18)
+Макс. спад: -7.5%   Сега от върха: -5.2%
+Промяна за 1 г.: -0.1%
+Най-дълбоки спадове:
+  -8%  дъно 2020-03-18  (2020-03-13 -> не е възстановен)
+  -4%  дъно 2019-06-27  (2018-12-30 -> 2020-03-12)
+  -2%  дъно 2018-12-14  (2018-12-09 -> 2018-12-19)
+
+-- КРАТКОСРОЧЕН ИМПУЛС --
+Промяна за 24 ч.: +0.0%
+Промяна за 3 дни: +0.0%
+Няма рязко покачване над зададените прагове.
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 32%
+Диапазон 10/50/90%: -0.1% / -0.0% / +0.0%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 63.1%  (50% = налучкване)
+Модел обучен: 2026-12-07 15:00
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: 72d21417977b754643585c9a908ed31135c9b38cf148b7e2c0c5e403a2404f08
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 e18e8fce9cd206669af19e5f22cab18c2b2398841c130e61c6a3a6a1e407443b (2717 реда; 2019-06-24 00:00:00 – 2026-11-30 00:00:00)
+Входни данни: SHA-256 7b14a944bd0bc6e6be79cb95a65dfba0b982df9adfd07a1c19b96478d4a783ea
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -55%  Sharpe -9.05  макс.спад -55%
+Buy&Hold:  -0%  Sharpe -0.03  макс.спад -2%
+Сделки: 610   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2343, hit 61.6%, Sharpe -8.70, MDD -48.1%
+* sentiment_onchain: ПРИЕТ, Brier 0.2319, Sharpe -8.55, MDD -47.5%; Δ Brier +0.0024, Δ Sharpe +0.14, Δ MDD +0.6%; сравнителен baseline Brier 0.2343, Sharpe -8.70, MDD -48.1% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2331, Sharpe -8.64, MDD -48.0%; Δ Brier +0.0012, Δ Sharpe +0.05, Δ MDD +0.1%; сравнителен baseline Brier 0.2343, Sharpe -8.70, MDD -48.1% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2325, Sharpe -8.60, MDD -47.7%; Δ Brier +0.0018, Δ Sharpe +0.10, Δ MDD +0.4%; сравнителен baseline Brier 0.2343, Sharpe -8.70, MDD -48.1% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 32% шанс за ръст
+* Очакван диапазон за 7 дни: -0.1% до +0.0% (медиана -0.0%)
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 8: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.09)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Tether passed Ethereum in market value after ether's 19% crash - Startup Fortune
+* Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk? - Yahoo Finance
+* Crypto Weakness May Warn of Broader Risk-Asset, Commodity Declines; Tether Could Overtake Ethereum - bloomingbit
+* Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment - CryptoSlate
+* Global stablecoin supply drops to $275B, lowest since August 2025 - Crypto Briefing
+
+Не е финансов съвет.

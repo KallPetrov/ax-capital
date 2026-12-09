@@ -1,0 +1,73 @@
+BNB-USD  (2026-12-03 16:31)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 515.43
+Връх: 1310.21 (2025-10-07)
+Дъно: 4.53 (2018-12-07)
+Макс. спад: -75.8%   Сега от върха: -60.7%
+Промяна за 1 г.: -44.1%
+Най-дълбоки спадове:
+  -76%  дъно 2020-03-16  (2019-06-22 -> 2020-12-29)
+  -71%  дъно 2022-06-18  (2021-05-04 -> 2024-06-04)
+  -61%  дъно 2026-12-03  (2025-10-08 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 58%
+Диапазон 10/50/90%: -10.5% / +0.0% / +6.2%
+Точност (walk-forward): 50.5%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:31
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 193%  Sharpe 0.63  макс.спад -52%
+Buy&Hold:  2905%  Sharpe 1.05  макс.спад -71%
+Сделки: 345   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2680, hit 49.7%, Sharpe 0.06, MDD -50.4%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.2714, Sharpe 0.19, MDD -55.6%; Δ Brier -0.0034, Δ Sharpe +0.13, Δ MDD -5.1%; сравнителен baseline Brier 0.2680, Sharpe 0.06, MDD -50.4% — Drawdown се влошава над допустимите 5 процентни пункта
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2662, Sharpe 0.34, MDD -40.8%; Δ Brier +0.0018, Δ Sharpe +0.28, Δ MDD +9.6%; сравнителен baseline Brier 0.2680, Sharpe 0.06, MDD -50.4% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2657, Sharpe 0.12, MDD -52.2%; Δ Brier +0.0022, Δ Sharpe +0.06, Δ MDD -1.8%; сравнителен baseline Brier 0.2680, Sharpe 0.06, MDD -50.4% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава 58% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -10.5% до +6.2% (медиана +0.0%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 28: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.05)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* ProShares Bitcoin ETF (Derivatives) Price Today | Live BITO Price, Chart & Market Data - Binance
+* Coinbase, Binance and Elon Musk Push Back on Bitcoin Quantum Panic - Bitcoin Magazine
+* Wrapped Bitcoin to EUR (WBTC/EUR) Today | 1 WBTC to EUR Live Rate & Calculator - Binance
+* Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash - Crypto News
+* $1.5 Billion Bitcoin Sell-Off Today On Binance - Coinpedia
+
+Не е финансов съвет.

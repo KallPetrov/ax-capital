@@ -1,0 +1,42 @@
+XRP-USD  (2026-12-02 21:08)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.94
+Връх: 3.56 (2025-07-21)
+Дъно: 0.14 (2020-03-12)
+Макс. спад: -83.2%   Сега от върха: -73.6%
+Промяна за 1 г.: -56.5%
+Най-дълбоки спадове:
+  -83%  дъно 2022-06-18  (2021-04-15 -> 2024-11-30)
+  -74%  дъно 2026-11-20  (2025-07-22 -> не е възстановен)
+  -71%  дъно 2020-03-12  (2019-06-23 -> 2020-11-23)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 42%
+Диапазон 10/50/90%: -8.2% / +0.5% / +10.6%
+Точност (walk-forward): 53.2%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:08
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 552%  Sharpe 0.82  макс.спад -59%
+Buy&Hold:  367%  Sharpe 0.72  макс.спад -83%
+Сделки: 396   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Ансамбълът дава само 42% шанс за ръст
+* Очакван диапазон за 7 дни: -8.2% до +10.6% (медиана +0.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+
+-- НОВИНИ --
+* Why Ripple Withdrew Support for XRP Ledger Lending Before Launch - Yahoo Finance
+* Why Ripple Withdrew Support for XRP Ledger Lending Before Launch - 24/7 Wall St.
+* Ripple and XRP Ledger validators pause lending launch after last-minute checks - CoinDesk
+* Is XRP the Best Cryptocurrency You Can Buy Right Now? - The Globe and Mail
+* Ripple (XRP) Price Today | Quotes & News - Moomoo
+
+Не е финансов съвет.

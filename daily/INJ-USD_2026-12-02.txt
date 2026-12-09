@@ -1,0 +1,43 @@
+INJ-USD  (2026-12-02 21:23)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 6.11
+Връх: 52.04 (2024-03-12)
+Дъно: 0.68 (2020-10-28)
+Макс. спад: -94.7%   Сега от върха: -88.3%
+Промяна за 1 г.: 4.7%
+Най-дълбоки спадове:
+  -95%  дъно 2022-07-12  (2021-04-30 -> 2023-12-11)
+  -95%  дъно 2026-04-02  (2024-03-13 -> не е възстановен)
+  -42%  дъно 2020-10-28  (2020-10-24 -> 2020-11-14)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 46%
+Диапазон 10/50/90%: -8.1% / +0.1% / +8.9%
+Точност (walk-forward): 50.4%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:23
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -9%  Sharpe 0.32  макс.спад -85%
+Buy&Hold:  -17%  Sharpe 0.46  макс.спад -95%
+Сделки: 250   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (46% за ръст)
+* Очакван диапазон за 7 дни: -8.1% до +8.9% (медиана +0.1%)
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Injective launches CypherOS testnet for private INJ and USDC transfers - Crypto News
+* Pineapple Financial Tokenizes $1B in Mortgages on Injective Blockchain - CoinMarketCap
+* Injective launches CypherOS privacy testnet - grafa.com
+* Injective asks SEC to let onchain order books trade tokenized stocks - Crypto Briefing
+* Injective Opens CypherOS Testnet, Letting INJ and USDC Move Without a Visible Trail - BigGo Finance
+
+Не е финансов съвет.

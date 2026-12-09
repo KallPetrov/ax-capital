@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Injective времеви хоризонти и спад от връх</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202038"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9d9ab6" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <circle cx="280" cy="315" r="120" fill="#171c2a" stroke="#39d0bd" stroke-width="7"/><text x="280" y="327" fill="#d9e8e5" font-family="Inter,sans-serif" font-size="42" font-weight="700" text-anchor="middle">INJ</text>
+  <path d="M500 180H1040M500 315H1040M500 450H1040" stroke="#8290a3" stroke-width="3" stroke-dasharray="9 12"/>
+  <path d="M560 190V445M760 255V445M960 350V445" stroke="#f2b35d" stroke-width="16" stroke-linecap="round"/><path d="M540 445H980" stroke="#39d0bd" stroke-width="8" stroke-linecap="round"/>
+  <text x="1090" y="575" fill="#a6a4b7" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">24H / 1Y / FROM HIGH</text>
+</svg>

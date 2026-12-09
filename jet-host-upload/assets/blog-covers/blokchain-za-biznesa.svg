@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Бизнес процеси и блокчейн мрежа</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142b34"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8bb4bb" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M300 260H900M300 420H900M450 260V420M750 260V420" stroke="#718a98" stroke-width="6" stroke-dasharray="12 12"/>
+  <g fill="#12212a" stroke="#38cfbd" stroke-width="6"><rect x="145" y="200" width="210" height="130" rx="22"/><rect x="395" y="355" width="210" height="130" rx="22"/><rect x="645" y="200" width="210" height="130" rx="22"/><rect x="895" y="355" width="170" height="130" rx="22"/></g>
+  <g fill="#f2b35d"><circle cx="250" cy="265" r="20"/><circle cx="500" cy="420" r="20"/><circle cx="750" cy="265" r="20"/><circle cx="980" cy="420" r="20"/></g>
+  <path d="M185 300H315M435 455H565M685 300H815M925 455H1035" stroke="#9eb1bf" stroke-width="8" stroke-linecap="round"/>
+  <text x="1090" y="575" fill="#9fb0b6" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">PROBLEM / PILOT / MEASURE</text>
+</svg>

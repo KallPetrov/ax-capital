@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Рискове и зависимости в DeFi</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142a2a"/><stop offset="1" stop-color="#0a1119"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#8ab7a9" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M300 125 470 185V325C470 415 405 490 300 535 195 490 130 415 130 325V185Z" fill="#10201f" stroke="#38d0bd" stroke-width="8"/>
+  <path d="m225 320 50 50 105-125" fill="none" stroke="#38d0bd" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#82999b" stroke-width="5"><path d="M610 195H920M610 315H1020M610 435H900"/><path d="M710 195V315M870 315V435"/></g>
+  <g><circle cx="610" cy="195" r="32" fill="#f2b35d"/><circle cx="920" cy="195" r="32" fill="#35d0bd"/><circle cx="610" cy="315" r="32" fill="#9e8ef5"/><circle cx="1020" cy="315" r="32" fill="#f2b35d"/><circle cx="610" cy="435" r="32" fill="#35d0bd"/><circle cx="900" cy="435" r="32" fill="#9e8ef5"/></g>
+  <text x="1090" y="575" fill="#9db0aa" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">CODE / LIQUIDITY / GOVERNANCE</text>
+</svg>

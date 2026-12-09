@@ -1,0 +1,70 @@
+ICP-USD  (2026-12-03 16:37)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 1.93
+Връх: 428.36 (2021-05-10)
+Дъно: 1.89 (2026-11-28)
+Макс. спад: -99.6%   Сега от върха: -99.6%
+Промяна за 1 г.: -48.6%
+Най-дълбоки спадове:
+  -100%  дъно 2026-11-28  (2021-05-11 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 48%
+Диапазон 10/50/90%: -11.1% / -1.4% / +11.1%
+Точност (walk-forward): 50.1%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:37
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -21%  Sharpe 0.09  макс.спад -48%
+Buy&Hold:  -75%  Sharpe 0.12  макс.спад -90%
+Сделки: 234   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2892, hit 50.8%, Sharpe 0.04, MDD -35.7%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.2937, Sharpe 0.24, MDD -42.7%; Δ Brier -0.0045, Δ Sharpe +0.20, Δ MDD -7.0%; сравнителен baseline Brier 0.2892, Sharpe 0.04, MDD -35.7% — Drawdown се влошава над допустимите 5 процентни пункта
+* derivatives: ОТХВЪРЛЕН, Brier 0.2820, Sharpe -0.32, MDD -67.5%; Δ Brier +0.0076, Δ Sharpe -0.40, Δ MDD -17.7%; сравнителен baseline Brier 0.2895, Sharpe 0.08, MDD -49.8% — Drawdown се влошава над допустимите 5 процентни пункта
+* stable_defi: ОТХВЪРЛЕН, Brier 0.2873, Sharpe -0.15, MDD -47.6%; Δ Brier +0.0019, Δ Sharpe -0.20, Δ MDD -11.9%; сравнителен baseline Brier 0.2892, Sharpe 0.04, MDD -35.7% — Drawdown се влошава над допустимите 5 процентни пункта
+* macro: ОТХВЪРЛЕН, Brier 0.2869, Sharpe -0.12, MDD -56.7%; Δ Brier +0.0023, Δ Sharpe -0.17, Δ MDD -21.0%; сравнителен baseline Brier 0.2892, Sharpe 0.04, MDD -35.7% — Drawdown се влошава над допустимите 5 процентни пункта
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Моделът е несигурен (48% за ръст)
+* Очакван диапазон за 7 дни: -11.1% до +11.1% (медиана -1.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.05)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Post-quantum cryptography is still safe - Cloudflare Blog
+* 'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning - CNBC
+* Internet Computer falls amid seller pressure and weak technical signals - Traders Union
+* 🚀 $ICP – THE FUTURE OF THE INTERNET IS HERE! - Binance
+* Internet Computer’s rebound needs a daily close above $1.97 resistance - Cryptonews.net
+
+Не е финансов съвет.

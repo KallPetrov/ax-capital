@@ -1,0 +1,41 @@
+AERO-USD  (2026-12-02 21:26)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.00
+Връх: 0.30 (2022-03-29)
+Дъно: 0.00 (2022-05-12)
+Макс. спад: -100.0%   Сега от върха: -100.0%
+Промяна за 1 г.: -76.1%
+Най-дълбоки спадове:
+  -100%  дъно 2022-05-12  (2022-03-30 -> не е възстановен)
+  -50%  дъно 2022-02-24  (2022-02-23 -> 2022-03-29)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 46%
+Диапазон 10/50/90%: -13.6% / -1.6% / +20.2%
+Точност (walk-forward): 56.4%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:26
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -21%  Sharpe 0.58  макс.спад -96%
+Buy&Hold:  -100%  Sharpe 0.30  макс.спад -100%
+Сделки: 182   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Моделът е несигурен (46% за ръст)
+* Очакван диапазон за 7 дни: -13.6% до +20.2% (медиана -1.6%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+
+-- НОВИНИ --
+* Aerodrome Finance rallies as upward price move aligns with strong bullish momentum - Traders Union
+* Convert 0.01 AERO (Aerodrome Finance) to ILS (Israeli New Shekel) - Bybit
+* Convert 1 AUD (AUD) to AERO (Aerodrome Finance) - Bybit
+* Caterpillar Inc. Price, CATc Price, Live Charts, and Marketcap - Coinbase India - Coinbase
+* Vitality Academy vs. Fortress: Map 2 Winner - Coinbase
+
+Не е финансов съвет.

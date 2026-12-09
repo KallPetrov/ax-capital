@@ -1,0 +1,43 @@
+DOT-USD  (2026-12-02 21:10)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.67
+Връх: 53.88 (2021-11-04)
+Дъно: 0.63 (2026-11-29)
+Макс. спад: -98.8%   Сега от върха: -98.8%
+Промяна за 1 г.: -70.3%
+Най-дълбоки спадове:
+  -99%  дъно 2026-11-29  (2021-11-05 -> не е възстановен)
+  -77%  дъно 2021-07-20  (2021-05-15 -> 2021-11-01)
+  -40%  дъно 2020-10-06  (2020-09-01 -> 2020-12-28)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 47%
+Диапазон 10/50/90%: -8.5% / -2.8% / +9.1%
+Точност (walk-forward): 45.4%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:10
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -65%  Sharpe -0.33  макс.спад -77%
+Buy&Hold:  -86%  Sharpe -0.32  макс.спад -94%
+Сделки: 151   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (47% за ръст)
+* Очакван диапазон за 7 дни: -8.5% до +9.1% (медиана -2.8%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.03)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Polkadot (DOT) Price Prediction 2026, 2027 – 2030: Can DOT Price Reach $60? - Coinpedia
+* Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com
+* Virtune AB (Publ) ("Virtune”) has completed the rebalancing for December 2026 of its Virtune Coinbase 50 Index ETP - The Manila Times
+* Polkadot technical analysis: Buyers control intraday action while overbought signals limit upside - Traders Union
+* Convert 1 DOT (Polkadot) to GEL (Georgian Lari) - Bybit
+
+Не е финансов съвет.

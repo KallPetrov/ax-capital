@@ -1,0 +1,71 @@
+CHZ-USD  (2026-12-03 15:59)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 0.01
+Връх: 0.77 (2021-04-16)
+Дъно: 0.00 (2019-09-27)
+Макс. спад: -98.9%   Сега от върха: -98.9%
+Промяна за 1 г.: -73.2%
+Най-дълбоки спадове:
+  -99%  дъно 2026-12-03  (2021-04-17 -> не е възстановен)
+  -79%  дъно 2019-09-27  (2019-07-10 -> 2020-08-14)
+  -53%  дъно 2020-10-31  (2020-08-18 -> 2020-12-26)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 36%
+Диапазон 10/50/90%: -10.4% / +0.4% / +12.3%
+Точност (walk-forward): 50.4%  (50% = налучкване)
+Модел обучен: 2026-12-03 15:59
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 133%  Sharpe 0.55  макс.спад -81%
+Buy&Hold:  -55%  Sharpe 0.45  макс.спад -99%
+Сделки: 313   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2740, hit 49.3%, Sharpe 0.34, MDD -84.2%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.2729, Sharpe 0.17, MDD -89.4%; Δ Brier +0.0011, Δ Sharpe -0.17, Δ MDD -5.2%; сравнителен baseline Brier 0.2740, Sharpe 0.34, MDD -84.2% — Drawdown се влошава над допустимите 5 процентни пункта
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2716, Sharpe 0.57, MDD -72.1%; Δ Brier +0.0024, Δ Sharpe +0.23, Δ MDD +12.1%; сравнителен baseline Brier 0.2740, Sharpe 0.34, MDD -84.2% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2700, Sharpe 0.49, MDD -73.1%; Δ Brier +0.0040, Δ Sharpe +0.15, Δ MDD +11.1%; сравнителен baseline Brier 0.2740, Sharpe 0.34, MDD -84.2% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 36% шанс за ръст
+* Очакван диапазон за 7 дни: -10.4% до +12.3% (медиана +0.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.01)
+
+-- НОВИНИ --
+* Chiliz (CHZ) Price Prediction 2026, 2027 – 2030: Will CHZ Price Hit $1.00? - Coinpedia
+* SBI Digital Trust Becomes Chiliz Chain Validator - Cryptonews.net
+* Chiliz to Be Integrated With SBI DigiTrust - TradingView
+* SBI Digital Trust Begins Validator Operations on Chiliz Chain, First Japanese Firm to Join Network Infrastructure - BigGo Finance
+* SBI Digital Trust Begins Validator Operations on Chiliz Chain - Iolite（アイオライト）
+
+Не е финансов съвет.

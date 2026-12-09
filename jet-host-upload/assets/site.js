@@ -44,13 +44,13 @@
           ['/', 'lucide-house', 'Home'],
           ['/markets/', 'lucide-chart-column', 'Markets'],
           ['/blog/', 'lucide-newspaper', 'Blog'],
-          ['/terminal/', 'lucide-zap', 'Terminal'],
+          ['/terminal/', 'lucide-zap', 'aX Terminal'],
         ]
       : [
           ['/', 'lucide-house', 'Начало'],
           ['/markets/', 'lucide-chart-column', 'Пазари'],
           ['/blog/', 'lucide-newspaper', 'Блог'],
-          ['/terminal/', 'lucide-zap', 'Терминал'],
+          ['/terminal/', 'lucide-zap', 'aX Terminal'],
         ];
     const currentPath = window.location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
     const activePath = currentPath === '/' ? '/' : items
@@ -163,8 +163,23 @@
         .sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
       const search = document.querySelector('[data-post-search]');
       const categoryButtons = [...document.querySelectorAll('[data-post-category]')];
+      const pagination = list.parentElement.querySelector('[data-post-pagination]');
+      const pageSize = Number(list.dataset.pageSize) || 6;
       let selectedCategory = 'all';
-      const renderPosts = () => {
+      let currentPage = 1;
+      const renderPagination = (pageCount) => {
+        if (!pagination) return;
+        pagination.hidden = pageCount <= 1;
+        pagination.setAttribute('aria-label', language === 'en' ? 'Blog pages' : 'Страници на блога');
+        pagination.innerHTML = Array.from({ length: pageCount }, (_, index) => {
+          const page = index + 1;
+          const current = page === currentPage;
+          const label = language === 'en' ? `Page ${page}` : `Страница ${page}`;
+          return `<button type="button" data-page="${page}" aria-label="${label}"${current ? ' aria-current="page"' : ''}>${page}</button>`;
+        }).join('');
+      };
+      const renderPosts = (resetPage = false) => {
+        if (resetPage) currentPage = 1;
         const locale = language === 'en' ? 'en' : 'bg';
         const query = search?.value.trim().toLocaleLowerCase(locale) ?? '';
         const filtered = visible.filter((post) => {
@@ -173,14 +188,24 @@
             ? `${post.title_en ?? post.title ?? ''} ${post.excerpt_en ?? post.excerpt ?? ''} ${post.category_en ?? post.category ?? ''}`.toLocaleLowerCase(locale)
             : `${post.title ?? ''} ${post.excerpt ?? ''} ${post.category ?? ''}`.toLocaleLowerCase(locale);
           return matchesCategory && searchable.includes(query);
-        }).slice(0, limit);
+        });
         if (!filtered.length) {
           list.innerHTML = visible.length
             ? `<p class="empty-state">${language === 'en' ? 'No articles found.' : 'Няма намерени статии.'}</p>`
             : `<p class="empty-state">${language === 'en' ? 'No articles have been published yet. Check back soon.' : 'Все още няма публикувани статии. Очаквайте скоро нови анализи.'}</p>`;
+          if (pagination) {
+            pagination.hidden = true;
+            pagination.replaceChildren();
+          }
           return;
         }
-        list.innerHTML = filtered.map((post) => {
+        const pageCount = pagination ? Math.ceil(filtered.length / pageSize) : 1;
+        currentPage = Math.min(currentPage, pageCount);
+        const pagePosts = pagination
+          ? filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize)
+          : filtered.slice(0, limit);
+        renderPagination(pageCount);
+        list.innerHTML = pagePosts.map((post) => {
           const title = escapeHtml(language === 'en' ? (post.title_en || post.title || 'Untitled') : (post.title || 'Без заглавие'));
           const excerpt = escapeHtml(language === 'en' ? (post.excerpt_en || post.excerpt || '') : (post.excerpt || ''));
           const category = escapeHtml(language === 'en' ? (post.category_en || post.category || 'Analysis') : (post.category || 'Анализ'));
@@ -203,12 +228,23 @@
         }).join('');
       };
       rerenderPosts = renderPosts;
-      search?.addEventListener('input', renderPosts);
+      search?.addEventListener('input', () => renderPosts(true));
       categoryButtons.forEach((button) => button.addEventListener('click', () => {
         selectedCategory = button.dataset.postCategory || 'all';
         categoryButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
-        renderPosts();
+        renderPosts(true);
       }));
+      pagination?.addEventListener('click', (event) => {
+        if (!(event.target instanceof Element)) return;
+        const button = event.target.closest('button[data-page]');
+        if (!(button instanceof HTMLButtonElement)) return;
+        const nextPage = Number(button.dataset.page);
+        if (!Number.isInteger(nextPage) || nextPage < 1) return;
+        currentPage = nextPage;
+        renderPosts();
+        pagination.querySelector('[aria-current="page"]')?.focus({ preventScroll: true });
+        list.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
       renderPosts();
     } catch (error) {
       console.error('Unable to load blog posts:', error);
@@ -289,7 +325,7 @@ const loadMarketCoins = async () => {
     console.error('Unable to read cached market data:', error);
   }
   const coins = await fetchJson(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=${currency}&order=market_cap_desc&per_page=50&page=1&sparkline=false&price_change_percentage=24h`);
-  if (!Array.isArray(coins)) throw new Error('CoinGecko market response must be an array');
+  if (!Array.isArray(coins) || coins.length === 0) throw new Error('CoinGecko market response must contain at least one coin.');
   try {
     sessionStorage.setItem(cacheKey, JSON.stringify({ savedAt: Date.now(), coins }));
   } catch (error) {
@@ -306,17 +342,96 @@ const dashboard = document.querySelector('[data-market-dashboard]');
 const moversList = document.querySelector('[data-movers-list]');
 if (dashboard || moversList || tickerTrack) {
   const marketStatus = document.querySelector('[data-market-status]');
+  const globalCacheKey = `ax-global-indicators-v1-${currency}`;
+  const globalFreshFor = 180_000;
+  const globalStaleFor = 21_600_000;
+  const isCompleteGlobalData = (data) => {
+    const values = ['marketCap', 'volume', 'btcDominance', 'ethDominance', 'activeCoins', 'marketChange'];
+    return values.every((key) => data?.[key] !== null && data?.[key] !== undefined && data?.[key] !== ''
+      && Number.isFinite(Number(data[key])))
+      && Number(data.marketCap) > 0
+      && Number(data.volume) >= 0
+      && Number(data.btcDominance) >= 0
+      && Number(data.btcDominance) <= 100
+      && Number(data.ethDominance) >= 0
+      && Number(data.ethDominance) <= 100
+      && Number(data.activeCoins) >= 0;
+  };
+  const readGlobalCache = () => {
+    try {
+      const cached = JSON.parse(sessionStorage.getItem(globalCacheKey) || 'null');
+      return cached && Number.isFinite(cached.fetchedAt) && isCompleteGlobalData(cached.data) ? cached : null;
+    } catch (error) {
+      console.error('Unable to read cached global indicators:', error);
+      return null;
+    }
+  };
+  const saveGlobalCache = (data) => {
+    try {
+      sessionStorage.setItem(globalCacheKey, JSON.stringify({ fetchedAt: data.fetchedAt, data }));
+    } catch (error) {
+      console.error('Unable to cache global indicators:', error);
+    }
+  };
+  const loadGlobalIndicators = async () => {
+    const cached = readGlobalCache();
+    if (cached && Date.now() - cached.fetchedAt < globalFreshFor) return cached.data;
+    try {
+      const response = await fetchJson('https://api.coingecko.com/api/v3/global');
+      const data = {
+        marketCap: response.data?.total_market_cap?.[currency],
+        volume: response.data?.total_volume?.[currency],
+        btcDominance: response.data?.market_cap_percentage?.btc,
+        ethDominance: response.data?.market_cap_percentage?.eth,
+        activeCoins: response.data?.active_cryptocurrencies,
+        marketChange: response.data?.[`market_cap_change_percentage_24h_${currency}`],
+        provider: 'CoinGecko',
+        fallback: false,
+        fetchedAt: Date.now(),
+      };
+      if (!isCompleteGlobalData(data)) throw new Error('CoinGecko global response is missing one or more required indicators.');
+      saveGlobalCache(data);
+      return data;
+    } catch (primaryError) {
+      console.error('Unable to load global indicators from CoinGecko:', primaryError);
+    }
+    try {
+      const [global, ethereum] = await Promise.all([
+        fetchJson('https://api.coinpaprika.com/v1/global'),
+        fetchJson('https://api.coinpaprika.com/v1/tickers/eth-ethereum?quotes=USD'),
+      ]);
+      const marketCap = Number(global.market_cap_usd);
+      const data = {
+        marketCap,
+        volume: Number(global.volume_24h_usd),
+        btcDominance: Number(global.bitcoin_dominance_percentage),
+        ethDominance: (Number(ethereum.quotes?.USD?.market_cap) / marketCap) * 100,
+        activeCoins: Number(global.cryptocurrencies_number),
+        marketChange: Number(global.market_cap_change_24h),
+        provider: 'CoinPaprika',
+        fallback: true,
+        fetchedAt: Date.now(),
+      };
+      if (!isCompleteGlobalData(data)) throw new Error('CoinPaprika global response is missing one or more required indicators.');
+      saveGlobalCache(data);
+      return data;
+    } catch (fallbackError) {
+      console.error('Unable to load global indicators from CoinPaprika:', fallbackError);
+      if (cached && Date.now() - cached.fetchedAt < globalStaleFor) return { ...cached.data, stale: true };
+      throw new Error('Both global market data sources are unavailable.');
+    }
+  };
   const renderGlobal = (data) => {
     const stats = {
-      'market-cap': data.total_market_cap?.[currency],
-      volume: data.total_volume?.[currency],
-      'btc-dominance': data.market_cap_percentage?.btc,
-      'eth-dominance': data.market_cap_percentage?.eth,
-      'active-coins': data.active_cryptocurrencies,
+      'market-cap': data.marketCap,
+      volume: data.volume,
+      'btc-dominance': data.btcDominance,
+      'eth-dominance': data.ethDominance,
+      'active-coins': data.activeCoins,
     };
     Object.entries(stats).forEach(([key, value]) => {
       const element = document.querySelector(`[data-stat="${key}"]`);
-      if (element) element.textContent = value == null
+      if (element) element.textContent = !Number.isFinite(Number(value))
         ? '—'
         : key.endsWith('dominance')
           ? `${Number(value).toFixed(1)}%`
@@ -324,13 +439,26 @@ if (dashboard || moversList || tickerTrack) {
             ? new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'bg-BG').format(value)
             : formatMoney(value);
     });
-    const change = data[`market_cap_change_percentage_24h_${currency}`]
-      ?? data.market_cap_change_percentage_24h_usd;
     const changeElement = document.querySelector('[data-stat="market-change"]');
-    if (changeElement && change != null) {
-      changeElement.textContent = `${change > 0 ? '+' : ''}${Number(change).toFixed(2)}%`;
-      changeElement.classList.toggle('positive', change >= 0);
-      changeElement.classList.toggle('negative', change < 0);
+    if (changeElement) {
+      const change = Number(data.marketChange);
+      changeElement.textContent = Number.isFinite(change) ? `${change > 0 ? '+' : ''}${change.toFixed(2)}%` : '—';
+      changeElement.classList.toggle('positive', Number.isFinite(change) && change >= 0);
+      changeElement.classList.toggle('negative', Number.isFinite(change) && change < 0);
+    }
+  };
+  const renderGlobalUnavailable = () => {
+    document.querySelectorAll('[data-stat]').forEach((element) => { element.textContent = '—'; });
+  };
+  const renderMarketsUnavailable = () => {
+    ['[data-breadth-up]', '[data-breadth-down]', '[data-breadth-total]'].forEach((selector) => {
+      const element = document.querySelector(selector);
+      if (element) element.textContent = '—';
+    });
+    const meter = document.querySelector('[data-breadth-meter]');
+    if (meter) meter.style.width = '0%';
+    if (moversList) {
+      moversList.innerHTML = `<p class="empty-state">${document.documentElement.lang === 'en' ? 'Market movement data is temporarily unavailable.' : 'Данните за пазарните движения временно не са налични.'}</p>`;
     }
   };
   const renderMarkets = (coins) => {
@@ -376,6 +504,7 @@ if (dashboard || moversList || tickerTrack) {
   };
   const renderFearGreed = (entry) => {
     const value = Number(entry.value);
+    if (!Number.isFinite(value) || value < 0 || value > 100) throw new Error('Fear & Greed value is outside the expected range.');
     const labels = {
       'Extreme Fear': document.documentElement.lang === 'en' ? 'Extreme fear' : 'Краен страх',
       Fear: document.documentElement.lang === 'en' ? 'Fear' : 'Страх',
@@ -390,26 +519,79 @@ if (dashboard || moversList || tickerTrack) {
     if (labelElement) labelElement.textContent = labels[entry.value_classification] || entry.value_classification;
     if (meter) meter.style.marginLeft = `${Math.max(0, Math.min(100, value))}%`;
   };
+  const renderFearGreedUnavailable = () => {
+    const valueElement = document.querySelector('[data-fng-value]');
+    const labelElement = document.querySelector('[data-fng-label]');
+    const meter = document.querySelector('[data-fng-meter]');
+    if (valueElement) valueElement.textContent = '—';
+    if (labelElement) labelElement.textContent = document.documentElement.lang === 'en' ? 'Temporarily unavailable' : 'Временно недостъпен';
+    if (meter) meter.style.marginLeft = '0%';
+  };
   refreshDashboard = async () => {
     const failures = [];
-    const requests = [
-      dashboard && fetchJson('https://api.coingecko.com/api/v3/global')
-        .then(renderGlobal)
-        .catch((error) => { console.error('Unable to load global market data:', error); failures.push('global'); }),
-      (dashboard || moversList || tickerTrack) && loadMarketCoins()
-        .then(renderMarkets)
-        .catch((error) => { console.error('Unable to load market movers:', error); failures.push('markets'); }),
-      dashboard && fetchJson('https://api.alternative.me/fng/?limit=1&format=json')
+    const requests = [];
+    let globalData;
+    if (dashboard) {
+      requests.push(loadGlobalIndicators()
+        .then((data) => { globalData = data; renderGlobal(data); })
+        .catch((error) => {
+          console.error('Unable to load global indicators from either provider:', error);
+          renderGlobalUnavailable();
+          failures.push('global');
+        }));
+      requests.push(fetchJson('https://api.alternative.me/fng/?limit=1&format=json')
         .then((response) => {
           if (!Array.isArray(response.data) || !response.data[0]) throw new Error('Fear & Greed response did not contain data');
           renderFearGreed(response.data[0]);
         })
-        .catch((error) => { console.error('Unable to load Fear & Greed data:', error); failures.push('sentiment'); }),
-    ].filter(Boolean);
+        .catch((error) => {
+          console.error('Unable to load Fear & Greed data:', error);
+          renderFearGreedUnavailable();
+          failures.push('sentiment');
+        }));
+    }
+    if (dashboard || moversList || tickerTrack) {
+      requests.push(loadMarketCoins()
+        .then(renderMarkets)
+        .catch((error) => {
+          console.error('Unable to load market movers:', error);
+          renderMarketsUnavailable();
+          failures.push('markets');
+        }));
+    }
     await Promise.all(requests);
-    if (marketStatus) marketStatus.textContent = failures.length
-      ? `${document.documentElement.lang === 'en' ? 'Some market data is unavailable' : 'Част от пазарните данни временно не са налични'}: ${failures.join(', ')}.`
-      : (document.documentElement.lang === 'en' ? 'Market data from CoinGecko; sentiment from Alternative.me.' : 'Пазарни данни от CoinGecko; индекс за сентимент от Alternative.me.');
+    if (marketStatus) {
+      const english = document.documentElement.lang === 'en';
+      const messages = [];
+      if (globalData?.stale) {
+        const updatedAt = new Intl.DateTimeFormat(english ? 'en-US' : 'bg-BG', {
+          dateStyle: 'short',
+          timeStyle: 'short',
+        }).format(new Date(globalData.fetchedAt));
+        messages.push(english
+          ? `Showing the last cached global indicators from ${globalData.provider}, fetched ${updatedAt}; live sources are unavailable.`
+          : `Показваме последните кеширани глобални показатели от ${globalData.provider}, заредени на ${updatedAt}; източниците временно не отговарят.`);
+      } else if (globalData?.fallback) {
+        messages.push(english
+          ? 'Global indicators are from the CoinPaprika backup source; market prices are from CoinGecko.'
+          : 'Глобалните показатели са от резервния източник CoinPaprika; пазарните цени са от CoinGecko.');
+      } else if (failures.includes('global')) {
+        messages.push(english
+          ? 'Global indicators are temporarily unavailable from both data providers.'
+          : 'Глобалните показатели временно не са достъпни от двата източника.');
+      } else {
+        messages.push(english
+          ? 'Global indicators and market prices are from CoinGecko; sentiment is from Alternative.me.'
+          : 'Глобалните показатели и пазарните цени са от CoinGecko; сентиментът е от Alternative.me.');
+      }
+      if (failures.includes('markets')) {
+        messages.push(english ? 'Market breadth and top movers are temporarily unavailable.' : 'Пазарната ширина и топ движенията временно не са налични.');
+      }
+      if (failures.includes('sentiment')) {
+        messages.push(english ? 'The Fear & Greed index is temporarily unavailable.' : 'Индексът „Страх и алчност“ временно не е наличен.');
+      }
+      marketStatus.textContent = messages.join(' ');
+    }
   };
   window.setInterval(refreshDashboard, 120_000);
 }

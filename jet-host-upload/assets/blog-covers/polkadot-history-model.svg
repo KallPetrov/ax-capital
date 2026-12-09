@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Polkadot исторически спад и вероятностен диапазон</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#2c1c2a"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#b497aa" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M120 175 290 240 430 285 560 365 720 390 900 455 1080 480" fill="none" stroke="#e78ab7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M770 240V430M740 240H800M740 430H800" stroke="#38cfbd" stroke-width="8"/><circle cx="770" cy="330" r="16" fill="#f2b35d"/>
+  <g fill="#e6dce5"><circle cx="280" cy="450" r="17"/><circle cx="340" cy="450" r="17"/><circle cx="310" cy="500" r="17"/></g><text x="1090" y="575" fill="#a89aa5" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">DOT / HISTORY / RANGE</text>
+</svg>

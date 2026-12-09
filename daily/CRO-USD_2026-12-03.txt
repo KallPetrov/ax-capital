@@ -1,0 +1,76 @@
+CRO-USD  (2026-12-03 16:38)
+
+СИГНАЛ: ВНИМАНИЕ - слаб сигнал, изчакай   (оценка -3)
+
+-- ИСТОРИЯ --
+Цена сега: 0.04
+Връх: 0.90 (2021-11-23)
+Дъно: 0.01 (2019-02-07)
+Макс. спад: -96.1%   Сега от върха: -96.1%
+Промяна за 1 г.: -68.3%
+Най-дълбоки спадове:
+  -96%  дъно 2026-12-03  (2021-11-24 -> не е възстановен)
+  -75%  дъно 2019-12-02  (2019-07-12 -> 2020-06-06)
+  -69%  дъно 2020-12-23  (2020-09-02 -> 2021-02-22)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 30%
+Диапазон 10/50/90%: -9.3% / -3.5% / +12.2%
+Точност (walk-forward): 57.4%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:38
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 192%  Sharpe 0.56  макс.спад -84%
+Buy&Hold:  -73%  Sharpe 0.24  макс.спад -96%
+Сделки: 304   Превъзхожда B&H: ДА
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2501, hit 57.0%, Sharpe 0.64, MDD -64.2%
+* sentiment_onchain: ОТХВЪРЛЕН, Brier 0.2549, Sharpe 0.41, MDD -77.2%; Δ Brier -0.0048, Δ Sharpe -0.24, Δ MDD -13.0%; сравнителен baseline Brier 0.2501, Sharpe 0.64, MDD -64.2% — Drawdown се влошава над допустимите 5 процентни пункта
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2477, Sharpe 0.73, MDD -68.0%; Δ Brier +0.0024, Δ Sharpe +0.09, Δ MDD -3.7%; сравнителен baseline Brier 0.2501, Sharpe 0.64, MDD -64.2% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2481, Sharpe 0.72, MDD -59.0%; Δ Brier +0.0020, Δ Sharpe +0.07, Δ MDD +5.2%; сравнителен baseline Brier 0.2501, Sharpe 0.64, MDD -64.2% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 30% шанс за ръст
+* Очакван диапазон за 7 дни: -9.3% до +12.2% (медиана -3.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 23: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.04)
+
+-- НОВИНИ --
+* CRO Price Prediction: $0.039 Price Puts Cronos and Ult in Focus - Bitcoin Foundation
+* Cronos: Team presents 2027 roadmap for Ult, Cronos Network, and CRO - 03 Dec 2026 - TradingView
+* Crypto.com Exchange and OG.com Partner with Haruko to Bring Regulated Prediction Markets to Institutional Traders - Crypto.com
+* Cronos Price Today | Live CRO Price, Chart & Market Data - Binance
+* What's behind Cronos's latest 8.9% price pullback? - Traders Union
+
+Не е финансов съвет.

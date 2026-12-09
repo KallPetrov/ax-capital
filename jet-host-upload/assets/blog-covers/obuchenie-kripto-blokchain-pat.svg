@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Учебна пътна карта за криптовалути и блокчейн</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202039"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9d9abc" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M170 395C330 145 455 505 625 300S900 145 1050 250" fill="none" stroke="#9186ef" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 1"/>
+  <g><circle cx="190" cy="365" r="48" fill="#16252e" stroke="#37cfbd" stroke-width="6"/><circle cx="405" cy="300" r="48" fill="#292337" stroke="#f2b35d" stroke-width="6"/><circle cx="625" cy="300" r="48" fill="#16252e" stroke="#37cfbd" stroke-width="6"/><circle cx="835" cy="215" r="48" fill="#292337" stroke="#f2b35d" stroke-width="6"/><circle cx="1040" cy="250" r="48" fill="#16252e" stroke="#37cfbd" stroke-width="6"/></g>
+  <g fill="#dbe5ed" font-family="Inter,sans-serif" font-size="24" font-weight="700" text-anchor="middle"><text x="190" y="374">01</text><text x="405" y="309">02</text><text x="625" y="309">03</text><text x="835" y="224">04</text><text x="1040" y="259">05</text></g>
+  <text x="1090" y="575" fill="#a6a2b7" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">LEARN / PRACTICE / REVIEW</text>
+</svg>

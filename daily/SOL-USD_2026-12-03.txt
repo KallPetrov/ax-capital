@@ -1,0 +1,72 @@
+SOL-USD  (2026-12-03 16:32)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 66.56
+Връх: 261.87 (2025-01-18)
+Дъно: 0.52 (2020-05-11)
+Макс. спад: -96.3%   Сега от върха: -74.6%
+Промяна за 1 г.: -54.1%
+Най-дълбоки спадове:
+  -96%  дъно 2022-12-29  (2021-11-07 -> 2025-01-18)
+  -76%  дъно 2026-06-06  (2025-01-19 -> не е възстановен)
+  -75%  дъно 2020-12-23  (2020-09-01 -> 2021-02-02)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 72%
+Диапазон 10/50/90%: -6.0% / +3.5% / +12.4%
+Точност (walk-forward): 51.8%  (50% = налучкване)
+Модел обучен: 2026-12-03 16:32
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 58%  Sharpe 0.52  макс.спад -63%
+Buy&Hold:  344%  Sharpe 0.94  макс.спад -76%
+Сделки: 222   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* binance_derivatives: ok
+* exchange_flow_proxy: ok
+* blockchain: not_applicable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* defillama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* alternative_me: използваеми признаци 2/2, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_funding: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: не
+* binance_derivatives: използваеми признаци 2/5, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_proxy: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* exchange_flow_real: използваеми признаци 0/0, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 90/90, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/90, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2701, hit 50.2%, Sharpe 0.10, MDD -77.9%
+* sentiment_onchain: ПРИЕТ, Brier 0.2696, Sharpe 0.27, MDD -72.0%; Δ Brier +0.0005, Δ Sharpe +0.17, Δ MDD +5.9%; сравнителен baseline Brier 0.2701, Sharpe 0.10, MDD -77.9% — Подобрява OOS Sharpe без съществено влошаване на drawdown
+* derivatives: ПРИЕТ, Brier 0.2842, Sharpe -0.13, MDD -67.7%; Δ Brier +0.0041, Δ Sharpe +0.10, Δ MDD -0.6%; сравнителен baseline Brier 0.2883, Sharpe -0.24, MDD -67.1% — Подобрява OOS Brier
+* stable_defi: ПРИЕТ, Brier 0.2683, Sharpe 0.07, MDD -77.6%; Δ Brier +0.0018, Δ Sharpe -0.02, Δ MDD +0.3%; сравнителен baseline Brier 0.2701, Sharpe 0.10, MDD -77.9% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2640, Sharpe 0.15, MDD -76.5%; Δ Brier +0.0061, Δ Sharpe +0.06, Δ MDD +1.4%; сравнителен baseline Brier 0.2701, Sharpe 0.10, MDD -77.9% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава 72% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -6.0% до +12.4% (медиана +3.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.07)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning? - Benzinga
+* Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana - 24/7 Wall St.
+* Solana extends losses as quantum computing fears add to mounting macro pressures. What's next? - investingLive
+* Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Motley Fool
+* Solana accelerates quantum security upgrade for March 2027 rollout - Crypto News
+
+Не е финансов съвет.

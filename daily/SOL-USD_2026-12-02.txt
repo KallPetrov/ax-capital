@@ -1,0 +1,43 @@
+SOL-USD  (2026-12-02 21:08)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 72.29
+Връх: 261.87 (2025-01-18)
+Дъно: 0.52 (2020-05-11)
+Макс. спад: -96.3%   Сега от върха: -72.4%
+Промяна за 1 г.: -47.9%
+Най-дълбоки спадове:
+  -96%  дъно 2022-12-29  (2021-11-07 -> 2025-01-18)
+  -76%  дъно 2026-06-06  (2025-01-19 -> не е възстановен)
+  -75%  дъно 2020-12-23  (2020-09-01 -> 2021-02-02)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 47%
+Диапазон 10/50/90%: -6.6% / -1.4% / +7.9%
+Точност (walk-forward): 48.0%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:08
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -29%  Sharpe 0.10  макс.спад -79%
+Buy&Hold:  308%  Sharpe 0.90  макс.спад -76%
+Сделки: 206   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (47% за ръст)
+* Очакван диапазон за 7 дни: -6.6% до +7.9% (медиана -1.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.02)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore
+* Solana's Toly on crypto moving past its '90s era | CoinDesk Videos - CoinDesk
+* Meteora hits $949M record in Solana tokenized equities trading for November - Crypto Briefing
+* Solana to Close Incubator Cohort 6 Applications on December 4 - TradingView
+* Solana Price Prediction: Depressed DEX Volumes Anticipate Drop to $65 or Lower - FXEmpire
+
+Не е финансов съвет.

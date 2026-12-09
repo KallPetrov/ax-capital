@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">RENDER моделни показатели и риск</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#2b2138"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#a99ab9" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <g fill="#9374c2"><rect x="190" y="370" width="90" height="150" rx="10"/><rect x="340" y="300" width="90" height="220" rx="10"/><rect x="490" y="400" width="90" height="120" rx="10"/><rect x="640" y="250" width="90" height="270" rx="10"/><rect x="790" y="335" width="90" height="185" rx="10"/><rect x="940" y="285" width="90" height="235" rx="10"/></g>
+  <path d="M160 300 360 340 540 235 700 390 900 280 1060 310" fill="none" stroke="#38cfbd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="175" fill="#d2c2e9" font-family="Inter,sans-serif" font-size="30" font-weight="700">RENDER</text><text x="1090" y="575" fill="#a89cb4" font-family="Inter,sans-serif" font-size="24" text-anchor="end" letter-spacing="4">MODEL OUTPUT / RISK</text>
+</svg>

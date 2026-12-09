@@ -1,0 +1,43 @@
+GT-USD  (2026-12-02 21:22)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 7.17
+Връх: 25.38 (2025-01-25)
+Дъно: 0.32 (2019-12-17)
+Макс. спад: -77.1%   Сега от върха: -71.8%
+Промяна за 1 г.: -30.2%
+Най-дълбоки спадове:
+  -77%  дъно 2021-07-20  (2021-05-13 -> 2024-11-24)
+  -76%  дъно 2026-06-06  (2025-01-26 -> не е възстановен)
+  -65%  дъно 2019-12-17  (2019-08-27 -> 2021-02-09)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 38%
+Диапазон 10/50/90%: -6.4% / -1.4% / +5.3%
+Точност (walk-forward): 50.0%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:22
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -2%  Sharpe 0.28  макс.спад -88%
+Buy&Hold:  356%  Sharpe 0.72  макс.спад -77%
+Сделки: 356   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 38% шанс за ръст
+* Очакван диапазон за 7 дни: -6.4% до +5.3% (медиана -1.4%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.03)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Will GT extend its upward move amid prevailing buyer support? - Traders Union
+* Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open
+* Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%
+* Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA
+* SBI-backed B2C2 wins New York crypto license as it expands on Wall Street
+
+Не е финансов съвет.

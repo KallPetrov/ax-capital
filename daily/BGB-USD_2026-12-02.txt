@@ -1,0 +1,44 @@
+BGB-USD  (2026-12-02 21:19)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.51
+Връх: 8.10 (2024-12-27)
+Дъно: 0.06 (2021-08-12)
+Макс. спад: -81.4%   Сега от върха: -81.4%
+Промяна за 1 г.: -58.0%
+Най-дълбоки спадове:
+  -81%  дъно 2026-12-01  (2024-12-28 -> не е възстановен)
+  -51%  дъно 2022-06-18  (2022-04-04 -> 2022-10-20)
+  -38%  дъно 2024-08-07  (2024-06-02 -> 2024-11-13)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 48%
+Диапазон 10/50/90%: -5.6% / -0.5% / +5.9%
+Точност (walk-forward): 48.9%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:19
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 62%  Sharpe 0.48  макс.спад -71%
+Buy&Hold:  670%  Sharpe 1.10  макс.спад -81%
+Сделки: 270   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Моделът е несигурен (48% за ръст)
+* Очакван диапазон за 7 дни: -5.6% до +5.9% (медиана -0.5%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 23: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.05)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* How to Sell ANUBISCHAIN_ (Anubis) | Sell ANUBISCHAIN - Bitget
+* Bitget Token Price (BGB/USD) Today | Live Price, Market Cap & Chart - Binance
+* Bitget Private Wealth Management Lowers Entry to 50,000 USDT - FinanceX Magazine
+* How to sell Arc Astra Network (ARCASTRA) via a crypto wallet - Bitget
+* Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses - The Block
+
+Не е финансов съвет.

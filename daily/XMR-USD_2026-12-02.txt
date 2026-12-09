@@ -1,0 +1,43 @@
+XMR-USD  (2026-12-02 21:13)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
+
+-- ИСТОРИЯ --
+Цена сега: 383.28
+Връх: 713.44 (2026-01-14)
+Дъно: 33.01 (2020-03-12)
+Макс. спад: -78.5%   Сега от върха: -46.3%
+Промяна за 1 г.: -3.7%
+Най-дълбоки спадове:
+  -78%  дъно 2022-06-18  (2021-05-10 -> 2026-01-11)
+  -72%  дъно 2020-03-12  (2019-06-25 -> 2020-10-11)
+  -59%  дъно 2026-02-05  (2026-01-15 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 75%
+Диапазон 10/50/90%: -7.4% / +1.8% / +14.0%
+Точност (walk-forward): 50.0%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:13
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 509%  Sharpe 0.79  макс.спад -59%
+Buy&Hold:  649%  Sharpe 0.80  макс.спад -78%
+Сделки: 358   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава 75% шанс за ръст след 7 дни
+* Очакван диапазон за 7 дни: -7.4% до +14.0% (медиана +1.8%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс низходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.02)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Monero Price Holds Near $385 After KuCoin Delisting Thins Trading - CoinMarketCap
+* How to create a Monero web wallet without downloading the blockchain - Crypto News
+* Monero Price Today | Live XMR Price, Chart & Market Data - Binance
+* KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31 - Cryptonews
+* Zcash Rebounds Above $13 Billion Market Cap as Kucoin Delisting Hits Monero - PrimeXBT
+
+Не е финансов съвет.

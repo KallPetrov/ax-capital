@@ -1,0 +1,43 @@
+XLM-USD  (2026-12-02 21:12)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 0.12
+Връх: 0.73 (2021-05-11)
+Дъно: 0.03 (2020-03-12)
+Макс. спад: -90.3%   Сега от върха: -83.2%
+Промяна за 1 г.: -51.9%
+Най-дълбоки спадове:
+  -90%  дъно 2022-12-31  (2021-05-12 -> не е възстановен)
+  -79%  дъно 2020-03-12  (2018-12-03 -> 2020-11-24)
+  -39%  дъно 2020-12-23  (2020-11-28 -> 2021-01-06)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 36%
+Диапазон 10/50/90%: -10.0% / -0.7% / +16.8%
+Точност (walk-forward): 55.5%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:11
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: 273%  Sharpe 0.73  макс.спад -37%
+Buy&Hold:  35%  Sharpe 0.51  макс.спад -90%
+Сделки: 284   Превъзхожда B&H: ДА
+
+-- ЗАЩО --
+* Ансамбълът дава само 36% шанс за ръст
+* Очакван диапазон за 7 дни: -10.0% до +16.8% (медиана -0.7%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 28: преотпродадена
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+
+-- НОВИНИ --
+* Stellar leads tokenized fund market cap growth with $1.1B increase - Crypto Briefing
+* What Could 25,000 Stellar (XLM) Be Worth by 2035? - 24/7 Wall St.
+* XRP vs XLM: Which Payments Coin Is Better? - Phemex
+* Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades - FXStreet
+* Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com
+
+Не е финансов съвет.

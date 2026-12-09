@@ -1,0 +1,41 @@
+ICP-USD  (2026-12-02 21:15)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.98
+Връх: 428.36 (2021-05-10)
+Дъно: 1.89 (2026-11-28)
+Макс. спад: -99.6%   Сега от върха: -99.5%
+Промяна за 1 г.: -47.4%
+Най-дълбоки спадове:
+  -100%  дъно 2026-11-28  (2021-05-11 -> не е възстановен)
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 41%
+Диапазон 10/50/90%: -10.9% / -1.3% / +7.8%
+Точност (walk-forward): 45.8%  (50% = налучкване)
+Модел обучен: 2026-12-02 21:15
+
+-- BACKTEST (out-of-sample, такса 0.1%) --
+Стратегия: -23%  Sharpe 0.16  макс.спад -70%
+Buy&Hold:  -52%  Sharpe 0.25  макс.спад -90%
+Сделки: 258   Превъзхожда B&H: НЕ
+
+-- ЗАЩО --
+* Ансамбълът дава само 41% шанс за ръст
+* Очакван диапазон за 7 дни: -10.9% до +7.8% (медиана -1.3%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 12: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Internet Computer Founder Dominic Williams Warns Post-Quantum Schemes May Have AI-Found Flaws - Cryptonews.net
+* AI didn't break encryption, but Anthropic says it found a potential weak spot - Business Insider
+* AI Crypto Coins to Watch in 2026: Top AI Tokens - CoinDCX
+* Virtune AB (Publ) ("Virtune”) has completed the rebalancing for December 2026 of its Virtune Coinbase 50 Index ETP - The Manila Times
+* Elon Musk Says He's Heard an AI Lab May Have Cracked the Encryption That Protects the Internet - 24/7 Wall St.
+
+Не е финансов съвет.
