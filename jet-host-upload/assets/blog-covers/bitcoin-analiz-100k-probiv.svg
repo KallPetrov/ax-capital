@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Bitcoin и нивото от 100 хиляди долара</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#261d16"/><stop offset="1" stop-color="#0c1018"/></linearGradient>
+    <linearGradient id="rise" x2="1"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#b1a08c" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M100 270H1100" stroke="#f59e0b" stroke-width="4" stroke-dasharray="14 12" opacity=".8"/>
+  <text x="1080" y="245" fill="#fcd9a2" font-family="Inter, sans-serif" font-size="30" text-anchor="end">$100K RESISTANCE</text>
+  <path d="M110 465 260 400 400 425 550 350 685 375 810 285 910 305 1015 165 1090 90" fill="none" stroke="url(#rise)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1090" cy="90" r="18" fill="#34d399"/>
+  <circle cx="260" cy="400" r="70" fill="#35271b" stroke="#f59e0b" stroke-width="3"/>
+  <text x="260" y="414" fill="#ffe2b2" font-family="Inter, sans-serif" font-size="32" font-weight="800" text-anchor="middle">BTC</text>
+  <path d="M110 520H1090" stroke="#f59e0b" stroke-opacity=".35" stroke-width="2"/>
+  <text x="1090" y="575" fill="#a9a39b" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">BREAKOUT WATCH</text>
+</svg>

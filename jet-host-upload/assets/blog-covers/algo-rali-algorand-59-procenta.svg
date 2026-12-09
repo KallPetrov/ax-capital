@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Ръстът на Algorand</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10251f"/><stop offset="1" stop-color="#0b101a"/></linearGradient>
+    <linearGradient id="bars" y2="1"><stop stop-color="#34d399"/><stop offset="1" stop-color="#0e7463"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#8ba99a" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <g fill="url(#bars)" opacity=".8"><rect x="125" y="395" width="72" height="125" rx="10"/><rect x="235" y="345" width="72" height="175" rx="10"/><rect x="345" y="290" width="72" height="230" rx="10"/><rect x="455" y="235" width="72" height="285" rx="10"/><rect x="565" y="165" width="72" height="355" rx="10"/></g>
+  <path d="M120 365 250 320 365 255 480 205 600 115" fill="none" stroke="#8df2c0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m565 112 42-7-8 42" fill="none" stroke="#8df2c0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="885" cy="300" r="150" fill="#142c26" stroke="#34d399" stroke-width="3"/>
+  <circle cx="885" cy="300" r="117" fill="none" stroke="#34d399" stroke-opacity=".28" stroke-width="2"/>
+  <text x="885" y="315" fill="#d7fbe8" font-family="Inter, sans-serif" font-size="58" font-weight="800" text-anchor="middle">ALGO</text>
+  <text x="885" y="378" fill="#34d399" font-family="Inter, sans-serif" font-size="32" font-weight="700" text-anchor="middle">+59%</text>
+  <text x="1100" y="555" fill="#9aa5b5" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">WEEKLY RALLY</text>
+</svg>

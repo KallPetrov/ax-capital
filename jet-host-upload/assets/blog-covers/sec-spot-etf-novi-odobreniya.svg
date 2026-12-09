@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Спот крипто ETF и институционален достъп</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10232b"/><stop offset="1" stop-color="#0b1019"/></linearGradient>
+    <linearGradient id="accent" x2="1"><stop stop-color="#12c6d6"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#92b3bb" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <g transform="translate(130 125)">
+    <rect x="20" y="35" width="310" height="350" rx="24" fill="#142832" stroke="#12c6d6" stroke-opacity=".7" stroke-width="3"/>
+    <path d="M78 120H268M78 180H268M78 240H218" stroke="#6b8791" stroke-width="12" stroke-linecap="round"/>
+    <rect x="78" y="285" width="138" height="52" rx="16" fill="#0f514c"/><text x="147" y="320" fill="#bffbe3" font-family="Inter, sans-serif" font-size="26" font-weight="700" text-anchor="middle">ETF</text>
+  </g>
+  <path d="M500 300H715" stroke="url(#accent)" stroke-width="10" stroke-linecap="round"/>
+  <path d="m685 267 37 33-37 33" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="850" cy="255" r="92" fill="#17303a" stroke="#12c6d6" stroke-width="3"/><text x="850" y="266" fill="#d9fbff" font-family="Inter, sans-serif" font-size="34" font-weight="800" text-anchor="middle">BTC</text>
+  <circle cx="1010" cy="385" r="76" fill="#18332e" stroke="#34d399" stroke-width="3"/><text x="1010" y="396" fill="#d7fbe8" font-family="Inter, sans-serif" font-size="31" font-weight="800" text-anchor="middle">ETH</text>
+  <text x="1085" y="575" fill="#a5b3b8" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">INSTITUTIONAL ACCESS</text>
+</svg>

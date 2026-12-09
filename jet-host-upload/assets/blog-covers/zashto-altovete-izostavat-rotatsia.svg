@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Ротация на капитала между Bitcoin и алткойните</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211b31"/><stop offset="1" stop-color="#0b101a"/></linearGradient>
+    <linearGradient id="flow" x2="1"><stop stop-color="#f87171"/><stop offset="1" stop-color="#12c6d6"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#a9a0bb" stroke-opacity=".1"/></pattern>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <circle cx="600" cy="315" r="168" fill="#211e34" stroke="#f87171" stroke-width="4"/>
+  <circle cx="600" cy="315" r="128" fill="none" stroke="#f87171" stroke-opacity=".28" stroke-width="2" stroke-dasharray="10 13"/>
+  <text x="600" y="305" fill="#ffe3e3" font-family="Inter, sans-serif" font-size="48" font-weight="800" text-anchor="middle">BTC</text>
+  <text x="600" y="355" fill="#fca5a5" font-family="Inter, sans-serif" font-size="22" text-anchor="middle">DOMINANCE</text>
+  <g fill="#132a35" stroke="#12c6d6" stroke-width="3">
+    <circle cx="220" cy="190" r="72"/><circle cx="980" cy="190" r="72"/><circle cx="220" cy="455" r="72"/><circle cx="980" cy="455" r="72"/>
+  </g>
+  <g fill="#d2f9fb" font-family="Inter, sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+    <text x="220" y="200">SOL</text><text x="980" y="200">ETH</text><text x="220" y="465">ALTS</text><text x="980" y="465">DEFI</text>
+  </g>
+  <g fill="none" stroke="url(#flow)" stroke-width="7" stroke-linecap="round">
+    <path d="M300 205 430 260"/><path d="M900 205 770 260"/><path d="M300 435 430 370"/><path d="M900 435 770 370"/>
+  </g>
+  <text x="1090" y="575" fill="#a9a0bb" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">CAPITAL ROTATION</text>
+</svg>

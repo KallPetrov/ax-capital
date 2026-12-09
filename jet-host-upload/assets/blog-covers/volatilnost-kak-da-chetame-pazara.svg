@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Волатилност на крипто пазара</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172033"/><stop offset="1" stop-color="#0b101a"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#93a2b8" stroke-opacity=".13"/></pattern>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+  <path d="M95 155H1100M95 315H1100M95 475H1100" stroke="#91a0b5" stroke-opacity=".2" stroke-width="2" stroke-dasharray="9 12"/>
+  <g stroke-linecap="round">
+    <path d="M190 175V405" stroke="#34d399" stroke-width="10"/><rect x="158" y="245" width="64" height="105" rx="8" fill="#34d399"/>
+    <path d="M340 130V365" stroke="#f87171" stroke-width="10"/><rect x="308" y="190" width="64" height="130" rx="8" fill="#f87171"/>
+    <path d="M490 250V500" stroke="#34d399" stroke-width="10"/><rect x="458" y="305" width="64" height="125" rx="8" fill="#34d399"/>
+    <path d="M640 120V395" stroke="#f87171" stroke-width="10"/><rect x="608" y="205" width="64" height="115" rx="8" fill="#f87171"/>
+    <path d="M790 195V500" stroke="#34d399" stroke-width="10"/><rect x="758" y="270" width="64" height="155" rx="8" fill="#34d399"/>
+    <path d="M940 115V360" stroke="#f87171" stroke-width="10"/><rect x="908" y="170" width="64" height="125" rx="8" fill="#f87171"/>
+  </g>
+  <path d="M100 520H1100" stroke="#12c6d6" stroke-width="4" stroke-opacity=".7"/>
+  <text x="1100" y="575" fill="#9aa5b5" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">VOLATILITY / RANGE / TREND</text>
+</svg>

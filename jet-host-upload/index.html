@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f1a">
+  <meta name="description" content="Ежедневни крипто анализи, живи котировки и професионален поглед към Bitcoin, Ethereum и алткойните.">
+  <title>AX Capital — Крипто анализи и пазарни данни</title>
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg?v=2">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=4">
+  <script defer src="https://widgets.coingecko.com/gecko-coin-list-widget.js"></script>
+  <script defer src="/assets/site-translations.js?v=4"></script>
+  <script defer src="/assets/site.js?v=6"></script>
+</head>
+<body>
+  <div class="ticker" aria-label="Пазарни данни">
+    <div class="ticker-track"><span>AX CAPITAL</span><i></i><span>ПАЗАРНИ ДАННИ</span><i></i><span>КРИПТО АНАЛИЗИ</span><i></i><span>AX CAPITAL</span><i></i><span>ПАЗАРНИ ДАННИ</span><i></i><span>КРИПТО АНАЛИЗИ</span></div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AX Capital — начало"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-chart-column"></use></svg></span><span>AX <b>Capital</b></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Отвори меню"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-menu"></use></svg></button>
+      <nav class="main-nav" id="main-nav"><a href="/" class="active">Начало</a><a href="/markets/">Пазари</a><a href="/blog/">Блог</a><a href="/terminal/">Terminal</a><a href="/about/">За нас</a><a href="/contact/">Контакт</a></nav>
+      <div class="site-controls"><button class="language-toggle" type="button" data-language-toggle aria-label="Switch to English">EN</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> Данни в реално време от CoinGecko</span>
+        <h1>Крипто анализи, които ви държат <span class="gradient-text">крачка напред</span></h1>
+        <p>Ежедневни пазарни анализи, живи котировки и професионален поглед към Bitcoin, Ethereum и алткойните. Всичко на едно място — бързо, точно и на български език.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/blog/">Чети анализите <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="/markets/">Разгледай пазарите <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="live-dot"></span> Пазарна ширина <span class="muted">· данните се обновяват автоматично</span></div>
+      </div>
+      <aside class="hero-card">
+        <div class="card-topline"><span>Пазарен обзор</span><span class="live-label"><i class="live-dot"></i> LIVE</span></div>
+        <div class="hero-stat"><span>Криптовалути</span><strong>10 водещи</strong></div>
+        <div class="hero-stat"><span>Източник на данните</span><strong>CoinGecko</strong></div>
+        <div class="hero-stat"><span>Обновяване</span><strong>На минута</strong></div>
+        <div class="mini-chart" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="card-footnote">Пазарните цени са информативни и могат да се променят бързо.</p>
+      </aside>
+    </section>
+
+    <section class="container section market-dashboard" data-market-dashboard aria-labelledby="market-dashboard-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Пазарен обзор</p><h2 id="market-dashboard-title">Глобални показатели</h2></div>
+      </div>
+      <div class="market-stats" data-global-stats aria-live="polite">
+        <article class="market-stat"><span>Пазарна капитализация</span><strong data-stat="market-cap">Зареждане…</strong></article>
+        <article class="market-stat"><span>Обем за 24 часа</span><strong data-stat="volume">Зареждане…</strong></article>
+        <article class="market-stat"><span>Доминиране на Bitcoin</span><strong data-stat="btc-dominance">Зареждане…</strong></article>
+        <article class="market-stat"><span>Доминиране на Ethereum</span><strong data-stat="eth-dominance">Зареждане…</strong></article>
+        <article class="market-stat"><span>Активни криптовалути</span><strong data-stat="active-coins">Зареждане…</strong></article>
+        <article class="market-stat"><span>Промяна за 24 часа</span><strong data-stat="market-change">Зареждане…</strong></article>
+      </div>
+      <div class="market-insights">
+        <article class="insight-card" data-fear-greed aria-live="polite">
+          <p class="eyebrow">Страх и алчност</p>
+          <div class="insight-value"><strong data-fng-value>—</strong><span data-fng-label>Зареждане…</span></div>
+          <div class="sentiment-meter" role="img" aria-label="Индекс на пазарния сентимент"><span data-fng-meter></span></div>
+          <p class="data-credit">Индексът се актуализира ежедневно.</p>
+        </article>
+        <article class="insight-card" data-market-breadth aria-live="polite">
+          <p class="eyebrow">Пазарна ширина · 24 часа</p>
+          <div class="breadth-value"><strong data-breadth-up>—</strong><span>нагоре</span><strong data-breadth-down>—</strong><span>надолу</span></div>
+          <div class="breadth-meter" role="img" aria-label="Съотношение на растящи и падащи криптовалути"><span data-breadth-meter></span></div>
+          <p class="data-credit" data-breadth-total>Зареждане…</p>
+        </article>
+      </div>
+      <p class="data-credit" data-market-status aria-live="polite">Пазарните показатели се зареждат от публични API.</p>
+    </section>
+
+    <section class="container section movers-section" data-market-movers>
+      <div class="section-heading">
+        <div><p class="eyebrow">Промяна за 24 часа</p><h2>Топ движения</h2></div>
+        <a class="text-link" href="/markets/">Всички пазари <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="movers-grid" data-movers-list aria-live="polite">
+        <p class="empty-state">Зареждаме пазарните движения…</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Пазарна ширина</p><h2>Топ криптовалути</h2></div>
+        <a class="text-link" href="/markets/">Всички пазари <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="section-intro">Цени, промяна за 24 часа и пазарна капитализация. Обновява се автоматично на минута.</p>
+      <div class="market-widget">
+        <gecko-coin-list-widget locale="bg" dark-mode="true" transparent-background="true" outlined="true" coin-ids="bitcoin,ethereum,tether,usd-coin,binancecoin,ripple,solana,tron,zcash,hyperliquid" initial-currency="usd"></gecko-coin-list-widget>
+      </div>
+      <p class="data-credit">Пазарните данни се предоставят от CoinGecko. При временна недостъпност на услугата данните може да не се заредят.</p>
+    </section>
+
+    <section class="feature-band">
+      <div class="container feature-grid">
+        <article class="feature-card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-chart-column"></use></svg></span><h3>Пазарни данни</h3><p>Котировки и основни показатели за водещите криптовалути, обновявани автоматично.</p></article>
+        <article class="feature-card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-newspaper"></use></svg></span><h3>Ежедневни анализи</h3><p>Статии, новини и образователно съдържание за крипто пазара на български.</p></article>
+        <article class="feature-card"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-shield-check"></use></svg></span><h3>Ясна информация</h3><p>Пазарните данни и публикациите са с информационна цел, не са инвестиционен съвет.</p></article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Последни публикации</p><h2>От блога</h2></div>
+        <a class="text-link" href="/blog/">Всички статии <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="post-grid" data-post-list data-limit="3">
+        <p class="empty-state">Зареждаме публикациите…</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="cta-panel">
+        <p class="eyebrow">AX Capital</p>
+        <h2>Разбирайте пазара. Бъдете крачка напред.</h2>
+        <p>Разгледайте пазарните данни или прочетете последните анализи.</p>
+        <div class="hero-actions center-actions"><a class="button button-primary" href="/markets/">Към пазарите</a><a class="button button-secondary" href="/blog/">Към блога</a></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="container newsletter-panel" aria-labelledby="newsletter-title">
+    <div class="newsletter-copy"><p class="eyebrow" data-i18n="newsletter.eyebrow">AX Capital · Бюлетин</p><h2 id="newsletter-title" data-i18n="newsletter.title">Нови анализи по имейл</h2><p data-i18n="newsletter.description">Получавайте известия при нова статия или анализ.</p></div>
+    <form class="newsletter-form" data-newsletter-form action="https://formsubmit.co/info@ax-capital.eu" method="post">
+      <input type="hidden" name="_subject" value="Заявка за бюлетин AX Capital"><input type="hidden" name="_next" value="https://ax-capital.eu/newsletter/thanks/"><input type="hidden" name="_template" value="table">
+      <input class="contact-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="newsletter-email-label" for="newsletter-email" data-i18n="newsletter.emailLabel">Имейл адрес</label>
+      <div class="newsletter-controls"><input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="Вашият имейл адрес" aria-label="Вашият имейл адрес" required><button class="button button-primary" type="submit" data-i18n="newsletter.submit">Абонирай се</button></div>
+      <label class="newsletter-consent"><input type="checkbox" name="consent" value="yes" required><span data-i18n="newsletter.consent">Съгласявам се да получавам известия за нови публикации.</span></label>
+      <p class="newsletter-note" data-i18n="newsletter.note">Заявките се изпращат до info@ax-capital.eu и се добавят ръчно към списъка.</p>
+    </form>
+  </section>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-chart-column"></use></svg></span><span>AX <b>Capital</b></span></a><p>Данните за пазара са от CoinGecko. Съдържанието е с информационна цел — не е инвестиционен съвет.</p><div class="footer-links"><a href="/markets/">Пазари</a><a href="/blog/">Блог</a><a href="/about/">За нас</a><a href="/contact/">Контакт</a><a href="https://www.facebook.com/profile.php?id=61597399492636" target="_blank" rel="noopener noreferrer">Facebook</a></div></div></footer>
+</body>
+</html>

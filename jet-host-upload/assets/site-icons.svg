@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="lucide-arrow-down-wide-narrow" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="m3 16 4 4 4-4">
+</path>
+<path d="M7 20V4">
+</path>
+<path d="M11 4h10">
+</path>
+<path d="M11 8h7">
+</path>
+<path d="M11 12h4">
+</path>
+</symbol>
+<symbol id="lucide-arrow-left-right" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M8 3 4 7l4 4">
+</path>
+<path d="M4 7h16">
+</path>
+<path d="m16 21 4-4-4-4">
+</path>
+<path d="M20 17H4">
+</path>
+</symbol>
+<symbol id="lucide-arrow-right" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M5 12h14">
+</path>
+<path d="m12 5 7 7-7 7">
+</path>
+</symbol>
+<symbol id="lucide-arrow-up-narrow-wide" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="m3 8 4-4 4 4">
+</path>
+<path d="M7 4v16">
+</path>
+<path d="M11 12h4">
+</path>
+<path d="M11 16h7">
+</path>
+<path d="M11 20h10">
+</path>
+</symbol>
+<symbol id="lucide-bookmark" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z">
+</path>
+</symbol>
+<symbol id="lucide-chart-candlestick" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M9 5v4">
+</path>
+<rect width="4" height="6" x="7" y="9" rx="1">
+</rect>
+<path d="M9 15v2">
+</path>
+<path d="M17 3v2">
+</path>
+<rect width="4" height="8" x="15" y="5" rx="1">
+</rect>
+<path d="M17 13v3">
+</path>
+<path d="M3 3v16a2 2 0 0 0 2 2h16">
+</path>
+</symbol>
+<symbol id="lucide-chart-column" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M3 3v16a2 2 0 0 0 2 2h16">
+</path>
+<path d="M18 17V9">
+</path>
+<path d="M13 17V5">
+</path>
+<path d="M8 17v-3">
+</path>
+</symbol>
+<symbol id="lucide-chart-line" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M3 3v16a2 2 0 0 0 2 2h16">
+</path>
+<path d="m19 9-5 5-4-4-3 3">
+</path>
+</symbol>
+<symbol id="lucide-chevron-right" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="m9 18 6-6-6-6">
+</path>
+</symbol>
+<symbol id="lucide-facebook" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z">
+</path>
+</symbol>
+<symbol id="lucide-flask-conical" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2">
+</path>
+<path d="M8.5 2h7">
+</path>
+<path d="M7 16h10">
+</path>
+</symbol>
+<symbol id="lucide-globe" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20">
+</path>
+<path d="M2 12h20">
+</path>
+</symbol>
+<symbol id="lucide-house" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8">
+</path>
+<path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
+</path>
+</symbol>
+<symbol id="lucide-layout-grid" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<rect width="7" height="7" x="3" y="3" rx="1">
+</rect>
+<rect width="7" height="7" x="14" y="3" rx="1">
+</rect>
+<rect width="7" height="7" x="14" y="14" rx="1">
+</rect>
+<rect width="7" height="7" x="3" y="14" rx="1">
+</rect>
+</symbol>
+<symbol id="lucide-link2" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M9 17H7A5 5 0 0 1 7 7h2">
+</path>
+<path d="M15 7h2a5 5 0 1 1 0 10h-2">
+</path>
+<line x1="8" x2="16" y1="12" y2="12">
+</line>
+</symbol>
+<symbol id="lucide-lock" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<rect width="18" height="11" x="3" y="11" rx="2" ry="2">
+</rect>
+<path d="M7 11V7a5 5 0 0 1 10 0v4">
+</path>
+</symbol>
+<symbol id="lucide-mail" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<rect width="20" height="16" x="2" y="4" rx="2">
+</rect>
+<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7">
+</path>
+</symbol>
+<symbol id="lucide-menu" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<line x1="4" x2="20" y1="12" y2="12">
+</line>
+<line x1="4" x2="20" y1="6" y2="6">
+</line>
+<line x1="4" x2="20" y1="18" y2="18">
+</line>
+</symbol>
+<symbol id="lucide-moon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z">
+</path>
+</symbol>
+<symbol id="lucide-newspaper" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2">
+</path>
+<path d="M18 14h-8">
+</path>
+<path d="M15 18h-5">
+</path>
+<path d="M10 6h8v4h-8V6Z">
+</path>
+</symbol>
+<symbol id="lucide-search" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<circle cx="11" cy="11" r="8">
+</circle>
+<path d="m21 21-4.3-4.3">
+</path>
+</symbol>
+<symbol id="lucide-send" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z">
+</path>
+<path d="m21.854 2.147-10.94 10.939">
+</path>
+</symbol>
+<symbol id="lucide-share2" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<circle cx="18" cy="5" r="3">
+</circle>
+<circle cx="6" cy="12" r="3">
+</circle>
+<circle cx="18" cy="19" r="3">
+</circle>
+<line x1="8.59" x2="15.42" y1="13.51" y2="17.49">
+</line>
+<line x1="15.41" x2="8.59" y1="6.51" y2="10.49">
+</line>
+</symbol>
+<symbol id="lucide-shield-check" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+</path>
+<path d="m9 12 2 2 4-4">
+</path>
+</symbol>
+<symbol id="lucide-table2" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18">
+</path>
+</symbol>
+<symbol id="lucide-timer" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<line x1="10" x2="14" y1="2" y2="2">
+</line>
+<line x1="12" x2="15" y1="14" y2="11">
+</line>
+<circle cx="12" cy="14" r="8">
+</circle>
+</symbol>
+<symbol id="lucide-trending-down" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<polyline points="22 17 13.5 8.5 8.5 13.5 2 7">
+</polyline>
+<polyline points="16 17 22 17 22 11">
+</polyline>
+</symbol>
+<symbol id="lucide-trending-up" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<polyline points="22 7 13.5 15.5 8.5 10.5 2 17">
+</polyline>
+<polyline points="16 7 22 7 22 13">
+</polyline>
+</symbol>
+<symbol id="lucide-zap" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+</path>
+</symbol>
+</svg>
