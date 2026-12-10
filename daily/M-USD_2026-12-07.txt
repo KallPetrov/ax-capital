@@ -1,4 +1,4 @@
-M-USD  (2026-12-07 14:47)
+M-USD  (2026-12-07 15:46)
 
 СИГНАЛ: ИЗЧАКВАЙ   (оценка +1)
 
@@ -23,7 +23,7 @@ M-USD  (2026-12-07 14:47)
 Калибриране: не се прилага; показана е суровата вероятност
 Историческа проверка: няма достатъчно оценени прогнози.
 Точност (walk-forward): 49.1%  (50% = налучкване)
-Модел обучен: 2026-12-07 14:47
+Модел обучен: 2026-12-07 15:46
 
 -- ВЪЗПРОИЗВОДИМОСТ --
 Fingerprint: eec3efda82c08a52acec518f6af67c1406ef5bdae7081bc55e0d2c114699a2ac
@@ -73,7 +73,7 @@ Buy&Hold:  -95%  Sharpe 0.34  макс.спад -98%
 * RSI 28: преотпродадена
 * MACD импулс низходящ
 * Fear&Greed 8: екстремен страх (контрариански плюс)
-* Новини: неутрален тон (-0.07)
+* Новини: неутрален тон (-0.09)
 * ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
 
 -- НОВИНИ --
@@ -81,6 +81,6 @@ Buy&Hold:  -95%  Sharpe 0.34  макс.спад -98%
 * MemeCore fell 25.70%, leading losses among 89 m... - Pluang
 * MemeCore gains almost 13% after strong intraday bounce above key technical support - Traders Union
 * MemeCore drops almost 25% after heavy selling pressure sweeps through digital assets - Traders Union
-* MemeCore technical analysis: Upward price move and overbought signals challenge further upside - Traders Union
+* Crypto Market Crash: STABLE, MemeCore, Mantle, Monero Lead Losses - The Crypto Times
 
 Не е финансов съвет.

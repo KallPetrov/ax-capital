@@ -1,4 +1,4 @@
-VET-USD  (2026-12-07 14:45)
+VET-USD  (2026-12-07 15:44)
 
 СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
 
@@ -20,18 +20,18 @@ VET-USD  (2026-12-07 14:45)
 
 -- ПРОГНОЗА (7 дни) --
 Вероятност за ръст: 41%
-Диапазон 10/50/90%: -10.8% / +0.4% / +8.7%
+Диапазон 10/50/90%: -14.0% / +0.4% / +8.7%
 Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
 Калибриране: не се прилага; показана е суровата вероятност
 Историческа проверка: няма достатъчно оценени прогнози.
 Точност (walk-forward): 50.8%  (50% = налучкване)
-Модел обучен: 2026-12-07 14:45
+Модел обучен: 2026-12-07 15:44
 
 -- ВЪЗПРОИЗВОДИМОСТ --
-Fingerprint: 4adaff76892f756c2cc4b4970e2da2b2c865b12ed617cb0280b6c63d4e732250
+Fingerprint: 1202726f5a29fdd09bf582201d987691999dd4e7327d64c912d4f82b09eb5783
 Модел: gui-ensemble-v1
-Обучаващи данни: SHA-256 b35d5843563478364e5669d82b66777744c9652ada25388ff84a5379c64e92d2 (2717 реда; 2019-06-24 00:00:00 – 2026-11-30 00:00:00)
-Входни данни: SHA-256 1819b23da9797306ef5ca709f1777f6475a5d539b1827ec474ecabd938b3a814
+Обучаващи данни: SHA-256 e13e76bf6ae519f85fa076a1c9e77e4fc95f1c8615f7b2645d0fb390f369a845 (2717 реда; 2019-06-24 00:00:00 – 2026-11-30 00:00:00)
+Входни данни: SHA-256 d3c9fc033df78d5db2d470fd24f477d250f0c2fb3b8e56914234aaaba2fb3962
 Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
 
 -- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
@@ -70,18 +70,18 @@ Buy&Hold:  -75%  Sharpe 0.30  макс.спад -98%
 
 -- ЗАЩО --
 * Ансамбълът дава само 41% шанс за ръст
-* Очакван диапазон за 7 дни: -10.8% до +8.7% (медиана +0.4%)
+* Очакван диапазон за 7 дни: -14.0% до +8.7% (медиана +0.4%)
 * Цена под SMA200 (дългосрочен низходящ тренд)
 * MACD импулс низходящ
 * Fear&Greed 8: екстремен страх (контрариански плюс)
-* Новини: неутрален тон (-0.08)
+* Новини: неутрален тон (-0.10)
 * ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
 
 -- НОВИНИ --
-* Convert 100 CHF (Swiss Franc) to VET (VeChain) - Bybit
 * VeChain rises nearly 20% as sudden rally tests key resistance - Traders Union
+* Convert 5 VET (VeChain) to EUR (EUR) - Bybit
 * VeChain slides lower as seller pressure intensifies and downward price move accelerates - Traders Union
 * VeChain plunges nearly 12% as sellers maintain control and bearish sentiment deepens - Traders Union
-* Convert 5 VET (VeChain) to EUR (EUR) - Bybit
+* VeChain weekly forecast: Bears test immediate support while volatility remains high - Traders Union
 
 Не е финансов съвет.

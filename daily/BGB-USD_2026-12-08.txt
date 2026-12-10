@@ -1,0 +1,94 @@
+BGB-USD  (2026-12-08 07:41)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
+
+-- ИСТОРИЯ --
+Цена сега: 1.30
+Връх: 8.10 (2024-12-27)
+Дъно: 0.06 (2021-08-12)
+Макс. спад: -84.3%   Сега от върха: -83.9%
+Промяна за 1 г.: -63.5%
+Най-дълбоки спадове:
+  -84%  дъно 2026-12-05  (2024-12-28 -> не е възстановен)
+  -51%  дъно 2022-06-18  (2022-04-04 -> 2022-10-20)
+  -38%  дъно 2024-08-07  (2024-06-02 -> 2024-11-13)
+
+-- КРАТКОСРОЧЕН ИМПУЛС --
+Промяна за 24 ч.: няма достатъчно данни
+Промяна за 3 дни: няма достатъчно данни
+Промяна за 7 дни: няма достатъчно данни
+Няма рязко покачване над зададените прагове.
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 34%
+Диапазон 10/50/90%: -8.4% / -2.0% / +4.6%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 48.3%  (50% = налучкване)
+Модел обучен: 2026-12-08 07:41
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: f410ce36c6b96111743e6cc7b3fa6f3aa47f6841ba1205daffca3168ac191a42
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 e9a189dd7957fb9a44697c935cdc114568c94002935f0bf82b627e22705bd713 (1752 реда; 2022-02-13 00:00:00 – 2026-11-30 00:00:00)
+Входни данни: SHA-256 a1915d5676f6eca6cabbd3f25c5b8e4699795036c08091dd1dfc4dba352f077d
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: 18%  Sharpe 0.30  макс.спад -70%
+Buy&Hold:  624%  Sharpe 1.07  макс.спад -81%
+Сделки: 248   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: unavailable
+* price_sanity: unavailable
+* binance_funding: unavailable
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: ok
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 0/5, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2841, hit 48.4%, Sharpe 0.22, MDD -67.5%
+* sentiment_onchain: ПРИЕТ, Brier 0.2820, Sharpe 0.53, MDD -66.3%; Δ Brier +0.0021, Δ Sharpe +0.30, Δ MDD +1.2%; сравнителен baseline Brier 0.2841, Sharpe 0.22, MDD -67.5% — Подобрява OOS Brier
+* derivatives: НЕДОСТАТЪЧНИ ДАННИ
+* stable_defi: ПРИЕТ, Brier 0.2820, Sharpe 0.22, MDD -68.9%; Δ Brier +0.0021, Δ Sharpe -0.01, Δ MDD -1.3%; сравнителен baseline Brier 0.2841, Sharpe 0.22, MDD -67.5% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2802, Sharpe 0.38, MDD -67.5%; Δ Brier +0.0039, Δ Sharpe +0.16, Δ MDD +0.1%; сравнителен baseline Brier 0.2841, Sharpe 0.22, MDD -67.5% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 34% шанс за ръст
+* Очакван диапазон за 7 дни: -8.4% до +4.6% (медиана -2.0%)
+* Цена под SMA200 (дългосрочен низходящ тренд)
+* RSI 17: преотпродадена
+* MACD импулс низходящ
+* Fear&Greed 8: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (+0.04)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* Bitget Token (BGB) - $1.33 - Bleap
+* How to sell Roblox Digital Currency (RBX) via a crypto wallet - Bitget
+* Bitget UEX Daily | Tesla and SpaceX End Merger Talks; US Stocks Begin 23-Hour Trading; Federal Reserve Rate Decision Lo… - 深潮TechFlow
+* Bitget CEO calls for cryptographic agility as AI and quantum threats reshape crypto security - Crypto News
+* Bitget Forms Quantum-Resilient Research Lab to Prepare Bitcoin for Quantum Threats - PrimeXBT
+
+Не е финансов съвет.

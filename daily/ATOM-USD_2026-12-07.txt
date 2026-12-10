@@ -1,4 +1,4 @@
-ATOM-USD  (2026-12-07 14:41)
+ATOM-USD  (2026-12-07 15:41)
 
 СИГНАЛ: ИЗЧАКВАЙ   (оценка -1)
 
@@ -14,24 +14,24 @@ ATOM-USD  (2026-12-07 14:41)
   -70%  дъно 2021-06-22  (2021-05-09 -> 2021-09-10)
 
 -- КРАТКОСРОЧЕН ИМПУЛС --
-Промяна за 24 ч.: +1.9%
+Промяна за 24 ч.: +1.8%
 Промяна за 3 дни: +12.6%
 Няма рязко покачване над зададените прагове.
 
 -- ПРОГНОЗА (7 дни) --
 Вероятност за ръст: 38%
-Диапазон 10/50/90%: -10.9% / -2.3% / +13.0%
+Диапазон 10/50/90%: -10.9% / -2.4% / +13.0%
 Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
 Калибриране: не се прилага; показана е суровата вероятност
 Историческа проверка: няма достатъчно оценени прогнози.
 Точност (walk-forward): 47.1%  (50% = налучкване)
-Модел обучен: 2026-12-07 14:41
+Модел обучен: 2026-12-07 15:41
 
 -- ВЪЗПРОИЗВОДИМОСТ --
-Fingerprint: a18f7be7a99ff43c1060e721544cf296f102c387f452447d9b1e713a2c7871de
+Fingerprint: e40096eb42edd98c8690cc29c246052e13b315f21323cc6351897f261f417012
 Модел: gui-ensemble-v1
-Обучаващи данни: SHA-256 9d539d94dbbb2c350b326b8142809b52a0b0340d8f8ef37e6cfec9c052417a90 (2620 реда; 2019-09-29 00:00:00 – 2026-11-30 00:00:00)
-Входни данни: SHA-256 b0ab3b439d822c73d40fa8bf21e693fc0adf15d20a235de0c0ce894385763f45
+Обучаващи данни: SHA-256 3ed7ae106d2a6e74974f28d2965c5b555f2335e1469b6c4a85a65c7277e07b7e (2620 реда; 2019-09-29 00:00:00 – 2026-11-30 00:00:00)
+Входни данни: SHA-256 3634aaf31525aa9b7bb1f8b462d2b36be3a1e73aba486f93624054958739d1aa
 Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
 
 -- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
@@ -70,19 +70,19 @@ Buy&Hold:  -77%  Sharpe 0.26  макс.спад -97%
 
 -- ЗАЩО --
 * Ансамбълът дава само 38% шанс за ръст
-* Очакван диапазон за 7 дни: -10.9% до +13.0% (медиана -2.3%)
+* Очакван диапазон за 7 дни: -10.9% до +13.0% (медиана -2.4%)
 * Цена под SMA200 (дългосрочен низходящ тренд)
 * RSI 29: преотпродадена
 * MACD импулс низходящ
 * Fear&Greed 8: екстремен страх (контрариански плюс)
-* Новини: неутрален тон (-0.06)
+* Новини: неутрален тон (-0.10)
 * ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
 
 -- НОВИНИ --
-* Cosmos Hub's ATOM Slips Below $1 After Emergency Chain Halt and Broad Crypto Selloff - BigGo Finance
-* Cosmos (ATOM.FTHK) Stock Forum and Discussion - Moomoo
-* Cosmos BTC (ATOM-BTC) Seasonal returns chart - Yahoo Finance Australia
-* Cosmos price outlook: Buyers strengthen short-term uptrend but risk short-term pullback - Traders Union
-* Osmosis hands operations to Diffusion as founders step into advisory roles - Crypto Briefing
+* Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms
+* Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level
+* Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%
+* Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike
+* Bitcoin bounces after hitting two-year low as AI firms play down encryption threat
 
 Не е финансов съвет.

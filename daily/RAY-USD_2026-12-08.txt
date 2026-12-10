@@ -1,0 +1,93 @@
+RAY-USD  (2026-12-08 07:50)
+
+СИГНАЛ: ИЗЧАКВАЙ   (оценка +0)
+
+-- ИСТОРИЯ --
+Цена сега: 1.20
+Връх: 16.52 (2021-09-12)
+Дъно: 0.14 (2023-01-01)
+Макс. спад: -99.2%   Сега от върха: -92.7%
+Промяна за 1 г.: 7.2%
+Най-дълбоки спадове:
+  -99%  дъно 2023-01-01  (2021-09-13 -> не е възстановен)
+  -83%  дъно 2021-07-20  (2021-05-03 -> 2021-09-12)
+  -53%  дъно 2021-02-28  (2021-02-23 -> 2021-04-27)
+
+-- КРАТКОСРОЧЕН ИМПУЛС --
+Промяна за 24 ч.: няма достатъчно данни
+Промяна за 3 дни: няма достатъчно данни
+Промяна за 7 дни: няма достатъчно данни
+Няма рязко покачване над зададените прагове.
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 37%
+Диапазон 10/50/90%: -13.8% / -1.6% / +9.7%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward): 51.4%  (50% = налучкване)
+Модел обучен: 2026-12-08 07:50
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint: 35e1b1f2eee52c0780eb39fdd20d3bd0be6696c3f2e1c1982b46ea9241a85f7c
+Модел: gui-ensemble-v1
+Обучаващи данни: SHA-256 30b0de30d0d80b84888dad247ec879fb96a07cc9bf91bbe7dfdce7202e2c1f74 (1910 реда; 2021-09-08 00:00:00 – 2026-11-30 00:00:00)
+Входни данни: SHA-256 ecca2c657f36eabae52115067ce114022d185446fb7d190075012a3ae6732842
+Среда: Python 3.14.6, scikit-learn 1.9.1, pandas 3.1.2, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: 77%  Sharpe 0.48  макс.спад -67%
+Buy&Hold:  94%  Sharpe 0.73  макс.спад -93%
+Сделки: 184   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ И FEATURE ABLATION --
+* yahoo: ok
+* alternative_me: ok
+* binance_derivatives: unavailable
+* blockchain: not_applicable
+* defillama: ok
+* exchange_flow_real: unavailable
+* exchange_flow_proxy: ok
+* price_sanity: ok
+* binance_funding: ok
+* yahoo_macro: ok
+* stablecoins_llama: ok
+* google_trends: unavailable
+* news_feeds: ok
+
+-- ИЗПОЛЗВАЕМОСТ НА ПРИЗНАЦИТЕ (ПОСЛЕДНИ 90 ДНИ) --
+* yahoo: използваеми признаци 1/1, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* alternative_me: използваеми признаци 2/2, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* binance_funding: използваеми признаци 0/1, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* binance_derivatives: използваеми признаци 1/5, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: не
+* exchange_flow_proxy: използваеми признаци 0/1, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* exchange_flow_real: използваеми признаци 0/0, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* blockchain: неприложимо
+* yahoo_macro: използваеми признаци 4/4, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* stablecoins_llama: използваеми признаци 1/1, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* defillama: използваеми признаци 1/1, редове 89/89, покритие 100.0%, възраст 0 дни, достатъчно: да
+* google_trends: използваеми признаци 0/1, редове 0/89, покритие 0.0%, възраст -, достатъчно: не
+* baseline: Brier 0.2830, hit 52.9%, Sharpe 0.25, MDD -62.3%
+* sentiment_onchain: ПРИЕТ, Brier 0.2774, Sharpe 0.78, MDD -58.2%; Δ Brier +0.0056, Δ Sharpe +0.53, Δ MDD +4.2%; сравнителен baseline Brier 0.2830, Sharpe 0.25, MDD -62.3% — Подобрява OOS Brier
+* derivatives: ОТХВЪРЛЕН, Brier 0.2739, Sharpe -0.33, MDD -51.0%; Δ Brier +0.0051, Δ Sharpe -0.55, Δ MDD -11.2%; сравнителен baseline Brier 0.2790, Sharpe 0.21, MDD -39.8% — Drawdown се влошава над допустимите 5 процентни пункта
+* stable_defi: ПРИЕТ, Brier 0.2803, Sharpe 0.94, MDD -35.0%; Δ Brier +0.0027, Δ Sharpe +0.68, Δ MDD +27.3%; сравнителен baseline Brier 0.2830, Sharpe 0.25, MDD -62.3% — Подобрява OOS Brier
+* macro: ПРИЕТ, Brier 0.2807, Sharpe -0.01, MDD -61.5%; Δ Brier +0.0023, Δ Sharpe -0.26, Δ MDD +0.8%; сравнителен baseline Brier 0.2830, Sharpe 0.25, MDD -62.3% — Подобрява OOS Brier
+* attention: НЕДОСТАТЪЧНИ ДАННИ
+
+-- ЗАЩО --
+* Ансамбълът дава само 37% шанс за ръст
+* Очакван диапазон за 7 дни: -13.8% до +9.7% (медиана -1.6%)
+* Цена над SMA200 (дългосрочен възходящ тренд)
+* MACD импулс възходящ
+* Fear&Greed 8: екстремен страх (контрариански плюс)
+* Новини: неутрален тон (-0.06)
+* ВНИМАНИЕ: в backtest стратегията НЕ превъзхожда buy&hold -> сигналът е с ниско доверие
+
+-- НОВИНИ --
+* American Crypto Reserve Hits $32M Market Cap Within Two Hours of Pair Launch - Bitcoin Foundation
+* Raydium Price Rises 64% as Tokenized Stock Trading Shifts to Solana - CoinMarketCap
+* Raydium technical analysis: Downward price move threatens $1.1 support - Traders Union
+* Raydium slides lower while sellers control the short-term trend - Traders Union
+* Bitcoin Rebounds to $46,000 on Dip Buying, but Dead Cat Bounce Risks Remain - Benzinga
+
+Не е финансов съвет.
