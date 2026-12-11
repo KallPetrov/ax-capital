@@ -12,7 +12,8 @@
     "title_en": "Bitcoin, Solana, and XRP: How a Week of Selling Turned Into a 48-Hour Recovery",
     "excerpt_en": "BTC lost nearly 21% for the week, while XRP fell over 17%, before the market sharply turned higher. Here's what happened and what comes next.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "algo-rali-algorand-59-procenta",
@@ -27,7 +28,8 @@
     "title_en": "ALGO: Algorand's Surprising Rally — Up Over 59% in a Week",
     "excerpt_en": "While the market was falling, Algorand made one of the week's strongest moves. Here's what's behind ALGO's surge.",
     "category_en": "News",
-    "sentiment_en": "Optimistic"
+    "sentiment_en": "Optimistic",
+    "reading_minutes": 2
   },
   {
     "slug": "volatilnost-kak-da-chetame-pazara",
@@ -42,7 +44,8 @@
     "title_en": "Volatility Is Normal: How to Read Sharp Moves in the Crypto Market",
     "excerpt_en": "A 20% weekly drop followed by an 8% gain in two days — how to keep your head in such periods and what these numbers really mean.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "bitcoin-analiz-100k-probiv",
@@ -57,7 +60,8 @@
     "title_en": "Bitcoin Holds a Key Zone: What's Next for BTC If It Breaks Above $100,000",
     "excerpt_en": "BTC is consolidating below strong resistance. We examine breakout scenarios and the key levels every trader should watch.",
     "category_en": "Analysis",
-    "sentiment_en": "Optimistic"
+    "sentiment_en": "Optimistic",
+    "reading_minutes": 1
   },
   {
     "slug": "ethereum-dencun-sloty-analiz",
@@ -72,7 +76,8 @@
     "title_en": "Ethereum After Dencun: Cheaper Transactions Change the Game",
     "excerpt_en": "The increase in blob capacity dramatically reduced costs for L2 networks. What does this mean for the Ethereum ecosystem and investors?",
     "category_en": "Analysis",
-    "sentiment_en": "Optimistic"
+    "sentiment_en": "Optimistic",
+    "reading_minutes": 1
   },
   {
     "slug": "sec-spot-etf-novi-odobreniya",
@@ -87,7 +92,8 @@
     "title_en": "SEC Approves New Spot ETFs: What Does This Change for the Market?",
     "excerpt_en": "A new wave of approved spot crypto ETFs is opening access for institutions. We examine which assets are affected and what comes next.",
     "category_en": "News",
-    "sentiment_en": "Optimistic"
+    "sentiment_en": "Optimistic",
+    "reading_minutes": 1
   },
   {
     "slug": "kak-da-chetem-grafiki-svechi-obemi",
@@ -102,7 +108,8 @@
     "title_en": "How to Read Charts: A Beginner’s Guide to Candlesticks and Volume",
     "excerpt_en": "Candles, wicks, and volume — the fundamentals every crypto investor should understand before making their first decision.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "zashto-altovete-izostavat-rotatsia",
@@ -117,7 +124,8 @@
     "title_en": "Why Altcoins Lag: The Rotation That Protects",
     "excerpt_en": "Bitcoin dominance is rising while most altcoins trade near lows. Are we in altcoin season, or should we wait longer?",
     "category_en": "Opinion",
-    "sentiment_en": "Pessimistic"
+    "sentiment_en": "Pessimistic",
+    "reading_minutes": 1
   },
   {
     "slug": "nezavisim-analiz-kripto-pazar",
@@ -130,7 +138,8 @@
     "title_en": "How to Build an Independent Crypto Market Analysis",
     "excerpt_en": "Sound market analysis starts with reliable data, a clear methodology, and an honest distinction between facts and scenarios.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "tokenomika-kak-da-izsledvame",
@@ -143,7 +152,8 @@
     "title_en": "Tokenomics for Beginners: What to Check When Researching a Project",
     "excerpt_en": "Supply, unlocks, allocation, and utility tell more than a single headline token-supply figure.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "bitcoin-dominance-altseason",
@@ -156,7 +166,8 @@
     "title_en": "Bitcoin Dominance and Altcoin Season: What Market Metrics Can Tell Us",
     "excerpt_en": "Dominance adds context to market rotation, but it cannot predict on its own when altcoins will rise.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "defi-risk-checklist",
@@ -169,7 +180,8 @@
     "title_en": "DeFi Risks: A Practical Protocol Review Checklist",
     "excerpt_en": "Smart contracts are only one part of risk. Liquidity, oracles, governance, and dependencies matter too.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "sigurnost-kripto-portfeyl",
@@ -182,7 +194,8 @@
     "title_en": "Crypto Wallet Security: The Basics of Personal Protection",
     "excerpt_en": "Protect a seed phrase, verify addresses, and reduce phishing risk without sharing private keys.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "obuchenie-kripto-blokchain-pat",
@@ -195,7 +208,8 @@
     "title_en": "A Learning Roadmap for Crypto and Blockchain",
     "excerpt_en": "A structured path from core concepts to analysis, security, and decentralized-finance risks.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "blokchain-za-biznesa",
@@ -208,7 +222,8 @@
     "title_en": "Blockchain for Business: When an Idea Merits a Pilot",
     "excerpt_en": "Start with a real business problem, not the technology. Here is what teams should assess before a pilot.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "struktura-kripto-izsledovatelski-doklad",
@@ -221,7 +236,8 @@
     "title_en": "How to Structure a Crypto Project Research Report",
     "excerpt_en": "From an executive summary and technology review to tokenomics, risks, scenarios, and sources.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "mica-kripto-informaciya-i-saveti",
@@ -234,7 +250,8 @@
     "title_en": "MiCA, MiFID II, and Crypto Analysis: Why Context Matters",
     "excerpt_en": "General education and personalized advice are not the same; a service label does not determine its legal substance.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "analitichen-terminal-pazarni-danni",
@@ -247,7 +264,8 @@
     "title_en": "What a Crypto Analytics Terminal Should Show",
     "excerpt_en": "Market data, volume, volatility, and sources in context—and the limits a dashboard cannot remove.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 2
   },
   {
     "slug": "aave-otchet-20261207",
@@ -260,7 +278,8 @@
     "title_en": "Aave: A Short Rebound Amid a Steep Annual Drawdown",
     "excerpt_en": "The December 7 report shows a three-day rise alongside a large decline from the yearly high. How should these periods be read together?",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "cardano-pazarni-danni",
@@ -273,7 +292,8 @@
     "title_en": "Cardano: Reading a Short Recovery Within a Longer Decline",
     "excerpt_en": "ADA posted a positive three-day move while remaining far below its historical high. Market context extends beyond one green session.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "avalanche-drawdown-context",
@@ -286,7 +306,8 @@
     "title_en": "Avalanche: What a Nearly 96% Drawdown From the High Means",
     "excerpt_en": "The AVAX report combines a deep historical drawdown with a low raw rise probability and weak test-strategy results.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "bnb-model-backtest",
@@ -299,7 +320,8 @@
     "title_en": "BNB: Why a Model Return Is Not the Same as a Benchmark",
     "excerpt_en": "The historical strategy return is positive but trails buy-and-hold by a wide margin. Comparison needs more than one percentage.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "polkadot-history-model",
@@ -312,7 +334,8 @@
     "title_en": "Polkadot: A Deep Historical Drawdown and Uncertain Model Estimates",
     "excerpt_en": "DOT is near its reported historical drawdown, while the model's raw probability does not remove risk or limited accuracy.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "dogecoin-volatility-snapshot",
@@ -325,7 +348,8 @@
     "title_en": "Dogecoin: Short-Term Momentum Versus a Deep Drawdown",
     "excerpt_en": "The three-day DOGE move is only one horizon; the annual change and historical drawdown tell another part of the story.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "chainlink-model-readout",
@@ -338,7 +362,8 @@
     "title_en": "Chainlink: Reading a Moderate Probability Alongside Weak Momentum",
     "excerpt_en": "The LINK report shows little change over three days, with a raw rise probability close to an even split.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "near-time-horizons",
@@ -351,7 +376,8 @@
     "title_en": "NEAR Protocol: A Positive Year Alongside a Deep Drawdown From Its High",
     "excerpt_en": "NEAR combines a positive one-year change with a deep drawdown from its historical high—showing why measurement periods matter.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "hedera-short-term-rebound",
@@ -364,7 +390,8 @@
     "title_en": "Hedera: A 12% Three-Day Move Is Not the Whole Story",
     "excerpt_en": "The short HBAR rise in the December 7 report sits alongside a substantial annual decline and limited model accuracy.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "injective-time-horizons",
@@ -377,7 +404,8 @@
     "title_en": "Injective: Why the One-Year Change Does Not Describe All the Risk",
     "excerpt_en": "The near-flat one-year change in the INJ report coexists with a drawdown of more than 90% from its historical high.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "optimism-backtest-context",
@@ -390,7 +418,8 @@
     "title_en": "Optimism: Negative Returns and a Relatively Smaller Drawdown",
     "excerpt_en": "The OP historical test is negative for both the strategy and benchmark. Their difference does not mean a positive result.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "ondo-probability-model-risk",
@@ -403,7 +432,8 @@
     "title_en": "Ondo: Why a Raw Probability Is Not a Return Promise",
     "excerpt_en": "The ONDO report shows a positive raw probability while the historical test remains negative—a key difference between forecast and result.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "render-model-risk",
@@ -416,7 +446,8 @@
     "title_en": "RENDER: Returns, Risk, and Different Backtest Metrics",
     "excerpt_en": "A positive result on one metric can coexist with a high maximum drawdown and a weaker Sharpe ratio.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "cosmos-model-accuracy",
@@ -429,7 +460,8 @@
     "title_en": "Cosmos: What Sub-50% Model Accuracy Means",
     "excerpt_en": "The ATOM report shows limited walk-forward accuracy, a deep historical drawdown, and negative returns in the test period.",
     "category_en": "Education",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   },
   {
     "slug": "monero-model-probability",
@@ -442,6 +474,157 @@
     "title_en": "Monero: A High Raw Probability Still Needs Validation",
     "excerpt_en": "The XMR example shows why a high uncalibrated probability must be read alongside walk-forward accuracy and a benchmark.",
     "category_en": "Analysis",
-    "sentiment_en": "Neutral"
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "bitcoin-vazstanovyavane-dekemvri-2026",
+    "title": "Bitcoin: дневен отскок след седмица на спад",
+    "excerpt": "Отчетът за BTC показва положителен ден, но и спад за седмицата. Какво ни казват различните хоризонти?",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "BTC",
+    "cover": "/assets/blog-covers/bitcoin-vazstanovyavane-dekemvri-2026.svg",
+    "title_en": "Bitcoin: A Daily Rebound After a Down Week",
+    "excerpt_en": "A positive day and a weekly decline in the December 9 Bitcoin report.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "ethereum-otchet-9-dekemvri",
+    "title": "Ethereum: защо един зелен ден не описва целия пазар",
+    "excerpt": "ETH поскъпва за деня в отчета от 9 декември, но седмичното и годишното сравнение остават отрицателни.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "ETH",
+    "cover": "/assets/blog-covers/ethereum-otchet-9-dekemvri.svg",
+    "title_en": "Ethereum: Why One Green Day Does Not Tell the Whole Story",
+    "excerpt_en": "The December 9 snapshot contrasts a positive day with weekly and annual declines.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "uniswap-sedmichen-spad-dekemvri",
+    "title": "Uniswap: седмичен спад и ограниченията на модела",
+    "excerpt": "Защо моделна вероятност и историческа точност трябва да се разглеждат заедно при UNI.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "UNI",
+    "cover": "/assets/blog-covers/uniswap-sedmichen-spad-dekemvri.svg",
+    "title_en": "Uniswap: Weekly Losses and the Limits of a Model",
+    "excerpt_en": "Why model probabilities and historical accuracy need to be read together for UNI.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "litecoin-model-i-risk-dekemvri",
+    "title": "Litecoin: моделна вероятност срещу исторически риск",
+    "excerpt": "При LTC оценката за ръст, walk-forward точността и максималният спад показват различни страни на риска.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "LTC",
+    "cover": "/assets/blog-covers/litecoin-model-i-risk-dekemvri.svg",
+    "title_en": "Litecoin: Model Probability Versus Historical Risk",
+    "excerpt_en": "The Litecoin report contrasts model output, walk-forward accuracy and drawdown.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "filecoin-volatilnost-dekemvri",
+    "title": "Filecoin: седмично движение и несигурност в оценката",
+    "excerpt": "Ръстът за деня при FIL съществува паралелно със значителен седмичен спад.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "FIL",
+    "cover": "/assets/blog-covers/filecoin-volatilnost-dekemvri.svg",
+    "title_en": "Filecoin: Weekly Movement and Model Uncertainty",
+    "excerpt_en": "A daily rise in FIL alongside a significant weekly decline.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "stellar-pazarni-horizonti-dekemvri",
+    "title": "Stellar: положителна седмица на фона на годишен спад",
+    "excerpt": "Дневните и седмичните данни за XLM се различават от годишната промяна в същия отчет.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "XLM",
+    "cover": "/assets/blog-covers/stellar-pazarni-horizonti-dekemvri.svg",
+    "title_en": "Stellar: A Positive Week Amid an Annual Decline",
+    "excerpt_en": "XLM daily and weekly changes differ from the annual comparison in the same report.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "zcash-godishen-rast-i-spad",
+    "title": "Zcash: годишен ръст и риск от дълбоки спадове",
+    "excerpt": "Отчетът за ZEC съчетава положителна годишна промяна с широк моделeн диапазон и различни резултати от backtest.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "ZEC",
+    "cover": "/assets/blog-covers/zcash-godishen-rast-i-spad.svg",
+    "title_en": "Zcash: Annual Gains and the Risk of Deep Drawdowns",
+    "excerpt_en": "The ZEC report combines an annual gain, a wide model range and contrasting backtest results.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "sui-kratak-otstap-dekemvri",
+    "title": "Sui: кратък ръст при отрицателна седмица",
+    "excerpt": "Как да съпоставим дневното възстановяване на SUI с годишния спад и данните от модела.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "SUI",
+    "cover": "/assets/blog-covers/sui-kratak-otstap-dekemvri.svg",
+    "title_en": "Sui: A Short Rise During a Negative Week",
+    "excerpt_en": "Putting SUI daily movement in context with its annual decline and model data.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "maker-ogranicheni-danni-dekemvri",
+    "title": "Maker: как се анализира отчет с липсващи краткосрочни данни",
+    "excerpt": "Източникът за MKR не съдържа достатъчно данни за дневна и седмична промяна — важна граница при анализа.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "MKR",
+    "cover": "/assets/blog-covers/maker-ogranicheni-danni-dekemvri.svg",
+    "title_en": "Maker: Reading a Report with Missing Short-Term Data",
+    "excerpt_en": "The MKR report lacks sufficient daily and weekly data, an important analytical limitation.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
+  },
+  {
+    "slug": "fet-modelni-danni-dekemvri",
+    "title": "FET: четене на моделна оценка при липсващи дневни данни",
+    "excerpt": "Отчетът за FET включва годишна промяна и исторически тест, но липсват достатъчно данни за последните дни.",
+    "date": "2026-12-11",
+    "category": "Анализ",
+    "sentiment": "Неутрално",
+    "symbol": "FET",
+    "cover": "/assets/blog-covers/fet-modelni-danni-dekemvri.svg",
+    "title_en": "FET: Reading a Model Estimate with Missing Daily Data",
+    "excerpt_en": "The FET report includes annual change and a backtest but lacks sufficient recent daily data.",
+    "category_en": "Analysis",
+    "sentiment_en": "Neutral",
+    "reading_minutes": 1
   }
 ]

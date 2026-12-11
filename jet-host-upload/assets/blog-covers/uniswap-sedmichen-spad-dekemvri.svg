@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">UNI: liquidity &amp; risk, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#351d32"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#ee84bd" stop-opacity=".16"/><stop offset="1" stop-color="#ee84bd" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#ee84bd" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><circle cx="455" cy="302" r="112" fill="#302032" stroke="#ed80b8" stroke-width="7"/><circle cx="745" cy="302" r="112" fill="#302032" stroke="#ed80b8" stroke-width="7"/><text x="455" y="320" text-anchor="middle" fill="#fac5e0" font-size="52" font-weight="700">A</text><text x="745" y="320" text-anchor="middle" fill="#fac5e0" font-size="52" font-weight="700">B</text><path d="M504 155h213l-35-35M717 155l-35 35M697 455H484l35-35M484 455l35 35" fill="none" stroke="#f5a9cd" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="82" y="100" fill="#ee84bd" font-size="28" font-weight="700" letter-spacing="3">UNI</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / LIQUIDITY &amp; RISK</text></g>
+</svg>

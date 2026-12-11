@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">BTC: market cycles, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#382a1e"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#e7aa55" stop-opacity=".16"/><stop offset="1" stop-color="#e7aa55" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#e7aa55" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><path d="M398 128v155M365 160h66v94h-66zM522 201v176M489 250h66v90h-66zM646 138v197M613 190h66v86h-66zM770 240v194M737 289h66v91h-66z" stroke="#f0be76" stroke-width="8" fill="#573e29"/><path d="M325 457h555" stroke="#d09c61" stroke-width="4" stroke-dasharray="9 13"/><circle cx="934" cy="197" r="77" fill="#332718" stroke="#e7aa55" stroke-width="5"/><text x="934" y="221" text-anchor="middle" fill="#f3c98e" font-size="68" font-weight="700">₿</text><text x="82" y="100" fill="#e7aa55" font-size="28" font-weight="700" letter-spacing="3">BTC</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / MARKET CYCLES</text></g>
+</svg>

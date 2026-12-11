@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">LTC: probability &amp; risk, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#202c3b"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#b5c8e3" stop-opacity=".16"/><stop offset="1" stop-color="#b5c8e3" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#b5c8e3" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><circle cx="475" cy="305" r="150" fill="#26394a" stroke="#a8bfd8" stroke-width="7"/><text x="475" y="350" fill="#e1ecf5" text-anchor="middle" font-size="135" font-weight="700">Ł</text><path d="M720 150v300M680 150h80M680 450h80" stroke="#7ee1cc" stroke-width="8"/><circle cx="720" cy="290" r="22" fill="#7ee1cc"/><path d="M840 175h75M840 240h120M840 305h95M840 370h140M840 435h65" stroke="#9cb1c7" stroke-width="8" stroke-linecap="round"/><text x="82" y="100" fill="#b5c8e3" font-size="28" font-weight="700" letter-spacing="3">LTC</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / PROBABILITY &amp; RISK</text></g>
+</svg>

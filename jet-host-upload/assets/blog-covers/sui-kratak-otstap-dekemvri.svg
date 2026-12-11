@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">SUI: short &amp; long term, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#16324a"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#72c7f1" stop-opacity=".16"/><stop offset="1" stop-color="#72c7f1" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#72c7f1" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><path d="M600 110c-48 83-145 170-145 264a145 145 0 0 0 290 0c0-94-97-181-145-264z" fill="#1e5b7a" stroke="#8bd5f7" stroke-width="8"/><path d="M498 373c42 17 75 14 112-7 35-20 69-22 96-9M510 408c40 15 71 11 102-6 28-15 52-20 77-13" fill="none" stroke="#a9ebfa" stroke-width="7" stroke-linecap="round"/><circle cx="360" cy="210" r="20" fill="#71c7ed" opacity=".7"/><circle cx="834" cy="396" r="28" fill="#71c7ed" opacity=".7"/><text x="82" y="100" fill="#72c7f1" font-size="28" font-weight="700" letter-spacing="3">SUI</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / SHORT &amp; LONG TERM</text></g>
+</svg>

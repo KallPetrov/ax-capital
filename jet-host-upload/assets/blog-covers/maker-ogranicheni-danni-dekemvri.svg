@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">MKR: missing data, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#17362f"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#77dec0" stop-opacity=".16"/><stop offset="1" stop-color="#77dec0" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#77dec0" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><rect x="310" y="145" width="580" height="340" rx="24" fill="#122d2a" stroke="#75d9ba" stroke-width="6"/><path d="M310 222h580M480 222v263M690 222v263" stroke="#477f70" stroke-width="4"/><circle cx="374" cy="183" r="8" fill="#77dec0"/><circle cx="407" cy="183" r="8" fill="#77dec0"/><path d="M360 292h72M360 350h72M360 408h72M526 292h118M526 350h118M526 408h118" stroke="#76bfaa" stroke-width="8" stroke-linecap="round"/><text x="790" y="380" text-anchor="middle" fill="#b6f0dc" font-size="140" font-weight="700">?</text><text x="82" y="100" fill="#77dec0" font-size="28" font-weight="700" letter-spacing="3">MKR</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / MISSING DATA</text></g>
+</svg>

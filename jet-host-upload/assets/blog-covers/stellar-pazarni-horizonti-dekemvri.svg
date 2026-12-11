@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">XLM: time horizons, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#17372f"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#6fd9bb" stop-opacity=".16"/><stop offset="1" stop-color="#6fd9bb" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#6fd9bb" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><ellipse cx="600" cy="310" rx="300" ry="115" transform="rotate(-25 600 310)" fill="none" stroke="#75dec2" stroke-width="7"/><ellipse cx="600" cy="310" rx="300" ry="115" transform="rotate(25 600 310)" fill="none" stroke="#a5efdc" stroke-opacity=".55" stroke-width="5"/><circle cx="600" cy="310" r="70" fill="#235344" stroke="#9ef1d4" stroke-width="6"/><circle cx="368" cy="228" r="18" fill="#f4c975"/><circle cx="832" cy="392" r="18" fill="#f4c975"/><circle cx="760" cy="160" r="8" fill="#c6ffed"/><circle cx="420" cy="468" r="8" fill="#c6ffed"/><text x="82" y="100" fill="#6fd9bb" font-size="28" font-weight="700" letter-spacing="3">XLM</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / TIME HORIZONS</text></g>
+</svg>

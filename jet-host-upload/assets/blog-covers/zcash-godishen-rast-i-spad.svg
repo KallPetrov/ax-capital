@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">ZEC: drawdown &amp; security, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#392f19"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#e8c456" stop-opacity=".16"/><stop offset="1" stop-color="#e8c456" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#e8c456" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><path d="M600 115 810 180v130c0 120-80 190-210 235-130-45-210-115-210-235V180z" fill="#3c341e" stroke="#e7c55d" stroke-width="8"/><path d="M533 247h134l-134 125h134M600 210v38M600 372v39" fill="none" stroke="#f5d875" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M284 212h60M856 212h60M284 390h60M856 390h60" stroke="#e4bd5b" stroke-width="6"/><text x="82" y="100" fill="#e8c456" font-size="28" font-weight="700" letter-spacing="3">ZEC</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / DRAWDOWN &amp; SECURITY</text></g>
+</svg>

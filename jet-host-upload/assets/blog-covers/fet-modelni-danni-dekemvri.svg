@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">FET: models &amp; uncertainty, conceptual illustration</title>
+  <defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#2c1f3e"/><stop offset="1" stop-color="#0b1019"/></linearGradient><radialGradient id="glow"><stop stop-color="#c997ed" stop-opacity=".16"/><stop offset="1" stop-color="#c997ed" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" rx="28" fill="url(#background)"/><circle cx="600" cy="300" r="350" fill="url(#glow)"/>
+  <rect x="30" y="30" width="1140" height="570" rx="18" fill="none" stroke="#c997ed" stroke-opacity=".20"/>
+  <g font-family="Inter, sans-serif"><g fill="none" stroke="#a984d1" stroke-width="5"><path d="M400 190 555 270 400 410M555 270 715 165M555 270 715 370M715 165 840 270M715 370 840 270M400 190 400 410M715 165 715 370"/></g><g fill="#cfa7ef" stroke="#261d38" stroke-width="5"><circle cx="400" cy="190" r="23"/><circle cx="400" cy="410" r="23"/><circle cx="555" cy="270" r="30"/><circle cx="715" cy="165" r="23"/><circle cx="715" cy="370" r="23"/><circle cx="840" cy="270" r="27"/></g><circle cx="555" cy="270" r="55" fill="none" stroke="#8adfc8" stroke-width="4" stroke-dasharray="8 8"/><text x="82" y="100" fill="#c997ed" font-size="28" font-weight="700" letter-spacing="3">FET</text><text x="1118" y="555" text-anchor="end" fill="#abbcb9" font-size="21" letter-spacing="4">AX CAPITAL / MODELS &amp; UNCERTAINTY</text></g>
+</svg>

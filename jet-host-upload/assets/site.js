@@ -2,6 +2,11 @@
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   })[char]);
+  const fetchJson = async (url) => {
+    const response = await fetch(url, { cache: 'no-store' });
+    if (!response.ok) throw new Error(`${url} returned ${response.status}`);
+    return response.json();
+  };
 
   const languageKey = 'ax-lang';
   const validLanguages = new Set(['bg', 'en']);
@@ -18,6 +23,8 @@
   const originalTitle = document.title;
   const tickerTrack = document.querySelector('.ticker-track');
   let language = 'bg';
+  let refreshCoinDetail = () => {};
+  let rerenderRelatedPosts = () => {};
   try {
     const savedLanguage = localStorage.getItem(languageKey);
     if (savedLanguage && validLanguages.has(savedLanguage)) language = savedLanguage;
@@ -66,6 +73,32 @@
       </a>`;
     }).join('');
   };
+  const renderPostCard = (post) => {
+    const title = escapeHtml(language === 'en' ? (post.title_en || post.title || 'Untitled') : (post.title || 'Без заглавие'));
+    const excerpt = escapeHtml(language === 'en' ? (post.excerpt_en || post.excerpt || '') : (post.excerpt || ''));
+    const category = escapeHtml(language === 'en' ? (post.category_en || post.category || 'Analysis') : (post.category || 'Анализ'));
+    const sentimentText = language === 'en' ? (post.sentiment_en || post.sentiment) : post.sentiment;
+    const sentiment = sentimentText ? `<span class="post-sentiment">${escapeHtml(sentimentText)}</span>` : '';
+    const date = post.date
+      ? new Date(`${post.date}T12:00:00`).toLocaleDateString(language === 'en' ? 'en-US' : 'bg-BG', { day: 'numeric', month: 'long', year: 'numeric' })
+      : '';
+    const readingMinutes = Number(post.reading_minutes);
+    const readingTime = Number.isInteger(readingMinutes) && readingMinutes > 0
+      ? `<span class="post-read-time">${readingMinutes} ${language === 'en' ? 'min read' : 'мин. четене'}</span>`
+      : '';
+    const slug = encodeURIComponent(post.slug);
+    const cover = post.cover ? `<img src="${escapeHtml(post.cover)}" alt="" loading="lazy">` : 'AX';
+    return `<article class="post-card">
+      <a href="/blog/${slug}/" aria-label="${title}">
+        <div class="post-cover">${cover}</div>
+        <div class="post-content">
+          <div class="post-meta"><span class="post-tag">${category}</span>${sentiment}<time>${escapeHtml(date)}</time></div>
+          <h2>${title}</h2><p>${excerpt}</p>
+          ${readingTime ? `<div class="post-card-footer">${readingTime}</div>` : ''}
+        </div>
+      </a>
+    </article>`;
+  };
   const collectLocalizableContent = () => {
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     let node = walker.nextNode();
@@ -89,6 +122,8 @@
     if (!validLanguages.has(nextLanguage)) return;
     language = nextLanguage;
     document.documentElement.lang = language;
+    const copyStatus = document.querySelector('[data-copy-status]');
+    if (copyStatus) copyStatus.textContent = '';
     if (persist) {
       try {
         localStorage.setItem(languageKey, language);
@@ -125,13 +160,36 @@
       }
     });
     rerenderPosts();
+    rerenderRelatedPosts();
     renderMobileNav();
+    refreshCoinDetail();
     refreshDashboard();
+    document.dispatchEvent(new Event('ax:languagechange'));
   };
   collectLocalizableContent();
   document.querySelectorAll('[data-language-toggle]').forEach((button) => {
     button.addEventListener('click', () => applyLanguage(language === 'bg' ? 'en' : 'bg'));
   });
+
+  const copyAddressButton = document.querySelector('[data-copy-address]');
+  const supportAddress = document.querySelector('#support-address');
+  const copyStatus = document.querySelector('[data-copy-status]');
+  if (copyAddressButton && supportAddress instanceof HTMLInputElement && copyStatus) {
+    copyAddressButton.addEventListener('click', async () => {
+      try {
+        if (!navigator.clipboard?.writeText) throw new Error('Clipboard API unavailable');
+        await navigator.clipboard.writeText(supportAddress.value);
+        copyStatus.textContent = language === 'en' ? 'Address copied.' : 'Адресът е копиран.';
+      } catch (error) {
+        console.error('Unable to copy the wallet address:', error);
+        supportAddress.focus();
+        supportAddress.select();
+        copyStatus.textContent = language === 'en'
+          ? 'Could not copy automatically. Copy the selected address manually.'
+          : 'Автоматичното копиране не успя. Копирайте маркирания адрес ръчно.';
+      }
+    });
+  }
 
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.main-nav');
@@ -171,12 +229,19 @@
         if (!pagination) return;
         pagination.hidden = pageCount <= 1;
         pagination.setAttribute('aria-label', language === 'en' ? 'Blog pages' : 'Страници на блога');
-        pagination.innerHTML = Array.from({ length: pageCount }, (_, index) => {
-          const page = index + 1;
+        const start = Math.floor((currentPage - 1) / 6) * 6 + 1;
+        const count = Math.min(6, pageCount - start + 1);
+        const previousLabel = language === 'en' ? 'Previous page' : 'Предишна страница';
+        const nextLabel = language === 'en' ? 'Next page' : 'Следваща страница';
+        const previous = `<button type="button" data-page="${currentPage - 1}" aria-label="${previousLabel}"${currentPage === 1 ? ' disabled' : ''}>&laquo;</button>`;
+        const pages = Array.from({ length: count }, (_, index) => {
+          const page = start + index;
           const current = page === currentPage;
           const label = language === 'en' ? `Page ${page}` : `Страница ${page}`;
           return `<button type="button" data-page="${page}" aria-label="${label}"${current ? ' aria-current="page"' : ''}>${page}</button>`;
         }).join('');
+        const next = `<button type="button" data-page="${currentPage + 1}" aria-label="${nextLabel}"${currentPage === pageCount ? ' disabled' : ''}>&raquo;</button>`;
+        pagination.innerHTML = previous + pages + next;
       };
       const renderPosts = (resetPage = false) => {
         if (resetPage) currentPage = 1;
@@ -205,27 +270,7 @@
           ? filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize)
           : filtered.slice(0, limit);
         renderPagination(pageCount);
-        list.innerHTML = pagePosts.map((post) => {
-          const title = escapeHtml(language === 'en' ? (post.title_en || post.title || 'Untitled') : (post.title || 'Без заглавие'));
-          const excerpt = escapeHtml(language === 'en' ? (post.excerpt_en || post.excerpt || '') : (post.excerpt || ''));
-          const category = escapeHtml(language === 'en' ? (post.category_en || post.category || 'Analysis') : (post.category || 'Анализ'));
-          const sentimentText = language === 'en' ? (post.sentiment_en || post.sentiment) : post.sentiment;
-          const sentiment = sentimentText ? `<span class="post-sentiment">${escapeHtml(sentimentText)}</span>` : '';
-          const date = post.date
-            ? new Date(`${post.date}T12:00:00`).toLocaleDateString(language === 'en' ? 'en-US' : 'bg-BG', { day: 'numeric', month: 'long', year: 'numeric' })
-            : '';
-          const slug = encodeURIComponent(post.slug);
-          const cover = post.cover ? `<img src="${escapeHtml(post.cover)}" alt="" loading="lazy">` : 'AX';
-          return `<article class="post-card">
-            <a href="/blog/${slug}/" aria-label="${title}">
-              <div class="post-cover">${cover}</div>
-              <div class="post-content">
-                <div class="post-meta"><span class="post-tag">${category}</span>${sentiment}<time>${escapeHtml(date)}</time></div>
-                <h2>${title}</h2><p>${excerpt}</p>
-              </div>
-            </a>
-          </article>`;
-        }).join('');
+        list.innerHTML = pagePosts.map(renderPostCard).join('');
       };
       rerenderPosts = renderPosts;
       search?.addEventListener('input', () => renderPosts(true));
@@ -252,6 +297,67 @@
     }
   });
 
+  const articleBody = document.querySelector('.article-body');
+  const articleMeta = document.querySelector('.article-meta');
+  const articleMain = articleBody?.closest('.page-main');
+  if (articleBody && articleMeta && articleMain) {
+    const readingTime = document.createElement('span');
+    readingTime.className = 'article-read-time';
+    articleMeta.append(readingTime);
+    const renderArticleReadingTime = () => {
+      const words = articleBody.textContent.trim().split(/\s+/).filter(Boolean).length;
+      const minutes = Math.max(1, Math.ceil(words / 200));
+      readingTime.textContent = language === 'en' ? `${minutes} min read` : `${minutes} мин. четене`;
+    };
+    const relatedSection = document.createElement('section');
+    relatedSection.className = 'related-posts';
+    articleMeta.closest('article')?.after(relatedSection);
+    let relatedPosts = [];
+    let relatedError = false;
+    const renderRelatedPosts = () => {
+      const heading = language === 'en' ? 'Related articles' : 'Свързани статии';
+      const eyebrow = language === 'en' ? 'More from AX Capital' : 'Още от AX Capital';
+      if (relatedError) {
+        relatedSection.innerHTML = `<p class="empty-state">${language === 'en' ? 'Related articles could not be loaded.' : 'Свързаните статии не успяха да се заредят.'}</p>`;
+        return;
+      }
+      relatedSection.innerHTML = `<div class="section-heading"><div><p class="eyebrow">${eyebrow}</p><h2>${heading}</h2></div></div><div class="post-grid"></div>`;
+      const grid = relatedSection.querySelector('.post-grid');
+      if (grid) grid.innerHTML = relatedPosts.length
+        ? relatedPosts.map(renderPostCard).join('')
+        : `<p class="empty-state">${language === 'en' ? 'No related articles are available yet.' : 'Все още няма свързани статии.'}</p>`;
+    };
+    rerenderRelatedPosts = () => {
+      renderArticleReadingTime();
+      renderRelatedPosts();
+    };
+    renderArticleReadingTime();
+    renderRelatedPosts();
+    fetchJson('/blog/posts.json')
+      .then((posts) => {
+        if (!Array.isArray(posts)) throw new Error('Blog index must be an array');
+        const currentSlug = window.location.pathname.split('/').filter(Boolean).pop();
+        const currentPost = posts.find((post) => post.slug === currentSlug);
+        const category = currentPost?.category;
+        const symbol = currentPost?.symbol;
+        relatedPosts = posts
+          .filter((post) => post.slug !== currentSlug && typeof post.slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(post.slug))
+          .map((post) => ({
+            post,
+            score: (symbol && post.symbol === symbol ? 4 : 0) + (category && post.category === category ? 2 : 0),
+          }))
+          .sort((a, b) => b.score - a.score || String(b.post.date ?? '').localeCompare(String(a.post.date ?? '')))
+          .slice(0, 3)
+          .map(({ post }) => post);
+        renderRelatedPosts();
+      })
+      .catch((error) => {
+        console.error('Unable to load related articles:', error);
+        relatedError = true;
+        renderRelatedPosts();
+      });
+  }
+
   const glossarySearch = document.querySelector('[data-glossary-search]');
   if (glossarySearch) {
     const terms = [...document.querySelectorAll('[data-glossary-term]')];
@@ -269,7 +375,7 @@
   }
 
   const compareControls = document.querySelector('[data-compare]');
-  if (compareControls) {
+  if (compareControls && window.AX_MARKET_CONSENT) {
     const selects = [...compareControls.querySelectorAll('[data-compare-coin]')];
     const renderCharts = () => {
       document.querySelectorAll('[data-compare-chart-slot]').forEach((slot) => {
@@ -310,13 +416,8 @@ const formatPrice = (value, currencyCode = currency) => new Intl.NumberFormat(
   'en-US',
   { style: 'currency', currency: currencyCode.toUpperCase(), maximumSignificantDigits: 6 },
 ).format(value);
-const fetchJson = async (url) => {
-  const response = await fetch(url, { cache: 'no-store' });
-  if (!response.ok) throw new Error(`${url} returned ${response.status}`);
-  return response.json();
-};
-const loadMarketCoins = async () => {
-  const cacheKey = `ax-market-coins-${currency}`;
+const loadMarketCoins = async (includeSparklines = false) => {
+  const cacheKey = `ax-market-coins-${currency}-${includeSparklines ? 'sparklines' : 'standard'}`;
   const cacheDuration = 90_000;
   try {
     const cached = JSON.parse(sessionStorage.getItem(cacheKey) || 'null');
@@ -324,7 +425,7 @@ const loadMarketCoins = async () => {
   } catch (error) {
     console.error('Unable to read cached market data:', error);
   }
-  const coins = await fetchJson(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=${currency}&order=market_cap_desc&per_page=50&page=1&sparkline=false&price_change_percentage=24h`);
+  const coins = await fetchJson(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=${currency}&order=market_cap_desc&per_page=50&page=1&sparkline=${includeSparklines}&price_change_percentage=24h,7d`);
   if (!Array.isArray(coins) || coins.length === 0) throw new Error('CoinGecko market response must contain at least one coin.');
   try {
     sessionStorage.setItem(cacheKey, JSON.stringify({ savedAt: Date.now(), coins }));
@@ -338,9 +439,158 @@ document.querySelectorAll('gecko-coin-list-widget, gecko-coin-price-chart-widget
   widget.setAttribute('initial-currency', currency);
 });
 
+const coinChartWidget = document.querySelector('[data-coin-chart]');
+if (coinChartWidget && window.AX_MARKET_CONSENT) {
+  const coinId = coinChartWidget.getAttribute('coin-id') || '';
+  const chartSection = coinChartWidget.closest('.coin-widget');
+  const pageMain = coinChartWidget.closest('.page-main');
+  if (!/^[a-z0-9-]+$/i.test(coinId) || !chartSection || !pageMain) {
+    console.error('Unable to initialize coin details: the chart coin ID or page container is invalid.');
+  } else {
+    const coinPanel = document.createElement('section');
+    coinPanel.className = 'coin-detail';
+    coinPanel.setAttribute('aria-live', 'polite');
+    coinPanel.innerHTML = `<div class="coin-heading"><img data-coin-image alt="" hidden><div><h1><span data-coin-name></span> <small data-coin-symbol></small></h1><p class="data-credit" data-coin-rank></p></div></div><p class="coin-price"><span data-coin-price>—</span> <span data-coin-change></span></p><div class="coin-stats" data-coin-stats></div><p class="data-credit" data-coin-status>${language === 'en' ? 'Loading market details…' : 'Зареждаме пазарните детайли…'}</p>`;
+    chartSection.before(coinPanel);
+    const statLabels = {
+      bg: [
+        ['rank', 'Ранг в пазара'], ['day', 'Промяна за 24 часа'], ['week', 'Промяна за 7 дни'], ['month', 'Промяна за 30 дни'],
+        ['ath', 'Исторически връх (ATH)'], ['ath-change', 'Промяна от ATH'], ['atl', 'Историческо дъно (ATL)'],
+        ['atl-change', 'Промяна от ATL'], ['market-cap', 'Пазарна капитализация'], ['volume', 'Обем за 24 часа'],
+        ['circulating', 'Циркулиращо предлагане'], ['max-supply', 'Максимално предлагане'],
+      ],
+      en: [
+        ['rank', 'Market rank'], ['day', '24-hour change'], ['week', '7-day change'], ['month', '30-day change'],
+        ['ath', 'All-time high (ATH)'], ['ath-change', 'Change from ATH'], ['atl', 'All-time low (ATL)'],
+        ['atl-change', 'Change from ATL'], ['market-cap', 'Market capitalization'], ['volume', '24-hour volume'],
+        ['circulating', 'Circulating supply'], ['max-supply', 'Maximum supply'],
+      ],
+    };
+    const statsGrid = coinPanel.querySelector('[data-coin-stats]');
+    statLabels.bg.forEach(([key]) => {
+      const card = document.createElement('article');
+      card.className = 'coin-stat';
+      card.innerHTML = `<span data-coin-label="${key}"></span><strong data-coin-value="${key}">—</strong>`;
+      statsGrid.append(card);
+    });
+    const faq = document.createElement('section');
+    faq.className = 'coin-faq';
+    faq.setAttribute('aria-live', 'polite');
+    const dataCredit = chartSection.nextElementSibling;
+    (dataCredit?.classList.contains('data-credit') ? dataCredit : chartSection).after(faq);
+    let coinData;
+    const setStat = (key, value) => {
+      const element = coinPanel.querySelector(`[data-coin-value="${key}"]`);
+      if (element) element.textContent = value;
+    };
+    const formatCoinNumber = (value) => value !== null && value !== undefined && Number.isFinite(Number(value))
+      ? new Intl.NumberFormat(language === 'en' ? 'en-US' : 'bg-BG', { maximumFractionDigits: 2 }).format(Number(value))
+      : '—';
+    const formatCoinPrice = (value) => value !== null && value !== undefined && Number.isFinite(Number(value))
+      ? formatPrice(Number(value))
+      : '—';
+    const formatCoinMoney = (value) => value !== null && value !== undefined && Number.isFinite(Number(value))
+      ? formatMoney(Number(value))
+      : '—';
+    const formatCoinPercent = (value) => value !== null && value !== undefined && Number.isFinite(Number(value))
+      ? `${Number(value) > 0 ? '+' : ''}${Number(value).toFixed(2)}%`
+      : '—';
+    const renderCoinDetail = () => {
+      if (!coinData) return;
+      const labels = statLabels[language === 'en' ? 'en' : 'bg'];
+      labels.forEach(([key, label]) => {
+        const element = coinPanel.querySelector(`[data-coin-label="${key}"]`);
+        if (element) element.textContent = label;
+      });
+      const market = coinData.market_data;
+      const nameElement = coinPanel.querySelector('[data-coin-name]');
+      const symbolElement = coinPanel.querySelector('[data-coin-symbol]');
+      const imageElement = coinPanel.querySelector('[data-coin-image]');
+      const rankElement = coinPanel.querySelector('[data-coin-rank]');
+      const statusElement = coinPanel.querySelector('[data-coin-status]');
+      if (nameElement) nameElement.textContent = coinData.name || coinData.id;
+      if (symbolElement) symbolElement.textContent = `(${String(coinData.symbol || '').toUpperCase()})`;
+      if (rankElement) rankElement.textContent = `${language === 'en' ? 'Market rank' : 'Ранг в пазара'}: ${coinData.market_cap_rank ? `#${coinData.market_cap_rank}` : '—'}`;
+      const image = coinData.image?.small;
+      if (imageElement && image) {
+        try {
+          const imageUrl = new URL(image);
+          if (imageUrl.protocol === 'https:' && ['coin-images.coingecko.com', 'assets.coingecko.com'].includes(imageUrl.hostname)) {
+            imageElement.src = imageUrl.href;
+            imageElement.alt = coinData.name || '';
+            imageElement.hidden = false;
+          }
+        } catch (error) {
+          console.error('CoinGecko returned an invalid coin image URL:', error);
+        }
+      }
+      const currentPrice = market.current_price?.[currency];
+      const change24h = market.price_change_percentage_24h;
+      const priceElement = coinPanel.querySelector('[data-coin-price]');
+      const changeElement = coinPanel.querySelector('[data-coin-change]');
+      if (priceElement) priceElement.textContent = formatCoinPrice(currentPrice);
+      if (changeElement) {
+        changeElement.textContent = formatCoinPercent(change24h);
+        changeElement.className = change24h === null || change24h === undefined ? '' : Number(change24h) >= 0 ? 'positive' : 'negative';
+      }
+      const formatDate = (value) => {
+        if (!value) return '';
+        const date = new Date(value);
+        return Number.isNaN(date.getTime()) ? '' : new Intl.DateTimeFormat(language === 'en' ? 'en-US' : 'bg-BG', { dateStyle: 'medium' }).format(date);
+      };
+      setStat('rank', coinData.market_cap_rank ? `#${coinData.market_cap_rank}` : '—');
+      setStat('day', formatCoinPercent(market.price_change_percentage_24h));
+      setStat('week', formatCoinPercent(market.price_change_percentage_7d));
+      setStat('month', formatCoinPercent(market.price_change_percentage_30d));
+      setStat('ath', formatCoinPrice(market.ath?.[currency]));
+      setStat('ath-change', formatCoinPercent(market.ath_change_percentage?.[currency]));
+      setStat('atl', formatCoinPrice(market.atl?.[currency]));
+      setStat('atl-change', formatCoinPercent(market.atl_change_percentage?.[currency]));
+      setStat('market-cap', formatCoinMoney(market.market_cap?.[currency]));
+      setStat('volume', formatCoinMoney(market.total_volume?.[currency]));
+      setStat('circulating', formatCoinNumber(market.circulating_supply));
+      setStat('max-supply', formatCoinNumber(market.max_supply));
+      if (statusElement) statusElement.textContent = language === 'en'
+        ? `Data provided by CoinGecko${coinData.last_updated ? ` · updated ${formatDate(coinData.last_updated)}` : ''}.`
+        : `Данните са от CoinGecko${coinData.last_updated ? ` · обновени ${formatDate(coinData.last_updated)}` : ''}.`;
+      const faqHeading = language === 'en' ? 'Frequently asked questions' : 'Често задавани въпроси';
+      const faqItems = language === 'en'
+        ? [
+            [`What is ${coinData.name}'s current market rank?`, `${coinData.name} is ranked ${coinData.market_cap_rank ? `#${coinData.market_cap_rank}` : '—'} by market capitalization.`],
+            [`How far is ${coinData.name} from its all-time high?`, `The current price is ${formatCoinPercent(market.ath_change_percentage?.[currency])} from its all-time high of ${formatCoinPrice(market.ath?.[currency])}${formatDate(market.ath_date?.[currency]) ? `, recorded ${formatDate(market.ath_date[currency])}` : ''}.`],
+            [`How has ${coinData.name} moved over the past week?`, `The reported 7-day price change is ${formatCoinPercent(market.price_change_percentage_7d)}.`],
+          ]
+        : [
+            [`Какъв е текущият ранг на ${coinData.name}?`, `${coinData.name} е на ${coinData.market_cap_rank ? `#${coinData.market_cap_rank}` : '—'} място по пазарна капитализация.`],
+            [`Колко е ${coinData.name} под историческия си връх?`, `Текущата цена е ${formatCoinPercent(market.ath_change_percentage?.[currency])} спрямо ATH от ${formatCoinPrice(market.ath?.[currency])}${formatDate(market.ath_date?.[currency]) ? `, отчетен на ${formatDate(market.ath_date[currency])}` : ''}.`],
+            [`Как се е променила цената на ${coinData.name} за 7 дни?`, `Отчетената промяна за 7 дни е ${formatCoinPercent(market.price_change_percentage_7d)}.`],
+          ];
+      faq.innerHTML = `<h2>${faqHeading}</h2>${faqItems.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join('')}`;
+    };
+    refreshCoinDetail = renderCoinDetail;
+    fetchJson(`https://api.coingecko.com/api/v3/coins/${encodeURIComponent(coinId)}?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false&sparkline=false`)
+      .then((data) => {
+        if (!data?.market_data || !data.name) throw new Error('CoinGecko returned incomplete coin details.');
+        coinData = data;
+        renderCoinDetail();
+      })
+      .catch((error) => {
+        console.error(`Unable to load CoinGecko details for ${coinId}:`, error);
+        const statusElement = coinPanel.querySelector('[data-coin-status]');
+        if (statusElement) statusElement.textContent = language === 'en'
+          ? 'Detailed market data is temporarily unavailable. The chart may still load.'
+          : 'Подробните пазарни данни временно не са налични. Графиката може да се зареди.';
+      });
+  }
+}
+
 const dashboard = document.querySelector('[data-market-dashboard]');
 const moversList = document.querySelector('[data-movers-list]');
-if (dashboard || moversList || tickerTrack) {
+const marketTable = document.querySelector('[data-market-table]');
+const marketHead = document.querySelector('[data-market-head]');
+const marketSearch = document.querySelector('[data-market-search]');
+const marketUpdate = document.querySelector('[data-market-update]');
+if (window.AX_MARKET_CONSENT && (dashboard || moversList || tickerTrack)) {
   const marketStatus = document.querySelector('[data-market-status]');
   const globalCacheKey = `ax-global-indicators-v1-${currency}`;
   const globalFreshFor = 180_000;
@@ -460,17 +710,93 @@ if (dashboard || moversList || tickerTrack) {
     if (moversList) {
       moversList.innerHTML = `<p class="empty-state">${document.documentElement.lang === 'en' ? 'Market movement data is temporarily unavailable.' : 'Данните за пазарните движения временно не са налични.'}</p>`;
     }
+    if (marketTable) {
+      marketTable.innerHTML = `<tr><td class="table-status" colspan="7">${document.documentElement.lang === 'en' ? 'Market data is temporarily unavailable.' : 'Пазарните данни временно не са налични.'}</td></tr>`;
+    }
+    if (marketUpdate) marketUpdate.textContent = document.documentElement.lang === 'en'
+      ? 'Could not load market data from CoinGecko.'
+      : 'Пазарните данни от CoinGecko не се заредиха.';
   };
+  const getCoinChange = (coin, period) => {
+    const value = period === '7d'
+      ? (coin.price_change_percentage_7d_in_currency ?? coin.price_change_percentage_7d)
+      : (coin.price_change_percentage_24h_in_currency ?? coin.price_change_percentage_24h);
+    return value !== null && value !== undefined && Number.isFinite(Number(value)) ? Number(value) : null;
+  };
+  const renderSparkline = (prices, change) => {
+    if (!Array.isArray(prices) || prices.length < 2) return '<span class="sparkline-unavailable">—</span>';
+    const values = prices.map(Number).filter(Number.isFinite);
+    if (values.length < 2) return '<span class="sparkline-unavailable">—</span>';
+    const low = Math.min(...values);
+    const spread = Math.max(...values) - low || 1;
+    const points = values.map((value, index) => {
+      const x = (index / (values.length - 1)) * 92 + 2;
+      const y = 28 - ((value - low) / spread) * 24;
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join(' ');
+    const stroke = change === null || change >= 0 ? '#10b981' : '#f87171';
+    const label = document.documentElement.lang === 'en' ? '7-day price chart' : 'Ценова графика за 7 дни';
+    return `<svg class="market-sparkline" viewBox="0 0 96 32" role="img" aria-label="${label}"><polyline points="${points}" fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  };
+  let displayedMarketCoins = [];
+  const renderMarketTable = (coins) => {
+    if (!marketTable || !marketHead) return;
+    const english = document.documentElement.lang === 'en';
+    const headers = english
+      ? ['#', 'Cryptocurrency', 'Price', '24h', 'Market cap', '7d', 'Trend']
+      : ['#', 'Криптовалута', 'Цена', '24 ч.', 'Пазарна кап.', '7 дни', 'Графика'];
+    marketHead.innerHTML = `<tr>${headers.map((header) => `<th scope="col">${header}</th>`).join('')}</tr>`;
+    const query = marketSearch?.value.trim().toLocaleLowerCase(english ? 'en-US' : 'bg-BG') ?? '';
+    const filteredCoins = coins.filter((coin) => `${coin.name} ${coin.symbol}`.toLocaleLowerCase(english ? 'en-US' : 'bg-BG').includes(query));
+    if (!filteredCoins.length) {
+      marketTable.innerHTML = `<tr><td class="table-status" colspan="7">${english ? 'No matching cryptocurrencies.' : 'Няма намерени криптовалути.'}</td></tr>`;
+    } else {
+      marketTable.innerHTML = filteredCoins.map((coin, index) => {
+        const change24 = getCoinChange(coin, '24h');
+        const change7 = getCoinChange(coin, '7d');
+        const changeClass = (change) => change === null ? '' : change >= 0 ? 'positive' : 'negative';
+        const changeLabel = (change) => change === null ? '—' : `${change > 0 ? '+' : ''}${change.toFixed(2)}%`;
+        const slug = encodeURIComponent(coin.id);
+        const name = escapeHtml(coin.name || coin.id);
+        const symbol = escapeHtml(String(coin.symbol || '').toUpperCase());
+        const image = typeof coin.image === 'string' ? `<img src="${escapeHtml(coin.image)}" alt="" loading="lazy">` : '';
+        const price = coin.current_price === null || coin.current_price === undefined ? '—' : formatPrice(Number(coin.current_price));
+        const marketCap = coin.market_cap === null || coin.market_cap === undefined ? '—' : formatMoney(Number(coin.market_cap));
+        return `<tr>
+          <td>${escapeHtml(String(coin.market_cap_rank ?? index + 1))}</td>
+          <td><span class="coin-cell">${image}<a href="/markets/coin/?id=${slug}">${name}<span class="coin-symbol">${symbol}</span></a></span></td>
+          <td>${escapeHtml(price)}</td>
+          <td class="${changeClass(change24)}">${changeLabel(change24)}</td>
+          <td>${escapeHtml(marketCap)}</td>
+          <td class="${changeClass(change7)}">${changeLabel(change7)}</td>
+          <td>${renderSparkline(coin.sparkline_in_7d?.price, change7)}</td>
+        </tr>`;
+      }).join('');
+    }
+    if (marketUpdate) {
+      const updated = new Intl.DateTimeFormat(english ? 'en-US' : 'bg-BG', { hour: '2-digit', minute: '2-digit' }).format(new Date());
+      marketUpdate.textContent = english
+        ? `Showing ${filteredCoins.length} of ${coins.length} coins · Updated ${updated}`
+        : `Показани ${filteredCoins.length} от ${coins.length} валути · Обновено ${updated} ч.`;
+    }
+  };
+  marketSearch?.addEventListener('input', () => {
+    if (displayedMarketCoins.length) renderMarketTable(displayedMarketCoins);
+  });
   const renderMarkets = (coins) => {
+    if (marketTable) {
+      displayedMarketCoins = coins;
+      renderMarketTable(coins);
+    }
     if (tickerTrack) {
       const tickerItems = coins.slice(0, 15).map((coin) => {
-        const change = Number(coin.price_change_percentage_24h) || 0;
+        const change = getCoinChange(coin, '24h') ?? 0;
         const direction = change >= 0 ? 'positive' : 'negative';
         return `<span class="ticker-item"><strong>${escapeHtml(String(coin.symbol).toUpperCase())}</strong><span>${escapeHtml(formatPrice(coin.current_price))}</span><b class="${direction}">${change > 0 ? '+' : ''}${change.toFixed(2)}%</b></span>`;
       }).join('<i></i>');
       if (tickerItems) tickerTrack.innerHTML = `${tickerItems}<i></i>${tickerItems}`;
     }
-    const changes = coins.map((coin) => Number(coin.price_change_percentage_24h) || 0);
+    const changes = coins.map((coin) => getCoinChange(coin, '24h') ?? 0);
     const up = changes.filter((change) => change > 0.05).length;
     const down = changes.filter((change) => change < -0.05).length;
     const total = changes.length;
@@ -486,14 +812,14 @@ if (dashboard || moversList || tickerTrack) {
     if (!moversList) return;
     const movers = [...coins]
       .filter((coin) => coin.image && coin.name && coin.symbol)
-      .sort((a, b) => Math.abs(Number(b.price_change_percentage_24h) || 0) - Math.abs(Number(a.price_change_percentage_24h) || 0))
+      .sort((a, b) => Math.abs(getCoinChange(b, '24h') ?? 0) - Math.abs(getCoinChange(a, '24h') ?? 0))
       .slice(0, 6);
     if (!movers.length) {
       moversList.innerHTML = `<p class="empty-state">${document.documentElement.lang === 'en' ? 'No market movers are available.' : 'Няма налични данни за движенията на пазара.'}</p>`;
       return;
     }
     moversList.innerHTML = movers.map((coin) => {
-      const change = Number(coin.price_change_percentage_24h) || 0;
+      const change = getCoinChange(coin, '24h') ?? 0;
       const direction = change >= 0 ? 'positive' : 'negative';
       const slug = encodeURIComponent(coin.id);
       return `<a class="mover-card" href="/markets/coin/?id=${slug}">
@@ -551,7 +877,7 @@ if (dashboard || moversList || tickerTrack) {
         }));
     }
     if (dashboard || moversList || tickerTrack) {
-      requests.push(loadMarketCoins()
+      requests.push(loadMarketCoins(Boolean(marketTable))
         .then(renderMarkets)
         .catch((error) => {
           console.error('Unable to load market movers:', error);
