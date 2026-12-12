@@ -46,7 +46,7 @@ button { color: inherit; }
 .main-nav a { padding: 9px 14px; border-radius: 9px; color: var(--muted); font-size: 13px; font-weight: 600; transition: .18s ease; }
 .main-nav a:hover, .main-nav a.active { background: rgb(16 185 129 / 11%); color: var(--green); }
 .site-controls { display: flex; flex: 0 0 auto; align-items: center; gap: 7px; }
-.language-toggle { min-width: 38px; min-height: 30px; padding: 4px 7px; border: 1px solid var(--border); border-radius: 7px; background: var(--card); color: var(--muted); font-size: 10px; font-weight: 700; cursor: pointer; }
+.language-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 38px; min-height: 30px; padding: 4px 7px; border: 1px solid var(--border); border-radius: 7px; background: var(--card); color: var(--muted); font-size: 10px; font-weight: 700; cursor: pointer; }
 .language-toggle:hover { border-color: rgb(16 185 129 / 45%); color: var(--green); }
 .menu-toggle { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid var(--border); border-radius: 10px; background: var(--card); cursor: pointer; }
 .menu-toggle svg { width: 19px; height: 19px; }
@@ -209,10 +209,11 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .blog-filters button[aria-pressed="true"], .blog-filters button:hover { border-color: rgb(16 185 129 / 45%); background: rgb(16 185 129 / 12%); color: var(--green); }
 .blog-pagination { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
 .blog-pagination[hidden] { display: none; }
-.blog-pagination button { min-width: 38px; height: 38px; padding: 0 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--muted); font: 600 12px "Inter", sans-serif; cursor: pointer; }
-.blog-pagination button[aria-current="page"], .blog-pagination button:not(:disabled):hover { border-color: rgb(16 185 129 / 45%); background: rgb(16 185 129 / 12%); color: var(--green); }
-.blog-pagination button:disabled { opacity: .4; cursor: default; }
-.blog-pagination button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.blog-pagination button, .blog-pagination a, .blog-pagination .pagination-disabled { display: inline-flex; align-items: center; justify-content: center; min-width: 38px; height: 38px; padding: 0 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--muted); font: 600 12px "Inter", sans-serif; }
+.blog-pagination button, .blog-pagination a { cursor: pointer; }
+.blog-pagination [aria-current="page"], .blog-pagination button:hover, .blog-pagination a:hover { border-color: rgb(16 185 129 / 45%); background: rgb(16 185 129 / 12%); color: var(--green); }
+.blog-pagination .pagination-disabled { opacity: .4; }
+.blog-pagination button:focus-visible, .blog-pagination a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .glossary-search { margin: 25px 0 18px; }
 .glossary-list { display: grid; gap: 10px; margin: 0; }
 .glossary-item { padding: 16px 18px; border: 1px solid var(--border); border-radius: 13px; background: var(--card); }
@@ -227,6 +228,7 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 9px; outline: 0; background: var(--card); color: var(--fg); font: inherit; }
 .contact-form input:focus, .contact-form textarea:focus { border-color: rgb(16 185 129 / 60%); }
 .contact-form textarea { min-height: 170px; resize: vertical; }
+.article-support { margin-top: 40px; }
 .support-panel { display: grid; grid-template-columns: minmax(0, 1fr) 200px; align-items: center; gap: 32px; padding: 32px; border: 1px solid rgb(16 185 129 / 24%); border-radius: 17px; background: radial-gradient(ellipse at 12% 0%, rgb(16 185 129 / 9%), transparent 48%), var(--card); }
 .support-copy h2 { max-width: 700px; margin-bottom: 14px; }
 .support-copy > p:not(.eyebrow) { color: var(--muted); font-size: 13px; }

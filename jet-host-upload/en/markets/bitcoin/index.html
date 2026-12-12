@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f1a">
+  <meta name="description" content="Bitcoin (BTC) price, chart and market indicators with data from CoinGecko. Information is not investment advice.">
+  <title>Bitcoin (BTC): Price and Chart | AX Capital</title>
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg?v=2">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css?v=15">
+  <script type="application/json" data-ax-market-src="https://widgets.coingecko.com/gecko-coin-price-chart-widget.js"></script>
+  <script defer src="/assets/site-translations.js?v=14"></script>
+  <script defer src="/assets/consent.js?v=2"></script>
+  <script defer src="/assets/site.js?v=18"></script>
+  <link rel="canonical" href="https://ax-capital.eu/en/markets/bitcoin/">
+  <link rel="alternate" hreflang="bg" href="https://ax-capital.eu/markets/bitcoin/">
+  <link rel="alternate" hreflang="en" href="https://ax-capital.eu/en/markets/bitcoin/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AX Capital">
+  <meta property="og:title" content="Bitcoin (BTC): Price and Chart | AX Capital">
+  <meta property="og:description" content="Bitcoin (BTC) price, chart and market indicators with data from CoinGecko. Information is not investment advice.">
+  <meta property="og:url" content="https://ax-capital.eu/en/markets/bitcoin/">
+  <meta property="og:image" content="https://ax-capital.eu/icon-512.png">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="ticker"><div class="ticker-track"><span>AX CAPITAL</span><i></i><span>MARKET DATA</span><i></i><span>CRYPTO ANALYSIS</span><i></i><span>AX CAPITAL</span><i></i><span>MARKET DATA</span><i></i><span>CRYPTO ANALYSIS</span></div></div>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="/en/"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-chart-column"></use></svg></span><span>AX <b>Capital</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-menu"></use></svg></button>
+    <nav class="main-nav" id="main-nav"><a href="/en/">Home</a><a href="/en/markets/" class="active">Markets</a><a href="/en/blog/">Blog</a><a href="/en/services/">Services</a><a href="/en/terminal/">aX Terminal</a><a href="/en/about/">About</a><a href="/en/contact/">Contact</a></nav><div class="site-controls"><a class="language-toggle" data-language-toggle href="/markets/bitcoin/" aria-label="Switch to Bulgarian">BG</a></div>
+  </div></header>
+  <main class="container page-main">
+    <p class="eyebrow"><a href="/en/markets/">← All markets</a></p>
+    <section class="coin-detail" data-coin-detail><div class="coin-heading"><div><h1><span data-coin-name>Bitcoin</span> <small data-coin-symbol>(BTC)</small></h1></div></div></section>
+    <p class="page-lead">Bitcoin (BTC) is the cryptoasset of the Bitcoin network, used to transfer value without a central operator.</p>
+    <section class="market-widget coin-widget">
+      <gecko-coin-price-chart-widget data-coin-chart locale="bg" dark-mode="true" transparent-background="true" outlined="true" initial-currency="usd"></gecko-coin-price-chart-widget>
+    </section>
+    <p class="data-credit">Market data is loaded from CoinGecko for informational purposes.</p>
+    <script>
+      const pathCoinId = window.location.pathname.split('/').filter(Boolean).pop();
+      const coinId = pathCoinId;
+      const chart = document.querySelector('[data-coin-chart]');
+      if (chart && /^[a-z0-9-]+$/i.test(coinId || '')) chart.setAttribute('coin-id', coinId);
+    </script>
+  </main>
+  <section class="container newsletter-panel" aria-labelledby="newsletter-title">
+    <div class="newsletter-copy"><p class="eyebrow" data-i18n="newsletter.eyebrow">AX Capital · Newsletter</p><h2 id="newsletter-title" data-i18n="newsletter.title">New analysis by email</h2><p data-i18n="newsletter.description">Get notified when a new article or analysis is published.</p></div>
+    <form class="newsletter-form" data-newsletter-form action="https://formsubmit.co/info@ax-capital.eu" method="post">
+      <input type="hidden" name="_subject" value="Заявка за бюлетин AX Capital"><input type="hidden" name="_next" value="https://ax-capital.eu/newsletter/thanks/"><input type="hidden" name="_template" value="table">
+      <input class="contact-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="newsletter-email-label" for="newsletter-email" data-i18n="newsletter.emailLabel">Email address</label>
+      <div class="newsletter-controls"><input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="Your email address" aria-label="Your email address" required><button class="button button-primary" type="submit" data-i18n="newsletter.submit">Subscribe</button></div>
+      <label class="newsletter-consent"><input type="checkbox" name="consent" value="yes" required><span data-i18n="newsletter.consent">I agree to receive notifications about new posts.</span></label>
+    </form>
+  </section>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="/en/"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#lucide-chart-column"></use></svg></span><span>AX <b>Capital</b></span></a><p>Market data is provided by CoinGecko. This content is for informational purposes only and is not investment advice.</p><div class="footer-links"><a href="/en/markets/">Markets</a><a href="/en/blog/">Blog</a><a href="/en/services/">Services</a><a href="/en/about/">About</a><a href="/en/contact/">Contact</a><a href="https://www.facebook.com/profile.php?id=61597399492636" target="_blank" rel="noopener noreferrer">Facebook</a><a href="/en/terms/">Terms of use</a><a href="/en/privacy/">Privacy policy</a><button type="button" data-privacy-settings>Настройки за поверителност</button></div></div></footer>
+</body>
+</html>

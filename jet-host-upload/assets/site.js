@@ -22,15 +22,10 @@
   const translatableAttributes = ['aria-label', 'placeholder', 'title', 'alt', 'content'];
   const originalTitle = document.title;
   const tickerTrack = document.querySelector('.ticker-track');
-  let language = 'bg';
+  let language = window.location.pathname.startsWith('/en/') ? 'en' : 'bg';
+  const localizedPath = (path) => language === 'en' ? `/en${path}` : path;
   let refreshCoinDetail = () => {};
   let rerenderRelatedPosts = () => {};
-  try {
-    const savedLanguage = localStorage.getItem(languageKey);
-    if (savedLanguage && validLanguages.has(savedLanguage)) language = savedLanguage;
-  } catch (error) {
-    console.error('Unable to read saved language:', error);
-  }
   document.documentElement.lang = language;
 
   const preserveWhitespace = (value, replacement) => {
@@ -59,7 +54,7 @@
           ['/blog/', 'lucide-newspaper', 'Блог'],
           ['/terminal/', 'lucide-zap', 'aX Terminal'],
         ];
-    const currentPath = window.location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
+    const currentPath = window.location.pathname.replace(/^\/en(?=\/)/, '').replace(/index\.html$/, '').replace(/\/?$/, '/');
     const activePath = currentPath === '/' ? '/' : items
       .filter(([href]) => href !== '/')
       .find(([href]) => currentPath.startsWith(href))?.[0];
@@ -67,7 +62,7 @@
     mobileNav.setAttribute('aria-label', language === 'en' ? 'Quick navigation' : 'Бърза навигация');
     mobileNav.innerHTML = items.map(([href, icon, label]) => {
       const active = href === activePath;
-      return `<a href="${href}"${active ? ' aria-current="page"' : ''}>
+      return `<a href="${localizedPath(href)}"${active ? ' aria-current="page"' : ''}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/site-icons.svg#${icon}"></use></svg>
         <span>${label}</span>
       </a>`;
@@ -89,7 +84,7 @@
     const slug = encodeURIComponent(post.slug);
     const cover = post.cover ? `<img src="${escapeHtml(post.cover)}" alt="" loading="lazy">` : 'AX';
     return `<article class="post-card">
-      <a href="/blog/${slug}/" aria-label="${title}">
+      <a href="${localizedPath(`/blog/${slug}/`)}" aria-label="${title}">
         <div class="post-cover">${cover}</div>
         <div class="post-content">
           <div class="post-meta"><span class="post-tag">${category}</span>${sentiment}<time>${escapeHtml(date)}</time></div>
@@ -148,6 +143,11 @@
     document.title = language === 'en'
       ? (textTranslations[originalTitle] ?? attributeTranslations[originalTitle] ?? originalTitle)
       : originalTitle;
+    const socialTitle = document.querySelector('meta[property="og:title"]');
+    const socialDescription = document.querySelector('meta[property="og:description"]');
+    const description = document.querySelector('meta[name="description"]');
+    if (socialTitle) socialTitle.setAttribute('content', document.title);
+    if (socialDescription && description) socialDescription.setAttribute('content', description.getAttribute('content') ?? '');
     document.querySelectorAll('[data-language-toggle]').forEach((button) => {
       button.textContent = language === 'en' ? 'BG' : 'EN';
       button.setAttribute('aria-label', language === 'en' ? 'Switch to Bulgarian' : 'Switch to English');
@@ -167,8 +167,20 @@
     document.dispatchEvent(new Event('ax:languagechange'));
   };
   collectLocalizableContent();
-  document.querySelectorAll('[data-language-toggle]').forEach((button) => {
-    button.addEventListener('click', () => applyLanguage(language === 'bg' ? 'en' : 'bg'));
+  document.querySelectorAll('[data-language-toggle]').forEach((link) => {
+    if (link instanceof HTMLAnchorElement) {
+      const path = language === 'en'
+        ? window.location.pathname.replace(/^\/en(?=\/)/, '')
+        : `/en${window.location.pathname}`;
+      link.href = path + window.location.search + window.location.hash;
+    }
+    link.addEventListener('click', () => {
+      try {
+        localStorage.setItem(languageKey, language === 'bg' ? 'en' : 'bg');
+      } catch (error) {
+        console.error('Unable to save language preference:', error);
+      }
+    });
   });
 
   const copyAddressButton = document.querySelector('[data-copy-address]');
@@ -204,7 +216,7 @@
     form.addEventListener('submit', () => {
       const next = form.elements.namedItem('_next');
       if (next instanceof HTMLInputElement) {
-        next.value = new URL('/newsletter/thanks/', window.location.origin).href;
+        next.value = new URL(localizedPath('/newsletter/thanks/'), window.location.origin).href;
       }
     });
   });
@@ -224,8 +236,9 @@
       const pagination = list.parentElement.querySelector('[data-post-pagination]');
       const pageSize = Number(list.dataset.pageSize) || 6;
       let selectedCategory = 'all';
-      let currentPage = 1;
-      const renderPagination = (pageCount) => {
+      const initialPage = Math.max(1, Number(list.dataset.pageCurrent) || 1);
+      let currentPage = initialPage;
+      const renderPagination = (pageCount, filtered) => {
         if (!pagination) return;
         pagination.hidden = pageCount <= 1;
         pagination.setAttribute('aria-label', language === 'en' ? 'Blog pages' : 'Страници на блога');
@@ -233,20 +246,24 @@
         const count = Math.min(6, pageCount - start + 1);
         const previousLabel = language === 'en' ? 'Previous page' : 'Предишна страница';
         const nextLabel = language === 'en' ? 'Next page' : 'Следваща страница';
-        const previous = `<button type="button" data-page="${currentPage - 1}" aria-label="${previousLabel}"${currentPage === 1 ? ' disabled' : ''}>&laquo;</button>`;
+        const pageLink = (page, label, content, current = false) => filtered
+          ? `<button type="button" data-page="${page}" aria-label="${label}"${current ? ' aria-current="page"' : ''}>${content}</button>`
+          : `<a href="${localizedPath(page === 1 ? '/blog/' : `/blog/page/${page}/`)}" aria-label="${label}"${current ? ' aria-current="page"' : ''}>${content}</a>`;
+        const previous = currentPage === 1 ? `<span class="pagination-disabled" aria-disabled="true">&laquo;</span>` : pageLink(currentPage - 1, previousLabel, '&laquo;');
         const pages = Array.from({ length: count }, (_, index) => {
           const page = start + index;
           const current = page === currentPage;
           const label = language === 'en' ? `Page ${page}` : `Страница ${page}`;
-          return `<button type="button" data-page="${page}" aria-label="${label}"${current ? ' aria-current="page"' : ''}>${page}</button>`;
+          return pageLink(page, label, page, current);
         }).join('');
-        const next = `<button type="button" data-page="${currentPage + 1}" aria-label="${nextLabel}"${currentPage === pageCount ? ' disabled' : ''}>&raquo;</button>`;
+        const next = currentPage === pageCount ? `<span class="pagination-disabled" aria-disabled="true">&raquo;</span>` : pageLink(currentPage + 1, nextLabel, '&raquo;');
         pagination.innerHTML = previous + pages + next;
       };
       const renderPosts = (resetPage = false) => {
-        if (resetPage) currentPage = 1;
         const locale = language === 'en' ? 'en' : 'bg';
         const query = search?.value.trim().toLocaleLowerCase(locale) ?? '';
+        const isFiltered = Boolean(query) || selectedCategory !== 'all';
+        if (resetPage) currentPage = isFiltered ? 1 : initialPage;
         const filtered = visible.filter((post) => {
           const matchesCategory = selectedCategory === 'all' || post.category === selectedCategory;
           const searchable = language === 'en'
@@ -269,7 +286,7 @@
         const pagePosts = pagination
           ? filtered.slice((currentPage - 1) * pageSize, currentPage * pageSize)
           : filtered.slice(0, limit);
-        renderPagination(pageCount);
+        renderPagination(pageCount, isFiltered);
         list.innerHTML = pagePosts.map(renderPostCard).join('');
       };
       rerenderPosts = renderPosts;
@@ -293,7 +310,13 @@
       renderPosts();
     } catch (error) {
       console.error('Unable to load blog posts:', error);
-      list.innerHTML = '<p class="empty-state">Списъкът с публикации не се зареди. Проверете дали файлът <code>blog/posts.json</code> е качен.</p>';
+      const message = document.createElement('p');
+      message.className = 'empty-state';
+      const hasFallback = Boolean(list.querySelector('.post-card a[href]'));
+      message.textContent = language === 'en'
+        ? (hasFallback ? 'The interactive article list could not be loaded. The available articles are listed below.' : 'The article list could not be loaded. Please try again later.')
+        : (hasFallback ? 'Интерактивният списък не се зареди. Достъпните статии са изброени по-долу.' : 'Списъкът със статии не се зареди. Моля, опитайте отново по-късно.');
+      list.before(message);
     }
   });
 
@@ -400,7 +423,7 @@
     contactForm.addEventListener('submit', () => {
       const next = contactForm.elements.namedItem('_next');
       if (next instanceof HTMLInputElement) {
-        next.value = new URL('/contact/thanks/', window.location.origin).href;
+        next.value = new URL(localizedPath('/contact/thanks/'), window.location.origin).href;
       }
     });
   }
@@ -447,11 +470,13 @@ if (coinChartWidget && window.AX_MARKET_CONSENT) {
   if (!/^[a-z0-9-]+$/i.test(coinId) || !chartSection || !pageMain) {
     console.error('Unable to initialize coin details: the chart coin ID or page container is invalid.');
   } else {
-    const coinPanel = document.createElement('section');
+    const coinPanel = pageMain.querySelector('[data-coin-detail]') || document.createElement('section');
+    const initialName = coinPanel.querySelector('[data-coin-name]')?.textContent ?? '';
+    const initialSymbol = coinPanel.querySelector('[data-coin-symbol]')?.textContent ?? '';
     coinPanel.className = 'coin-detail';
     coinPanel.setAttribute('aria-live', 'polite');
-    coinPanel.innerHTML = `<div class="coin-heading"><img data-coin-image alt="" hidden><div><h1><span data-coin-name></span> <small data-coin-symbol></small></h1><p class="data-credit" data-coin-rank></p></div></div><p class="coin-price"><span data-coin-price>—</span> <span data-coin-change></span></p><div class="coin-stats" data-coin-stats></div><p class="data-credit" data-coin-status>${language === 'en' ? 'Loading market details…' : 'Зареждаме пазарните детайли…'}</p>`;
-    chartSection.before(coinPanel);
+    coinPanel.innerHTML = `<div class="coin-heading"><img data-coin-image alt="" hidden><div><h1><span data-coin-name>${escapeHtml(initialName)}</span> <small data-coin-symbol>${escapeHtml(initialSymbol)}</small></h1><p class="data-credit" data-coin-rank></p></div></div><p class="coin-price"><span data-coin-price>—</span> <span data-coin-change></span></p><div class="coin-stats" data-coin-stats></div><p class="data-credit" data-coin-status>${language === 'en' ? 'Loading market details…' : 'Зареждаме пазарните детайли…'}</p>`;
+    if (!coinPanel.isConnected) chartSection.before(coinPanel);
     const statLabels = {
       bg: [
         ['rank', 'Ранг в пазара'], ['day', 'Промяна за 24 часа'], ['week', 'Промяна за 7 дни'], ['month', 'Промяна за 30 дни'],
@@ -764,7 +789,7 @@ if (window.AX_MARKET_CONSENT && (dashboard || moversList || tickerTrack)) {
         const marketCap = coin.market_cap === null || coin.market_cap === undefined ? '—' : formatMoney(Number(coin.market_cap));
         return `<tr>
           <td>${escapeHtml(String(coin.market_cap_rank ?? index + 1))}</td>
-          <td><span class="coin-cell">${image}<a href="/markets/coin/?id=${slug}">${name}<span class="coin-symbol">${symbol}</span></a></span></td>
+          <td><span class="coin-cell">${image}<a href="${localizedPath('/markets/coin/')}?id=${slug}">${name}<span class="coin-symbol">${symbol}</span></a></span></td>
           <td>${escapeHtml(price)}</td>
           <td class="${changeClass(change24)}">${changeLabel(change24)}</td>
           <td>${escapeHtml(marketCap)}</td>
@@ -822,7 +847,7 @@ if (window.AX_MARKET_CONSENT && (dashboard || moversList || tickerTrack)) {
       const change = getCoinChange(coin, '24h') ?? 0;
       const direction = change >= 0 ? 'positive' : 'negative';
       const slug = encodeURIComponent(coin.id);
-      return `<a class="mover-card" href="/markets/coin/?id=${slug}">
+      return `<a class="mover-card" href="${localizedPath('/markets/coin/')}?id=${slug}">
         <span class="mover-coin"><img src="${escapeHtml(coin.image)}" alt="" loading="lazy"><span><strong>${escapeHtml(coin.name)}</strong><small>${escapeHtml(coin.symbol)}</small></span></span>
         <span class="mover-value"><strong>${escapeHtml(formatPrice(coin.current_price))}</strong><span class="${direction}">${change > 0 ? '+' : ''}${change.toFixed(2)}%</span></span>
       </a>`;

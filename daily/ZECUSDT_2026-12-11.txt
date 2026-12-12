@@ -1,0 +1,88 @@
+ZECUSDT  (2026-12-11 10:32 UTC)   таймфрейм: 1d
+
+СИГНАЛ: ИЗБЯГВАЙ   (P(↑) = 34%)
+
+-- ИСТОРИЯ --
+Цена сега: 735.25
+Връх: 1698 (2026-09-26)
+Дъно: 15.78 (2024-07-05)
+Макс. спад: -71.8%   Сега от върха: -56.7%
+Промяна за 1 г.: +63%
+Най-дълбоки спадове:
+  -72%  дъно 2026-03-07  (2025-11-16 -> 2026-08-21)
+  -61%  дъно 2025-03-10  (2024-12-02 -> 2025-10-01)
+  -59%  дъно 2026-11-26  (2026-09-26 -> не е възстановен)
+
+-- КРАТКОСРОЧЕН ИМПУЛС --
+Промяна за 24 ч.: -1.8%
+Промяна за 3 дни: -4.5%
+Промяна за 7 дни: -19.5%
+Няма рязко покачване над зададените прагове.
+
+-- ПРОГНОЗА (7 дни) --
+Вероятност за ръст: 34%
+Диапазон 10/50/90%: -16.1% / -7.4% / +18.4%
+Диапазонът е оценка на доходността за хоризонта, не гарантирана целева цена.
+Калибриране: не се прилага; показана е суровата вероятност
+Историческа проверка: няма достатъчно оценени прогнози.
+Точност (walk-forward OOS): 44.9%  (693 теста; 50% = налучкване)
+Модел: wf-ensemble-v1, обновен 2026-12-11 10:32
+
+-- ВЪЗПРОИЗВОДИМОСТ --
+Fingerprint на затворените свещи: 18e36aef6a8965e5
+Входни данни (OHLCV): SHA-256 5b7b80b12421f5574323dc953bfa10fe57ab1251d21f03a5140d20d5ecdbbe6e
+Данни: 999 затворени дневни свещи, 2024-03-17 – 2026-12-10, източник: binance
+Признаци: r1, r3, r7, r14, r30, vol14, rsi14, sma20, sma50, volRatio, fg, fgChg, fund, fundChg
+Среда: Python 3.12.10, scikit-learn 1.9.1, NumPy 2.5.5
+
+-- BACKTEST (out-of-sample, следващ Open, такса 0.1% + плъзгане 0.05% на страна) --
+Стратегия: -52%  Sharpe -0.13  макс.спад -75%
+Buy&Hold:  +1438%
+Сделки: 172   Win rate: 44%   Експозиция: 39%   Превъзхожда B&H: НЕ
+
+-- ИЗТОЧНИЦИ --
+* alternative.me: ok
+* binance: ok
+* binance:futures: ok
+* binance:sentiment: ok
+* blockchain.com: ok
+* coingecko-trending: ok
+* defillama:dexs: ok
+* defillama:fees: ok
+* defillama:stablecoins: ok
+* defillama:tvl: ok
+* macro:yahoo: ok
+* mempool.space: ok
+* news:ambcrypto: ok
+* news:coinjournal: грешка x1 (Server error '502 Bad Gateway' for url 'https://coinjournal.net/news/feed/'
+For )
+* news:coinpedia: ok
+* news:cointelegraph: ok
+* news:cryptoslate: ok
+* news:decrypt: ok
+* news:utoday: ok
+* wikipedia: ok
+* yahoo: ok
+* Fear&Greed: 5 (Extreme Fear)
+* on-chain: mempool 12.5 MB, hashrate 966 EH/s, difficulty 145.1T
+* macro: DXY 105.088, VIX 26.41, S&P 7046.5698, 10Y 4.929
+* defi: TVL $59B (426 вериги), stablecoin $282B, DEX vol $6.2B/д, fees $62M/д
+* coingecko trending: интерес 80.0/100 (15 в класацията) — Bitway, Apro, Bitcoin, Predict.fun, Pudgy Penguins
+* perp позиции (BTC): L/S сметки 0.668, топ трейдъри 0.706, taker buy/sell 0.989
+* wikipedia интерес: BTC 53k views/7д (-12.8%), ETH 11k/7д (-36.1%)
+* пазар: BTC доминация 54.92%, ETH 10.39%, обща кап. $1.7T (-4.26% 24h)
+
+-- ВЛИЯНИЕ НА ПРИЗНАЦИТЕ (последен walk-forward модел) --
+* Fear&Greed ниво: 12%
+* Доходност 14д: 9%
+* Доходност 3д: 9%
+* Цена/SMA50: 9%
+* Волатилност 14д: 8%
+
+-- ЗАЩО --
+* Моделът е несигурен (34% за ръст)
+* Очакван диапазон за 7 дни: -16.1% до +18.4% (медиана -7.4%)
+* Цена под SMA50 (средносрочен низходящ тренд)
+* Fear&Greed 5: екстремен страх (контрариански плюс)
+
+Не е финансов съвет.

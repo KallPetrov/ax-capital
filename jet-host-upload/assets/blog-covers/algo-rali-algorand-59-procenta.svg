@@ -12,6 +12,6 @@
   <circle cx="885" cy="300" r="150" fill="#142c26" stroke="#34d399" stroke-width="3"/>
   <circle cx="885" cy="300" r="117" fill="none" stroke="#34d399" stroke-opacity=".28" stroke-width="2"/>
   <text x="885" y="315" fill="#d7fbe8" font-family="Inter, sans-serif" font-size="58" font-weight="800" text-anchor="middle">ALGO</text>
-  <text x="885" y="378" fill="#34d399" font-family="Inter, sans-serif" font-size="32" font-weight="700" text-anchor="middle">+59%</text>
-  <text x="1100" y="555" fill="#9aa5b5" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">WEEKLY RALLY</text>
+  <text x="885" y="378" fill="#34d399" font-family="Inter, sans-serif" font-size="32" font-weight="700" text-anchor="middle">+8.3%</text>
+  <text x="1100" y="555" fill="#9aa5b5" font-family="Inter, sans-serif" font-size="24" text-anchor="end" letter-spacing="4">3-DAY CHANGE</text>
 </svg>

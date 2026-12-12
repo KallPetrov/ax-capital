@@ -7,3 +7,6 @@ RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L,NC]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^markets/([a-z0-9-]+)/?$ markets/coin/index.html?id=$1 [L,QSA,NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^en/markets/([a-z0-9-]+)/?$ en/markets/coin/index.html?id=$1 [L,QSA,NC]

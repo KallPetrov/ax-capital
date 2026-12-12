@@ -47,6 +47,7 @@
 
   const render = () => {
     const en = document.documentElement.lang === 'en';
+    banner.querySelector('a').href = en ? '/en/privacy/' : '/privacy/';
     banner.querySelector('h2').textContent = en ? 'Privacy and cookies' : 'Поверителност и бисквитки';
     banner.querySelector('[data-privacy-description]').textContent = en
       ? 'We store your language and privacy choices on this device. With your permission, external providers load market data, charts and fonts and may process your IP address or use storage. You can change your choice at any time.'

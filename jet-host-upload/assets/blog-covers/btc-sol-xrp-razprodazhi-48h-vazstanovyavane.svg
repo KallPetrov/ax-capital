@@ -15,5 +15,5 @@
     <rect x="285" y="95" width="164" height="72" rx="20" fill="#17283a" stroke="#12c6d6" stroke-opacity=".7"/><text x="367" y="142" fill="#eef2f6" font-size="30">SOL</text>
     <rect x="475" y="95" width="164" height="72" rx="20" fill="#17283a" stroke="#34d399" stroke-opacity=".7"/><text x="557" y="142" fill="#eef2f6" font-size="30">XRP</text>
   </g>
-  <text x="1065" y="555" fill="#9aa5b5" font-family="Inter, sans-serif" font-size="25" text-anchor="end" letter-spacing="5">48H RECOVERY</text>
+  <text x="1065" y="555" fill="#9aa5b5" font-family="Inter, sans-serif" font-size="25" text-anchor="end" letter-spacing="5">MARKET SNAPSHOT</text>
 </svg>

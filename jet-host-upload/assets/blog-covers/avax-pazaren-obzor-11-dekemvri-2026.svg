@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+<title id="title">Avalanche: market analysis illustration</title>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#142f36"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9bb6b0" stroke-opacity=".12"/></pattern></defs>
+<rect width="1200" height="630" rx="28" fill="url(#background)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+<path d="M85 462H620M85 440 155 400 225 420 300 345 370 380 450 310 520 340 610 270" fill="none" stroke="#3ccdb7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>
+<text x="90" y="155" fill="#e4f6f1" font-family="sans-serif" font-size="65" font-weight="700">AVAX</text><text x="90" y="205" fill="#9db0ac" font-family="sans-serif" font-size="24" letter-spacing="3">MARKET SNAPSHOT</text>
+<path d="M850 145 1005 430H695Z" fill="none" stroke="#f08e8f" stroke-width="18" stroke-linejoin="round"/><path d="M850 235 910 350H790Z" fill="#efb4a1" opacity=".85"/><text x="1080" y="575" fill="#9db0ac" font-family="sans-serif" font-size="24" text-anchor="end" letter-spacing="4">AX CAPITAL / MARKET ANALYSIS</text>
+</svg>

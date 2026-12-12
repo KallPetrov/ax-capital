@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+<title id="title">Cardano: market analysis illustration</title>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#142f36"/><stop offset="1" stop-color="#0b1019"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9bb6b0" stroke-opacity=".12"/></pattern></defs>
+<rect width="1200" height="630" rx="28" fill="url(#background)"/><rect width="1200" height="630" rx="28" fill="url(#grid)"/>
+<path d="M85 462H620M85 440 155 400 225 420 300 345 370 380 450 310 520 340 610 270" fill="none" stroke="#3ccdb7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/>
+<text x="90" y="155" fill="#e4f6f1" font-family="sans-serif" font-size="65" font-weight="700">ADA</text><text x="90" y="205" fill="#9db0ac" font-family="sans-serif" font-size="24" letter-spacing="3">MARKET SNAPSHOT</text>
+<g fill="#62ddc8"><circle cx="850" cy="300" r="35"/><circle cx="850" cy="198" r="19"/><circle cx="850" cy="402" r="19"/><circle cx="748" cy="300" r="19"/><circle cx="952" cy="300" r="19"/><circle cx="778" cy="228" r="13"/><circle cx="922" cy="228" r="13"/><circle cx="778" cy="372" r="13"/><circle cx="922" cy="372" r="13"/></g><circle cx="850" cy="300" r="160" fill="none" stroke="#7288a3" stroke-opacity=".5" stroke-width="3"/><text x="1080" y="575" fill="#9db0ac" font-family="sans-serif" font-size="24" text-anchor="end" letter-spacing="4">AX CAPITAL / MARKET ANALYSIS</text>
+</svg>
