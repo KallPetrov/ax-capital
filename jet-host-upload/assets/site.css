@@ -175,6 +175,7 @@ h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 31px); line-height: 1.2; }
 .update-status { color: var(--muted); font-size: 10px; }
 .about-grid { margin-block: 30px; }
 .prose .hero-actions { margin-top: 30px; }
+.prose h1 { overflow-wrap: anywhere; }
 .article-body { max-width: 760px; margin-block: 30px; font-size: 15px; line-height: 1.9; }
 .article-body h2 { margin-top: 30px; margin-bottom: 10px; }
 .article-body p { color: var(--muted); }
@@ -288,11 +289,15 @@ html[lang="bg"] .legal-lang[lang="en"], html[lang="en"] .legal-lang[lang="bg"] {
 @media (max-width: 760px) {
   .container { width: min(100% - 30px, 600px); }
   .header-inner { min-height: 60px; }
-  .menu-toggle { display: grid; order: 3; }
-  .main-nav { position: absolute; top: 60px; right: 0; left: 0; display: none; padding: 10px 15px 15px; border-bottom: 1px solid var(--border); background: var(--bg); }
-  .main-nav.open { display: grid; }
+  .js .menu-toggle { display: grid; order: 3; }
+  .js .main-nav { position: absolute; top: 60px; right: 0; left: 0; display: none; padding: 10px 15px 15px; border-bottom: 1px solid var(--border); background: var(--bg); }
+  .js .main-nav.open { display: grid; }
   .main-nav a { padding: 12px; }
   .site-controls { margin-left: auto; }
+  html:not(.js) .header-inner { flex-wrap: wrap; }
+  html:not(.js) .menu-toggle { display: none; }
+  html:not(.js) .site-controls { order: 2; }
+  html:not(.js) .main-nav { position: static; display: grid; order: 3; flex: 1 0 100%; gap: 2px; padding: 10px 0; border-top: 1px solid var(--border); }
   .hero { grid-template-columns: 1fr; gap: 30px; padding-block: 52px 44px; }
   h1 { font-size: clamp(39px, 7.2vw, 48px); }
   .hero { padding-top: 96px; }

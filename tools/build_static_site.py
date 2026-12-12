@@ -211,13 +211,25 @@ def main():
         indexable = 'content="noindex' not in doc and path != "/markets/coin/"
         doc = re.sub(r'<(?:button|a) class="language-toggle"[^>]*>.*?</(?:button|a)>',
                      f'<a class="language-toggle" data-language-toggle href="/en{path}" aria-label="Switch to English">EN</a>', doc, count=1)
-        doc = re.sub(r'/assets/site\.js\?v=\d+', '/assets/site.js?v=18', doc)
-        doc = re.sub(r'/assets/site-translations\.js\?v=\d+', '/assets/site-translations.js?v=14', doc)
+        doc = re.sub(r'/assets/site\.js\?v=\d+', '/assets/site.js?v=19', doc)
+        doc = re.sub(r'/assets/site-translations\.js\?v=\d+', '/assets/site-translations.js?v=15', doc)
         doc = re.sub(r'/assets/consent\.js\?v=\d+', '/assets/consent.js?v=2', doc)
-        doc = re.sub(r'/assets/site\.css\?v=\d+', '/assets/site.css?v=15', doc)
+        doc = re.sub(r'/assets/site\.css\?v=\d+', '/assets/site.css?v=16', doc)
         doc = metadata(doc, path, indexable)
         english = english_page(doc, path, translations, paths, indexable)
         page_match = re.fullmatch(r"/blog/page/(\d+)/", path)
+        if path == "/blog/" or page_match:
+            number = int(page_match.group(1)) if page_match else 1
+            bg_description = f"Страница {number} от {count} в блога на AX Capital: крипто анализи, пазарни обзори и образователни статии."
+            en_description = f"Page {number} of {count} on the AX Capital blog: crypto analysis, market reviews and educational articles."
+            doc = re.sub(r'(<meta name="description" content=")[^"]*(">)',
+                         lambda m: m.group(1) + html.escape(bg_description, quote=True) + m.group(2), doc, count=1)
+            doc = re.sub(r'(<meta property="og:description" content=")[^"]*(">)',
+                         lambda m: m.group(1) + html.escape(bg_description, quote=True) + m.group(2), doc, count=1)
+            english = re.sub(r'(<meta name="description" content=")[^"]*(">)',
+                             lambda m: m.group(1) + html.escape(en_description, quote=True) + m.group(2), english, count=1)
+            english = re.sub(r'(<meta property="og:description" content=")[^"]*(">)',
+                             lambda m: m.group(1) + html.escape(en_description, quote=True) + m.group(2), english, count=1)
         if page_match:
             number = int(page_match.group(1))
             title = f"Crypto Analysis and Articles — Page {number} | AX Capital"

@@ -1275,3 +1275,13 @@ Object.assign(window.AX_TRANSLATIONS.attributes, {
   "Как да четем графики: свещи, обеми и ограничения": "How to Read Charts: Candles, Volume and Limitations",
   "Свещите и обемите дават информация за цената и търговията, но не предсказват сами бъдещите движения.": "Candles and volume describe price and trading but do not independently predict future movements."
 });
+
+Object.assign(window.AX_TRANSLATIONS.text, {
+  "aX Terminal — AX Capital": "aX Terminal: Internal Market Research | AX Capital",
+  "BNB (BNB) — AX Capital": "BNB (BNB) Price and Chart | AX Capital",
+  "Zcash (ZEC) — AX Capital": "Zcash (ZEC) Price and Chart | AX Capital",
+  "TRON (TRX) — AX Capital": "TRON (TRX) Price and Chart | AX Capital",
+  "USD Coin (USDC) — AX Capital": "USD Coin (USDC) Price and Chart | AX Capital",
+  "Tether (USDT) — AX Capital": "Tether (USDT) Price and Chart | AX Capital",
+  "Hyperliquid (HYPE) — AX Capital": "Hyperliquid (HYPE) Price and Chart | AX Capital"
+});

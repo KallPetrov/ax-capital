@@ -1,4 +1,6 @@
 (() => {
+  document.documentElement.classList.add('js');
+
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   })[char]);
@@ -24,6 +26,16 @@
   const tickerTrack = document.querySelector('.ticker-track');
   let language = window.location.pathname.startsWith('/en/') ? 'en' : 'bg';
   const localizedPath = (path) => language === 'en' ? `/en${path}` : path;
+  const dedicatedMarketPages = new Set([
+    'binancecoin', 'bitcoin', 'ethereum', 'hyperliquid', 'ripple',
+    'solana', 'tether', 'tron', 'usd-coin', 'zcash',
+  ]);
+  const marketPageUrl = (coinId) => {
+    const id = String(coinId ?? '');
+    return dedicatedMarketPages.has(id)
+      ? localizedPath(`/markets/${id}/`)
+      : `${localizedPath('/markets/coin/')}?id=${encodeURIComponent(id)}`;
+  };
   let refreshCoinDetail = () => {};
   let rerenderRelatedPosts = () => {};
   document.documentElement.lang = language;
@@ -781,7 +793,7 @@ if (window.AX_MARKET_CONSENT && (dashboard || moversList || tickerTrack)) {
         const change7 = getCoinChange(coin, '7d');
         const changeClass = (change) => change === null ? '' : change >= 0 ? 'positive' : 'negative';
         const changeLabel = (change) => change === null ? '—' : `${change > 0 ? '+' : ''}${change.toFixed(2)}%`;
-        const slug = encodeURIComponent(coin.id);
+        const coinUrl = marketPageUrl(coin.id);
         const name = escapeHtml(coin.name || coin.id);
         const symbol = escapeHtml(String(coin.symbol || '').toUpperCase());
         const image = typeof coin.image === 'string' ? `<img src="${escapeHtml(coin.image)}" alt="" loading="lazy">` : '';
@@ -789,7 +801,7 @@ if (window.AX_MARKET_CONSENT && (dashboard || moversList || tickerTrack)) {
         const marketCap = coin.market_cap === null || coin.market_cap === undefined ? '—' : formatMoney(Number(coin.market_cap));
         return `<tr>
           <td>${escapeHtml(String(coin.market_cap_rank ?? index + 1))}</td>
-          <td><span class="coin-cell">${image}<a href="${localizedPath('/markets/coin/')}?id=${slug}">${name}<span class="coin-symbol">${symbol}</span></a></span></td>
+          <td><span class="coin-cell">${image}<a href="${coinUrl}">${name}<span class="coin-symbol">${symbol}</span></a></span></td>
           <td>${escapeHtml(price)}</td>
           <td class="${changeClass(change24)}">${changeLabel(change24)}</td>
           <td>${escapeHtml(marketCap)}</td>
@@ -846,8 +858,8 @@ if (window.AX_MARKET_CONSENT && (dashboard || moversList || tickerTrack)) {
     moversList.innerHTML = movers.map((coin) => {
       const change = getCoinChange(coin, '24h') ?? 0;
       const direction = change >= 0 ? 'positive' : 'negative';
-      const slug = encodeURIComponent(coin.id);
-      return `<a class="mover-card" href="${localizedPath('/markets/coin/')}?id=${slug}">
+      const coinUrl = marketPageUrl(coin.id);
+      return `<a class="mover-card" href="${coinUrl}">
         <span class="mover-coin"><img src="${escapeHtml(coin.image)}" alt="" loading="lazy"><span><strong>${escapeHtml(coin.name)}</strong><small>${escapeHtml(coin.symbol)}</small></span></span>
         <span class="mover-value"><strong>${escapeHtml(formatPrice(coin.current_price))}</strong><span class="${direction}">${change > 0 ? '+' : ''}${change.toFixed(2)}%</span></span>
       </a>`;

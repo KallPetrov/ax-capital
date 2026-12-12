@@ -31,6 +31,46 @@ class SeoIntegrityTests(unittest.TestCase):
             self.assertEqual(len(links), len(set(links)))
             self.assertEqual(set(links), set(slugs))
 
+    def test_blog_pagination_has_unique_descriptions(self):
+        page_count = math.ceil(len(self.posts) / 6)
+        for prefix in ("", "en/"):
+            descriptions = []
+            for number in range(1, page_count + 1):
+                path = ROOT / prefix / "blog" / ("page/" + str(number) if number > 1 else "") / "index.html"
+                text = path.read_text(encoding="utf-8")
+                match = re.search(r'<meta name="description" content="([^"]+)">', text)
+                self.assertIsNotNone(match)
+                descriptions.append(match.group(1))
+            self.assertEqual(len(descriptions), len(set(descriptions)))
+
+    def test_english_terminal_and_market_titles_are_localized(self):
+        page_paths = (
+            "terminal",
+            "markets/binancecoin",
+            "markets/zcash",
+            "markets/tron",
+            "markets/usd-coin",
+            "markets/tether",
+            "markets/hyperliquid",
+        )
+        for path in page_paths:
+            with self.subTest(path=path):
+                bg = (ROOT / path / "index.html").read_text(encoding="utf-8")
+                en = (ROOT / "en" / path / "index.html").read_text(encoding="utf-8")
+                bg_title = re.search(r"<title>(.*?)</title>", bg).group(1)
+                en_title = re.search(r"<title>(.*?)</title>", en).group(1)
+                self.assertNotEqual(bg_title, en_title)
+                self.assertNotRegex(en_title, r"[\u0400-\u04ff]")
+
+    def test_dedicated_market_pages_are_indexable(self):
+        for slug in ("binancecoin", "bitcoin", "ethereum", "hyperliquid", "ripple",
+                     "solana", "tether", "tron", "usd-coin", "zcash"):
+            for prefix in ("", "en/"):
+                with self.subTest(slug=slug, language=prefix or "bg"):
+                    text = (ROOT / prefix / "markets" / slug / "index.html").read_text(encoding="utf-8")
+                    self.assertNotRegex(text, r'<meta name="robots" content="[^"]*noindex')
+                    self.assertIn(f'<link rel="canonical" href="https://ax-capital.eu/{prefix}markets/{slug}/">', text)
+
     def test_sitemap_canonicals_and_reciprocal_languages(self):
         namespace = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         sitemap = ET.parse(ROOT / "sitemap.xml")
